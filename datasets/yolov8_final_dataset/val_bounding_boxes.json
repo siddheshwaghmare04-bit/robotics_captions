@@ -1,0 +1,1748 @@
+{
+  "video1_mp4-0001_jpg.rf.ca8324910ef3eacad0fc64ceea9a3c48.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0001_jpg.rf.ca8324910ef3eacad0fc64ceea9a3c48.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.356771,
+        "y_center": 0.36712,
+        "width": 0.05,
+        "height": 0.137944,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.599688,
+        "y_center": 0.361194,
+        "width": 0.038958,
+        "height": 0.131648,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.505,
+        "y_center": 0.500292,
+        "width": 0.018333,
+        "height": 0.152435,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.750417,
+        "y_center": 0.565856,
+        "width": 0.084167,
+        "height": 0.172454,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.598958,
+        "y_center": 0.53344,
+        "width": 0.052083,
+        "height": 0.103917,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.413021,
+        "y_center": 0.545495,
+        "width": 0.013542,
+        "height": 0.042843,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.437083,
+        "y_center": 0.36638,
+        "width": 0.034583,
+        "height": 0.14387,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.685312,
+        "y_center": 0.372306,
+        "width": 0.049792,
+        "height": 0.140907,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0002_jpg.rf.8c533d1ab9523c550b262b83f88f413c.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0002_jpg.rf.8c533d1ab9523c550b262b83f88f413c.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.356146,
+        "y_center": 0.367116,
+        "width": 0.050833,
+        "height": 0.13238,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.598958,
+        "y_center": 0.363046,
+        "width": 0.0375,
+        "height": 0.131648,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.751146,
+        "y_center": 0.567523,
+        "width": 0.087708,
+        "height": 0.172083,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504062,
+        "y_center": 0.503069,
+        "width": 0.018542,
+        "height": 0.14688,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.5975,
+        "y_center": 0.531218,
+        "width": 0.053333,
+        "height": 0.099472,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.414323,
+        "y_center": 0.541329,
+        "width": 0.010937,
+        "height": 0.043769,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.436979,
+        "y_center": 0.368231,
+        "width": 0.0375,
+        "height": 0.14387,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.685104,
+        "y_center": 0.37212,
+        "width": 0.051458,
+        "height": 0.147944,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0013_jpg.rf.c755ea3565d92f67264505e938fa3619.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0013_jpg.rf.c755ea3565d92f67264505e938fa3619.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.368229,
+        "y_center": 0.369528,
+        "width": 0.05,
+        "height": 0.1335,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.597292,
+        "y_center": 0.554556,
+        "width": 0.034167,
+        "height": 0.123926,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504375,
+        "y_center": 0.504176,
+        "width": 0.02125,
+        "height": 0.141685,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.611667,
+        "y_center": 0.498616,
+        "width": 0.015,
+        "height": 0.063898,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.750521,
+        "y_center": 0.566227,
+        "width": 0.082292,
+        "height": 0.165787,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.4475,
+        "y_center": 0.368972,
+        "width": 0.036667,
+        "height": 0.145352,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.63875,
+        "y_center": 0.55363,
+        "width": 0.044167,
+        "height": 0.125778,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0015_jpg.rf.c5b4fb66574ced1ea934560f34248e85.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0015_jpg.rf.c5b4fb66574ced1ea934560f34248e85.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.369896,
+        "y_center": 0.374343,
+        "width": 0.050208,
+        "height": 0.146833,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.749583,
+        "y_center": 0.566782,
+        "width": 0.0825,
+        "height": 0.170602,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.503542,
+        "y_center": 0.502699,
+        "width": 0.019583,
+        "height": 0.153546,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.611979,
+        "y_center": 0.484171,
+        "width": 0.017708,
+        "height": 0.072046,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.448646,
+        "y_center": 0.374343,
+        "width": 0.035833,
+        "height": 0.156093,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.637604,
+        "y_center": 0.549185,
+        "width": 0.039792,
+        "height": 0.131704,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.598646,
+        "y_center": 0.547884,
+        "width": 0.032708,
+        "height": 0.125398,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0022_jpg.rf.a324ced29ff7c0ce1ff36c0441760973.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0022_jpg.rf.a324ced29ff7c0ce1ff36c0441760973.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.390833,
+        "y_center": 0.365079,
+        "width": 0.048333,
+        "height": 0.130157,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.763021,
+        "y_center": 0.385639,
+        "width": 0.065625,
+        "height": 0.160167,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504792,
+        "y_center": 0.499546,
+        "width": 0.022083,
+        "height": 0.150944,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.79875,
+        "y_center": 0.31137,
+        "width": 0.0225,
+        "height": 0.100519,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.468333,
+        "y_center": 0.371194,
+        "width": 0.036667,
+        "height": 0.149796,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.824063,
+        "y_center": 0.388236,
+        "width": 0.050208,
+        "height": 0.169065,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0023_jpg.rf.58e84c6d8561708e23b9e4d9bdb1a096.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0023_jpg.rf.58e84c6d8561708e23b9e4d9bdb1a096.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.391875,
+        "y_center": 0.364528,
+        "width": 0.048333,
+        "height": 0.130907,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.780417,
+        "y_center": 0.428792,
+        "width": 0.060833,
+        "height": 0.129806,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504479,
+        "y_center": 0.500292,
+        "width": 0.019375,
+        "height": 0.152435,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.817708,
+        "y_center": 0.341185,
+        "width": 0.022917,
+        "height": 0.08237,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.739583,
+        "y_center": 0.568449,
+        "width": 0.0625,
+        "height": 0.170231,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.469479,
+        "y_center": 0.37138,
+        "width": 0.034792,
+        "height": 0.146463,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.842708,
+        "y_center": 0.441579,
+        "width": 0.058333,
+        "height": 0.157231,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0031_jpg.rf.f1f9ff0caf82bc245d10e2c9d84bab89.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0031_jpg.rf.f1f9ff0caf82bc245d10e2c9d84bab89.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.393437,
+        "y_center": 0.360819,
+        "width": 0.048333,
+        "height": 0.13275,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.753854,
+        "y_center": 0.505843,
+        "width": 0.05875,
+        "height": 0.150574,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.503958,
+        "y_center": 0.502324,
+        "width": 0.020417,
+        "height": 0.145389,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.780833,
+        "y_center": 0.440088,
+        "width": 0.02,
+        "height": 0.080176,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.470833,
+        "y_center": 0.369898,
+        "width": 0.033333,
+        "height": 0.1435,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.808125,
+        "y_center": 0.517699,
+        "width": 0.045417,
+        "height": 0.165028,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0033_jpg.rf.9f2980199d07824c4ad77f6f52f3b328.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0033_jpg.rf.9f2980199d07824c4ad77f6f52f3b328.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.390417,
+        "y_center": 0.360449,
+        "width": 0.050625,
+        "height": 0.133861,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.749167,
+        "y_center": 0.538259,
+        "width": 0.067083,
+        "height": 0.180222,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504062,
+        "y_center": 0.50381,
+        "width": 0.018542,
+        "height": 0.148361,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.777917,
+        "y_center": 0.45787,
+        "width": 0.0225,
+        "height": 0.071296,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.468021,
+        "y_center": 0.367306,
+        "width": 0.033958,
+        "height": 0.145722,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.811146,
+        "y_center": 0.542519,
+        "width": 0.049375,
+        "height": 0.17763,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0036_jpg.rf.7236b2a90bf42f9ed718deb8411e545c.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0036_jpg.rf.7236b2a90bf42f9ed718deb8411e545c.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.389062,
+        "y_center": 0.365819,
+        "width": 0.05,
+        "height": 0.135343,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.707187,
+        "y_center": 0.446019,
+        "width": 0.057083,
+        "height": 0.143889,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504896,
+        "y_center": 0.501218,
+        "width": 0.020208,
+        "height": 0.150583,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.4675,
+        "y_center": 0.37138,
+        "width": 0.035,
+        "height": 0.146463,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.822812,
+        "y_center": 0.494366,
+        "width": 0.064375,
+        "height": 0.185028,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0039_jpg.rf.8debf1b3d6ac81b519da5f6650576372.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0039_jpg.rf.8debf1b3d6ac81b519da5f6650576372.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.373437,
+        "y_center": 0.368417,
+        "width": 0.051042,
+        "height": 0.134981,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.586562,
+        "y_center": 0.413981,
+        "width": 0.045,
+        "height": 0.148333,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.755938,
+        "y_center": 0.573634,
+        "width": 0.084792,
+        "height": 0.165787,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.756146,
+        "y_center": 0.547519,
+        "width": 0.039375,
+        "height": 0.161704,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504062,
+        "y_center": 0.500657,
+        "width": 0.018542,
+        "height": 0.145759,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.452708,
+        "y_center": 0.37638,
+        "width": 0.036667,
+        "height": 0.149056,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.678437,
+        "y_center": 0.434727,
+        "width": 0.056875,
+        "height": 0.16575,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0040_jpg.rf.85a103bad09940d0519079ff3081847b.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0040_jpg.rf.85a103bad09940d0519079ff3081847b.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.368021,
+        "y_center": 0.360639,
+        "width": 0.052708,
+        "height": 0.132389,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.542813,
+        "y_center": 0.440468,
+        "width": 0.039792,
+        "height": 0.14575,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.50375,
+        "y_center": 0.49788,
+        "width": 0.015833,
+        "height": 0.151315,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.755,
+        "y_center": 0.549185,
+        "width": 0.043333,
+        "height": 0.161333,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.755521,
+        "y_center": 0.574005,
+        "width": 0.083958,
+        "height": 0.173935,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.4475,
+        "y_center": 0.369713,
+        "width": 0.036667,
+        "height": 0.146833,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.629896,
+        "y_center": 0.455468,
+        "width": 0.053542,
+        "height": 0.159083,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0043_jpg.rf.f787e0addd7fd41c7cd072780c54e4a8.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0043_jpg.rf.f787e0addd7fd41c7cd072780c54e4a8.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.354375,
+        "y_center": 0.334528,
+        "width": 0.054583,
+        "height": 0.14313,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.48776,
+        "y_center": 0.506588,
+        "width": 0.040104,
+        "height": 0.146509,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504896,
+        "y_center": 0.49788,
+        "width": 0.011875,
+        "height": 0.1365,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.756562,
+        "y_center": 0.549926,
+        "width": 0.040208,
+        "height": 0.162815,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.755521,
+        "y_center": 0.571782,
+        "width": 0.083958,
+        "height": 0.169491,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.413281,
+        "y_center": 0.535079,
+        "width": 0.019271,
+        "height": 0.055343,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.435677,
+        "y_center": 0.347685,
+        "width": 0.038021,
+        "height": 0.15463,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.566927,
+        "y_center": 0.506944,
+        "width": 0.052604,
+        "height": 0.139815,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0047_jpg.rf.5b17f99f8e146834c3e4b48dc79f2d85.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0047_jpg.rf.5b17f99f8e146834c3e4b48dc79f2d85.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.345156,
+        "y_center": 0.333694,
+        "width": 0.054896,
+        "height": 0.14887,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.756354,
+        "y_center": 0.572153,
+        "width": 0.085625,
+        "height": 0.162824,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.755417,
+        "y_center": 0.549,
+        "width": 0.044167,
+        "height": 0.164667,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.505729,
+        "y_center": 0.481764,
+        "width": 0.013542,
+        "height": 0.100565,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.411979,
+        "y_center": 0.530472,
+        "width": 0.026042,
+        "height": 0.068352,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.426042,
+        "y_center": 0.342593,
+        "width": 0.039583,
+        "height": 0.155556,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.541927,
+        "y_center": 0.512037,
+        "width": 0.065104,
+        "height": 0.124074,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.476979,
+        "y_center": 0.517699,
+        "width": 0.037292,
+        "height": 0.126139,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0048_jpg.rf.31e97d5923b32b0987b43b29f6abaf9c.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0048_jpg.rf.31e97d5923b32b0987b43b29f6abaf9c.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.342917,
+        "y_center": 0.332954,
+        "width": 0.0525,
+        "height": 0.147389,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.482865,
+        "y_center": 0.530199,
+        "width": 0.038646,
+        "height": 0.121509,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.408646,
+        "y_center": 0.528065,
+        "width": 0.027708,
+        "height": 0.067241,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.504167,
+        "y_center": 0.474912,
+        "width": 0.016667,
+        "height": 0.10538,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.755521,
+        "y_center": 0.547333,
+        "width": 0.042292,
+        "height": 0.165037,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.756042,
+        "y_center": 0.572523,
+        "width": 0.082917,
+        "height": 0.170972,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.424479,
+        "y_center": 0.343056,
+        "width": 0.040625,
+        "height": 0.156481,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.544271,
+        "y_center": 0.519907,
+        "width": 0.065625,
+        "height": 0.102778,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0058_jpg.rf.15c82472a8289e517c446d779d9c4395.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0058_jpg.rf.15c82472a8289e517c446d779d9c4395.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.376667,
+        "y_center": 0.339065,
+        "width": 0.049167,
+        "height": 0.141093,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.712396,
+        "y_center": 0.387963,
+        "width": 0.053958,
+        "height": 0.142593,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.739375,
+        "y_center": 0.306551,
+        "width": 0.024583,
+        "height": 0.098287,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.782813,
+        "y_center": 0.549898,
+        "width": 0.034375,
+        "height": 0.1035,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.765885,
+        "y_center": 0.400926,
+        "width": 0.046354,
+        "height": 0.164815,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.45651,
+        "y_center": 0.353704,
+        "width": 0.036979,
+        "height": 0.151852,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0071_jpg.rf.d03dc4a867d3650c268fea67ea0b2851.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0071_jpg.rf.d03dc4a867d3650c268fea67ea0b2851.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.389375,
+        "y_center": 0.344991,
+        "width": 0.051667,
+        "height": 0.141833,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.713229,
+        "y_center": 0.481412,
+        "width": 0.060833,
+        "height": 0.148009,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.467448,
+        "y_center": 0.360185,
+        "width": 0.034896,
+        "height": 0.15,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.826823,
+        "y_center": 0.531481,
+        "width": 0.070312,
+        "height": 0.192593,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0073_jpg.rf.05e3f0dac10dcbbce00640f84d2ec18b.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0073_jpg.rf.05e3f0dac10dcbbce00640f84d2ec18b.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.370833,
+        "y_center": 0.339343,
+        "width": 0.053125,
+        "height": 0.134241,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.664531,
+        "y_center": 0.398431,
+        "width": 0.055104,
+        "height": 0.150565,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.772786,
+        "y_center": 0.550134,
+        "width": 0.042448,
+        "height": 0.128046,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.77474,
+        "y_center": 0.435648,
+        "width": 0.064062,
+        "height": 0.189815,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.45026,
+        "y_center": 0.361111,
+        "width": 0.034896,
+        "height": 0.151852,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0077_jpg.rf.89ebdc33d7b69fac21fa4aa1fddd1293.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0077_jpg.rf.89ebdc33d7b69fac21fa4aa1fddd1293.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.319271,
+        "y_center": 0.428986,
+        "width": 0.053125,
+        "height": 0.139454,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.599583,
+        "y_center": 0.392593,
+        "width": 0.047083,
+        "height": 0.148148,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.7525,
+        "y_center": 0.559005,
+        "width": 0.088333,
+        "height": 0.162454,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.753646,
+        "y_center": 0.542333,
+        "width": 0.034375,
+        "height": 0.180963,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.406667,
+        "y_center": 0.527509,
+        "width": 0.03,
+        "height": 0.077241,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.402865,
+        "y_center": 0.433796,
+        "width": 0.039062,
+        "height": 0.141667,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.692708,
+        "y_center": 0.418519,
+        "width": 0.05,
+        "height": 0.17037,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0082_jpg.rf.93a20427db9e334878f8c85dc3cbb508.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0082_jpg.rf.93a20427db9e334878f8c85dc3cbb508.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.347812,
+        "y_center": 0.47788,
+        "width": 0.064375,
+        "height": 0.155759,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.624271,
+        "y_center": 0.407315,
+        "width": 0.044375,
+        "height": 0.136852,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.752708,
+        "y_center": 0.538444,
+        "width": 0.034583,
+        "height": 0.176889,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.751979,
+        "y_center": 0.558634,
+        "width": 0.081042,
+        "height": 0.16912,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.422656,
+        "y_center": 0.486111,
+        "width": 0.039062,
+        "height": 0.135185,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.715365,
+        "y_center": 0.42963,
+        "width": 0.053646,
+        "height": 0.162963,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0084_jpg.rf.6f8171428fada9c5cec6e875621c8b3d.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0084_jpg.rf.6f8171428fada9c5cec6e875621c8b3d.jpg",
+    "bounding_boxes": [
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.631872,
+        "y_center": 0.409935,
+        "width": 0.044995,
+        "height": 0.140241,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.36062,
+        "y_center": 0.481319,
+        "width": 0.066031,
+        "height": 0.133009,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.756354,
+        "y_center": 0.537519,
+        "width": 0.027292,
+        "height": 0.193556,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.755417,
+        "y_center": 0.561597,
+        "width": 0.0775,
+        "height": 0.175046,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.432083,
+        "y_center": 0.487324,
+        "width": 0.039167,
+        "height": 0.119093,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.723958,
+        "y_center": 0.442319,
+        "width": 0.052083,
+        "height": 0.158713,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0086_jpg.rf.2b92c6f5e2dad91742073b053aabf6d8.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0086_jpg.rf.2b92c6f5e2dad91742073b053aabf6d8.jpg",
+    "bounding_boxes": [
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.632701,
+        "y_center": 0.414167,
+        "width": 0.044568,
+        "height": 0.137593,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.354818,
+        "y_center": 0.510787,
+        "width": 0.066927,
+        "height": 0.114167,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.752604,
+        "y_center": 0.544185,
+        "width": 0.033333,
+        "height": 0.177259,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.751146,
+        "y_center": 0.561412,
+        "width": 0.083542,
+        "height": 0.163565,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.402083,
+        "y_center": 0.500472,
+        "width": 0.0375,
+        "height": 0.119463,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.418333,
+        "y_center": 0.499731,
+        "width": 0.036667,
+        "height": 0.117981,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.725729,
+        "y_center": 0.440838,
+        "width": 0.053542,
+        "height": 0.15575,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0122_jpg.rf.2be13fddfc0542b79ce6dd0e367f1be3.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0122_jpg.rf.2be13fddfc0542b79ce6dd0e367f1be3.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.428021,
+        "y_center": 0.387116,
+        "width": 0.053958,
+        "height": 0.12238,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.767188,
+        "y_center": 0.480097,
+        "width": 0.042708,
+        "height": 0.154639,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.790208,
+        "y_center": 0.373787,
+        "width": 0.017917,
+        "height": 0.147574,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.739792,
+        "y_center": 0.568819,
+        "width": 0.05875,
+        "height": 0.163565,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.495,
+        "y_center": 0.38138,
+        "width": 0.031667,
+        "height": 0.129426,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.820937,
+        "y_center": 0.486028,
+        "width": 0.064792,
+        "height": 0.172056,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0126_jpg.rf.4cc929b9f587910e00abcc3d80db6620.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0126_jpg.rf.4cc929b9f587910e00abcc3d80db6620.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.424948,
+        "y_center": 0.378236,
+        "width": 0.058229,
+        "height": 0.126843,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.731667,
+        "y_center": 0.507236,
+        "width": 0.052917,
+        "height": 0.182991,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.756875,
+        "y_center": 0.484727,
+        "width": 0.02625,
+        "height": 0.106491,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.493229,
+        "y_center": 0.381019,
+        "width": 0.036458,
+        "height": 0.143519,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.840104,
+        "y_center": 0.514815,
+        "width": 0.080208,
+        "height": 0.181481,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0130_jpg.rf.17c955baa8b4f8c707eda374fd7ea1a8.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0130_jpg.rf.17c955baa8b4f8c707eda374fd7ea1a8.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.40875,
+        "y_center": 0.354528,
+        "width": 0.055,
+        "height": 0.151648,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.720833,
+        "y_center": 0.562704,
+        "width": 0.039583,
+        "height": 0.151333,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.478385,
+        "y_center": 0.354167,
+        "width": 0.035937,
+        "height": 0.152778,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.795312,
+        "y_center": 0.358796,
+        "width": 0.065625,
+        "height": 0.206481,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.701823,
+        "y_center": 0.334718,
+        "width": 0.061979,
+        "height": 0.180546,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0136_jpg.rf.ec3d36368c2c6be613d8b4f6360b55fd.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0136_jpg.rf.ec3d36368c2c6be613d8b4f6360b55fd.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.325156,
+        "y_center": 0.336009,
+        "width": 0.060729,
+        "height": 0.157204,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.559635,
+        "y_center": 0.324157,
+        "width": 0.040104,
+        "height": 0.159426,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.742708,
+        "y_center": 0.55456,
+        "width": 0.08125,
+        "height": 0.16838,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.733333,
+        "y_center": 0.530481,
+        "width": 0.016667,
+        "height": 0.157259,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.744687,
+        "y_center": 0.511958,
+        "width": 0.020625,
+        "height": 0.135028,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.760417,
+        "y_center": 0.508995,
+        "width": 0.029167,
+        "height": 0.158731,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.403906,
+        "y_center": 0.337037,
+        "width": 0.041146,
+        "height": 0.162963,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.639844,
+        "y_center": 0.333333,
+        "width": 0.052604,
+        "height": 0.159259,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0138_jpg.rf.94f82031c29a7cc7b9b949ba21ed9159.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0138_jpg.rf.94f82031c29a7cc7b9b949ba21ed9159.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.333177,
+        "y_center": 0.361009,
+        "width": 0.058021,
+        "height": 0.155352,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.560573,
+        "y_center": 0.321843,
+        "width": 0.041979,
+        "height": 0.154796,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.75625,
+        "y_center": 0.516773,
+        "width": 0.029167,
+        "height": 0.152065,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.746458,
+        "y_center": 0.515662,
+        "width": 0.01375,
+        "height": 0.12762,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.734896,
+        "y_center": 0.526032,
+        "width": 0.013542,
+        "height": 0.133546,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.743333,
+        "y_center": 0.556412,
+        "width": 0.078333,
+        "height": 0.164676,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.640885,
+        "y_center": 0.332407,
+        "width": 0.050521,
+        "height": 0.153704,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.411719,
+        "y_center": 0.354167,
+        "width": 0.043229,
+        "height": 0.152778,
+        "coordinates_normalized": true
+      }
+    ]
+  },
+  "video1_mp4-0142_jpg.rf.45e2f49b851adc7a5352a778a632233b.jpg": {
+    "image_path": "D:\\robotic_annotation_project\\datasets\\yolov8_final_dataset\\images\\val\\video1_mp4-0142_jpg.rf.45e2f49b851adc7a5352a778a632233b.jpg",
+    "bounding_boxes": [
+      {
+        "label": "LRA-left",
+        "class_id": 1,
+        "x_center": 0.34625,
+        "y_center": 0.338324,
+        "width": 0.059167,
+        "height": 0.147019,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-left",
+        "class_id": 5,
+        "x_center": 0.57875,
+        "y_center": 0.329806,
+        "width": 0.03875,
+        "height": 0.141093,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.7575,
+        "y_center": 0.523815,
+        "width": 0.031667,
+        "height": 0.173556,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.746771,
+        "y_center": 0.518069,
+        "width": 0.016458,
+        "height": 0.128731,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen",
+        "class_id": 3,
+        "x_center": 0.733021,
+        "y_center": 0.535111,
+        "width": 0.013958,
+        "height": 0.148,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "Pen_holder",
+        "class_id": 4,
+        "x_center": 0.742812,
+        "y_center": 0.551407,
+        "width": 0.079375,
+        "height": 0.165778,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "RRA-right",
+        "class_id": 6,
+        "x_center": 0.657813,
+        "y_center": 0.339815,
+        "width": 0.051042,
+        "height": 0.153704,
+        "coordinates_normalized": true
+      },
+      {
+        "label": "LRA-right",
+        "class_id": 2,
+        "x_center": 0.423698,
+        "y_center": 0.343981,
+        "width": 0.039062,
+        "height": 0.150926,
+        "coordinates_normalized": true
+      }
+    ]
+  }
+}

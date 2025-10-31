@@ -1,0 +1,12 @@
+path: D:\robotic_annotation_project\datasets\yolov8_final_dataset
+train: images/train
+val: images/val
+nc: 7
+names:
+- objects
+- LRA-left
+- LRA-right
+- Pen
+- Pen_holder
+- RRA-left
+- RRA-right

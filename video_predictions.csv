@@ -1,0 +1,2112 @@
+frame_no,timestamp,predicted_action,predicted_label,confidence,actual_action
+0,0.0,0.0,Both Idle,0.9853611588478088,0.0
+1,0.033,0.0,Both Idle,0.9853551387786865,0.0
+2,0.067,0.0,Both Idle,0.9853551387786865,0.0
+3,0.1,0.0,Both Idle,0.9853551387786865,0.0
+4,0.133,0.0,Both Idle,0.9853551387786865,0.0
+5,0.167,0.0,Both Idle,0.9853551387786865,0.0
+6,0.2,0.0,Both Idle,0.9853611588478088,0.0
+7,0.233,0.0,Both Idle,0.9853611588478088,0.0
+8,0.267,0.0,Both Idle,0.9853551387786865,0.0
+9,0.3,0.0,Both Idle,0.9853551387786865,0.0
+10,0.333,0.0,Both Idle,0.984129786491394,0.0
+11,0.367,0.0,Both Idle,0.9851554036140442,0.0
+12,0.4,0.0,Both Idle,0.9853551387786865,0.0
+13,0.433,0.0,Both Idle,0.9853551387786865,0.0
+14,0.467,0.0,Both Idle,0.9852052330970764,0.0
+15,0.5,0.0,Both Idle,0.9853551387786865,0.0
+16,0.533,0.0,Both Idle,0.9853551387786865,0.0
+17,0.567,0.0,Both Idle,0.9847903847694397,0.0
+18,0.6,0.0,Both Idle,0.9852052330970764,0.0
+19,0.633,0.0,Both Idle,0.9853551387786865,0.0
+20,0.667,0.0,Both Idle,0.9853551387786865,0.0
+21,0.7,0.0,Both Idle,0.9847903847694397,0.0
+22,0.733,0.0,Both Idle,0.9852052330970764,0.0
+23,0.767,0.0,Both Idle,0.9853551387786865,0.0
+24,0.8,0.0,Both Idle,0.9853551387786865,0.0
+25,0.833,0.0,Both Idle,0.9847903847694397,0.0
+26,0.867,0.0,Both Idle,0.9852052330970764,0.0
+27,0.9,0.0,Both Idle,0.9853551387786865,0.0
+28,0.933,0.0,Both Idle,0.9853551387786865,0.0
+29,0.967,0.0,Both Idle,0.9847903847694397,0.0
+30,1.0,0.0,Both Idle,0.9853551387786865,0.0
+31,1.033,0.0,Both Idle,0.9853551387786865,0.0
+32,1.067,0.0,Both Idle,0.9853551387786865,0.0
+33,1.1,0.0,Both Idle,0.9853551387786865,0.0
+34,1.133,0.0,Both Idle,0.9853551387786865,0.0
+35,1.167,0.0,Both Idle,0.9853551387786865,0.0
+36,1.2,0.0,Both Idle,0.9853611588478088,0.0
+37,1.233,0.0,Both Idle,0.9853611588478088,0.0
+38,1.267,0.0,Both Idle,0.9853611588478088,0.0
+39,1.3,0.0,Both Idle,0.9853611588478088,0.0
+40,1.333,0.0,Both Idle,0.9853611588478088,0.0
+41,1.367,0.0,Both Idle,0.9848058819770813,0.0
+42,1.4,0.0,Both Idle,0.9796515107154846,0.0
+43,1.433,0.0,Both Idle,0.9796515107154846,0.0
+44,1.467,0.0,Both Idle,0.9791089296340942,0.0
+45,1.5,0.0,Both Idle,0.9791089296340942,0.0
+46,1.533,0.0,Both Idle,0.9848058819770813,0.0
+47,1.567,0.0,Both Idle,0.9848058819770813,0.0
+48,1.6,0.0,Both Idle,0.9838053584098816,0.0
+49,1.633,0.0,Both Idle,0.9837151169776917,0.0
+50,1.667,0.0,Both Idle,0.9524308443069458,0.0
+51,1.7,0.0,Both Idle,0.6774903535842896,11.0
+52,1.733,0.0,Both Idle,0.6774903535842896,11.0
+53,1.767,11.0,Right hand Moving empty,0.8000354766845703,11.0
+54,1.8,11.0,Right hand Moving empty,0.8000354766845703,11.0
+55,1.833,11.0,Right hand Moving empty,0.818537712097168,11.0
+56,1.867,11.0,Right hand Moving empty,0.6776172518730164,11.0
+57,1.9,11.0,Right hand Moving empty,0.5013421177864075,11.0
+58,1.933,11.0,Right hand Moving empty,0.5013421177864075,11.0
+59,1.967,11.0,Right hand Moving empty,0.5351541638374329,11.0
+60,2.0,11.0,Right hand Moving empty,0.5351541638374329,11.0
+61,2.033,11.0,Right hand Moving empty,0.5351541638374329,11.0
+62,2.067,11.0,Right hand Moving empty,0.7959010004997253,11.0
+63,2.1,11.0,Right hand Moving empty,0.4934108555316925,11.0
+64,2.133,11.0,Right hand Moving empty,0.658431351184845,11.0
+65,2.167,11.0,Right hand Moving empty,0.7819273471832275,11.0
+66,2.2,11.0,Right hand Moving empty,0.7819273471832275,11.0
+67,2.233,11.0,Right hand Moving empty,0.6442074179649353,11.0
+68,2.267,11.0,Right hand Moving empty,0.6442074179649353,11.0
+69,2.3,11.0,Right hand Moving empty,0.5969134569168091,11.0
+70,2.333,11.0,Right hand Moving empty,0.5969134569168091,11.0
+71,2.367,11.0,Right hand Moving empty,0.8768766522407532,11.0
+72,2.4,11.0,Right hand Moving empty,0.8768766522407532,11.0
+73,2.433,11.0,Right hand Moving empty,0.8768766522407532,11.0
+74,2.467,11.0,Right hand Moving empty,0.7308995127677917,11.0
+75,2.5,11.0,Right hand Moving empty,0.730751633644104,11.0
+76,2.533,11.0,Right hand Moving empty,0.5941426753997803,11.0
+77,2.567,11.0,Right hand Moving empty,0.6771286725997925,11.0
+78,2.6,11.0,Right hand Moving empty,0.6771286725997925,11.0
+79,2.633,11.0,Right hand Moving empty,0.6771286725997925,11.0
+80,2.667,11.0,Right hand Moving empty,0.6395474076271057,11.0
+81,2.7,11.0,Right hand Moving empty,0.6771286725997925,11.0
+82,2.733,11.0,Right hand Moving empty,0.6384421586990356,11.0
+83,2.767,11.0,Right hand Moving empty,0.6384421586990356,11.0
+84,2.8,11.0,Right hand Moving empty,0.6384421586990356,11.0
+85,2.833,11.0,Right hand Moving empty,0.7483245730400085,11.0
+86,2.867,11.0,Right hand Moving empty,0.7483245730400085,11.0
+87,2.9,11.0,Right hand Moving empty,0.6296223402023315,11.0
+88,2.933,11.0,Right hand Moving empty,0.6296223402023315,11.0
+89,2.967,11.0,Right hand Moving empty,0.6296223402023315,11.0
+90,3.0,11.0,Right hand Moving empty,0.689214289188385,11.0
+91,3.033,11.0,Right hand Moving empty,0.7869607210159302,11.0
+92,3.067,11.0,Right hand Moving empty,0.7869607210159302,11.0
+93,3.1,11.0,Right hand Moving empty,0.6691526770591736,11.0
+94,3.133,11.0,Right hand Moving empty,0.6691526770591736,11.0
+95,3.167,11.0,Right hand Moving empty,0.6691526770591736,11.0
+96,3.2,11.0,Right hand Moving empty,0.6691526770591736,11.0
+97,3.233,11.0,Right hand Moving empty,0.8457933664321899,11.0
+98,3.267,11.0,Right hand Moving empty,0.8457933664321899,11.0
+99,3.3,11.0,Right hand Moving empty,0.7573634386062622,11.0
+100,3.333,11.0,Right hand Moving empty,0.7378413677215576,11.0
+101,3.367,11.0,Right hand Moving empty,0.7378413677215576,11.0
+102,3.4,11.0,Right hand Moving empty,0.7020750641822815,11.0
+103,3.433,11.0,Right hand Moving empty,0.7020750641822815,11.0
+104,3.467,11.0,Right hand Moving empty,0.6725790500640869,11.0
+105,3.5,11.0,Right hand Moving empty,0.6374398469924927,11.0
+106,3.533,11.0,Right hand Moving empty,0.6374398469924927,11.0
+107,3.567,11.0,Right hand Moving empty,0.6374398469924927,11.0
+108,3.6,11.0,Right hand Moving empty,0.6256096959114075,11.0
+109,3.633,11.0,Right hand Moving empty,0.6374398469924927,11.0
+110,3.667,11.0,Right hand Moving empty,0.6374398469924927,11.0
+111,3.7,11.0,Right hand Moving empty,0.8465071320533752,11.0
+112,3.733,11.0,Right hand Moving empty,0.8465071320533752,11.0
+113,3.767,11.0,Right hand Moving empty,0.8465071320533752,11.0
+114,3.8,11.0,Right hand Moving empty,0.8490221500396729,11.0
+115,3.833,11.0,Right hand Moving empty,0.8490221500396729,11.0
+116,3.867,11.0,Right hand Moving empty,0.8470542430877686,11.0
+117,3.9,11.0,Right hand Moving empty,0.8470542430877686,11.0
+118,3.933,11.0,Right hand Moving empty,0.8470542430877686,11.0
+119,3.967,11.0,Right hand Moving empty,0.8470542430877686,11.0
+120,4.0,11.0,Right hand Moving empty,0.4648657739162445,11.0
+121,4.033,11.0,Right hand Moving empty,0.4648657739162445,11.0
+122,4.067,11.0,Right hand Moving empty,0.7592686414718628,11.0
+123,4.1,11.0,Right hand Moving empty,0.7592686414718628,11.0
+124,4.133,11.0,Right hand Moving empty,0.7472610473632812,11.0
+125,4.167,11.0,Right hand Moving empty,0.7472610473632812,11.0
+126,4.2,11.0,Right hand Moving empty,0.9204721450805664,11.0
+127,4.233,11.0,Right hand Moving empty,0.9139701128005981,11.0
+128,4.267,11.0,Right hand Moving empty,0.9139701128005981,11.0
+129,4.3,11.0,Right hand Moving empty,0.6933412551879883,11.0
+130,4.333,11.0,Right hand Moving empty,0.6933412551879883,11.0
+131,4.367,11.0,Right hand Moving empty,0.6587186455726624,11.0
+132,4.4,11.0,Right hand Moving empty,0.6587186455726624,11.0
+133,4.433,11.0,Right hand Moving empty,0.663203239440918,11.0
+134,4.467,11.0,Right hand Moving empty,0.6785811185836792,11.0
+135,4.5,11.0,Right hand Moving empty,0.5995323061943054,11.0
+136,4.533,11.0,Right hand Moving empty,0.5993317365646362,11.0
+137,4.567,11.0,Right hand Moving empty,0.9746884107589722,21.0
+138,4.6,11.0,Right hand Moving empty,0.9726331830024719,21.0
+139,4.633,21.0,Right hand Grasping,0.9669262170791626,21.0
+140,4.667,21.0,Right hand Grasping,0.9766032695770264,21.0
+141,4.7,21.0,Right hand Grasping,0.9766032695770264,21.0
+142,4.733,21.0,Right hand Grasping,0.9766032695770264,21.0
+143,4.767,21.0,Right hand Grasping,0.9766076803207397,21.0
+144,4.8,21.0,Right hand Grasping,0.9766104221343994,21.0
+145,4.833,21.0,Right hand Grasping,0.9766104221343994,21.0
+146,4.867,21.0,Right hand Grasping,0.9660738706588745,21.0
+147,4.9,21.0,Right hand Grasping,0.9685953259468079,21.0
+148,4.933,21.0,Right hand Grasping,0.9096632599830627,21.0
+149,4.967,21.0,Right hand Grasping,0.8556749820709229,21.0
+150,5.0,21.0,Right hand Grasping,0.8932937383651733,21.0
+151,5.033,21.0,Right hand Grasping,0.9497500061988831,21.0
+152,5.067,21.0,Right hand Grasping,0.9497500061988831,21.0
+153,5.1,21.0,Right hand Grasping,0.9497103095054626,21.0
+154,5.133,21.0,Right hand Grasping,0.9497103095054626,21.0
+155,5.167,21.0,Right hand Grasping,0.9498017430305481,21.0
+156,5.2,21.0,Right hand Grasping,0.9498017430305481,21.0
+157,5.233,21.0,Right hand Grasping,0.9566051363945007,21.0
+158,5.267,21.0,Right hand Grasping,0.9572756290435791,21.0
+159,5.3,21.0,Right hand Grasping,0.964328944683075,21.0
+160,5.333,21.0,Right hand Grasping,0.964328944683075,21.0
+161,5.367,21.0,Right hand Grasping,0.9073734879493713,21.0
+162,5.4,21.0,Right hand Grasping,0.9073734879493713,21.0
+163,5.433,21.0,Right hand Grasping,0.9855576157569885,21.0
+164,5.467,21.0,Right hand Grasping,0.9855576157569885,21.0
+165,5.5,21.0,Right hand Grasping,0.9854390621185303,21.0
+166,5.533,21.0,Right hand Grasping,0.9854390621185303,21.0
+167,5.567,21.0,Right hand Grasping,0.9868186712265015,21.0
+168,5.6,21.0,Right hand Grasping,0.9860109090805054,21.0
+169,5.633,21.0,Right hand Grasping,0.985396683216095,21.0
+170,5.667,21.0,Right hand Grasping,0.9866111278533936,21.0
+171,5.7,21.0,Right hand Grasping,0.9868186712265015,21.0
+172,5.733,21.0,Right hand Grasping,0.9868186712265015,21.0
+173,5.767,21.0,Right hand Grasping,0.9849956631660461,21.0
+174,5.8,21.0,Right hand Grasping,0.985587477684021,21.0
+175,5.833,21.0,Right hand Grasping,0.986384928226471,21.0
+176,5.867,21.0,Right hand Grasping,0.9851153492927551,21.0
+177,5.9,21.0,Right hand Grasping,0.9442507028579712,21.0
+178,5.933,21.0,Right hand Grasping,0.9475051760673523,21.0
+179,5.967,21.0,Right hand Grasping,0.982887327671051,21.0
+180,6.0,21.0,Right hand Grasping,0.9802753329277039,21.0
+181,6.033,21.0,Right hand Grasping,0.9793573617935181,21.0
+182,6.067,21.0,Right hand Grasping,0.9828867316246033,21.0
+183,6.1,21.0,Right hand Grasping,0.9773617386817932,21.0
+184,6.133,21.0,Right hand Grasping,0.9776016473770142,21.0
+185,6.167,21.0,Right hand Grasping,0.8452146053314209,21.0
+186,6.2,21.0,Right hand Grasping,0.8070475459098816,31.0
+187,6.233,21.0,Right hand Grasping,0.4991459548473358,31.0
+188,6.267,21.0,Right hand Grasping,0.4991459548473358,31.0
+189,6.3,31.0,Right hand Moving with object grasped,0.7383208870887756,31.0
+190,6.333,31.0,Right hand Moving with object grasped,0.8895265460014343,31.0
+191,6.367,31.0,Right hand Moving with object grasped,0.8911319375038147,31.0
+192,6.4,31.0,Right hand Moving with object grasped,0.8911319375038147,31.0
+193,6.433,31.0,Right hand Moving with object grasped,0.8993580937385559,31.0
+194,6.467,31.0,Right hand Moving with object grasped,0.8993580937385559,31.0
+195,6.5,31.0,Right hand Moving with object grasped,0.8993580937385559,31.0
+196,6.533,31.0,Right hand Moving with object grasped,0.8993580937385559,31.0
+197,6.567,31.0,Right hand Moving with object grasped,0.8993580937385559,31.0
+198,6.6,31.0,Right hand Moving with object grasped,0.8507819771766663,31.0
+199,6.633,31.0,Right hand Moving with object grasped,0.9004483222961426,31.0
+200,6.667,31.0,Right hand Moving with object grasped,0.9004483222961426,31.0
+201,6.7,31.0,Right hand Moving with object grasped,0.9163026809692383,31.0
+202,6.733,31.0,Right hand Moving with object grasped,0.9157745242118835,31.0
+203,6.767,31.0,Right hand Moving with object grasped,0.9159989953041077,31.0
+204,6.8,31.0,Right hand Moving with object grasped,0.9159989953041077,31.0
+205,6.833,31.0,Right hand Moving with object grasped,0.981076717376709,31.0
+206,6.867,31.0,Right hand Moving with object grasped,0.981076717376709,31.0
+207,6.9,31.0,Right hand Moving with object grasped,0.981076717376709,31.0
+208,6.933,31.0,Right hand Moving with object grasped,0.981076717376709,31.0
+209,6.967,31.0,Right hand Moving with object grasped,0.9815695285797119,31.0
+210,7.0,31.0,Right hand Moving with object grasped,0.981076717376709,31.0
+211,7.033,31.0,Right hand Moving with object grasped,0.9742614030838013,31.0
+212,7.067,31.0,Right hand Moving with object grasped,0.9742614030838013,31.0
+213,7.1,31.0,Right hand Moving with object grasped,0.9743141531944275,31.0
+214,7.133,31.0,Right hand Moving with object grasped,0.9743141531944275,31.0
+215,7.167,31.0,Right hand Moving with object grasped,0.9771785736083984,31.0
+216,7.2,31.0,Right hand Moving with object grasped,0.9771785736083984,31.0
+217,7.233,31.0,Right hand Moving with object grasped,0.9845842719078064,31.0
+218,7.267,31.0,Right hand Moving with object grasped,0.9842220544815063,31.0
+219,7.3,31.0,Right hand Moving with object grasped,0.9787691831588745,31.0
+220,7.333,31.0,Right hand Moving with object grasped,0.9787691831588745,31.0
+221,7.367,31.0,Right hand Moving with object grasped,0.9840769171714783,31.0
+222,7.4,31.0,Right hand Moving with object grasped,0.9840769171714783,31.0
+223,7.433,31.0,Right hand Moving with object grasped,0.9840769171714783,31.0
+224,7.467,31.0,Right hand Moving with object grasped,0.5816099047660828,31.0
+225,7.5,31.0,Right hand Moving with object grasped,0.9697825908660889,31.0
+226,7.533,31.0,Right hand Moving with object grasped,0.9640641808509827,31.0
+227,7.567,31.0,Right hand Moving with object grasped,0.9721082448959351,31.0
+228,7.6,31.0,Right hand Moving with object grasped,0.9721082448959351,31.0
+229,7.633,31.0,Right hand Moving with object grasped,0.9474504590034485,31.0
+230,7.667,31.0,Right hand Moving with object grasped,0.9474504590034485,31.0
+231,7.7,31.0,Right hand Moving with object grasped,0.949333906173706,31.0
+232,7.733,31.0,Right hand Moving with object grasped,0.949333906173706,31.0
+233,7.767,31.0,Right hand Moving with object grasped,0.9643812775611877,31.0
+234,7.8,31.0,Right hand Moving with object grasped,0.9643812775611877,31.0
+235,7.833,31.0,Right hand Moving with object grasped,0.9783783555030823,31.0
+236,7.867,31.0,Right hand Moving with object grasped,0.9783783555030823,31.0
+237,7.9,31.0,Right hand Moving with object grasped,0.8464455604553223,31.0
+238,7.933,31.0,Right hand Moving with object grasped,0.8464455604553223,31.0
+239,7.967,31.0,Right hand Moving with object grasped,0.8523091077804565,31.0
+240,8.0,31.0,Right hand Moving with object grasped,0.8523091077804565,31.0
+241,8.033,31.0,Right hand Moving with object grasped,0.8523091077804565,31.0
+242,8.067,31.0,Right hand Moving with object grasped,0.9557355046272278,31.0
+243,8.1,31.0,Right hand Moving with object grasped,0.9073092937469482,31.0
+244,8.133,31.0,Right hand Moving with object grasped,0.9073092937469482,31.0
+245,8.167,31.0,Right hand Moving with object grasped,0.9351298213005066,31.0
+246,8.2,31.0,Right hand Moving with object grasped,0.9351298213005066,31.0
+247,8.233,31.0,Right hand Moving with object grasped,0.9622832536697388,31.0
+248,8.267,31.0,Right hand Moving with object grasped,0.9622832536697388,31.0
+249,8.3,31.0,Right hand Moving with object grasped,0.9664867520332336,31.0
+250,8.333,31.0,Right hand Moving with object grasped,0.9725172519683838,31.0
+251,8.367,31.0,Right hand Moving with object grasped,0.9725172519683838,31.0
+252,8.4,31.0,Right hand Moving with object grasped,0.9725172519683838,31.0
+253,8.433,31.0,Right hand Moving with object grasped,0.971670925617218,31.0
+254,8.467,31.0,Right hand Moving with object grasped,0.9858059287071228,31.0
+255,8.5,31.0,Right hand Moving with object grasped,0.9858059287071228,31.0
+256,8.533,31.0,Right hand Moving with object grasped,0.981906533241272,31.0
+257,8.567,31.0,Right hand Moving with object grasped,0.9515886306762695,31.0
+258,8.6,31.0,Right hand Moving with object grasped,0.951483428478241,31.0
+259,8.633,31.0,Right hand Moving with object grasped,0.9799017906188965,31.0
+260,8.667,31.0,Right hand Moving with object grasped,0.9799017906188965,31.0
+261,8.7,31.0,Right hand Moving with object grasped,0.9819380044937134,31.0
+262,8.733,31.0,Right hand Moving with object grasped,0.9819380044937134,31.0
+263,8.767,31.0,Right hand Moving with object grasped,0.9870412349700928,31.0
+264,8.8,31.0,Right hand Moving with object grasped,0.9870412349700928,31.0
+265,8.833,31.0,Right hand Moving with object grasped,0.9834522604942322,31.0
+266,8.867,31.0,Right hand Moving with object grasped,0.9834522604942322,31.0
+267,8.9,31.0,Right hand Moving with object grasped,0.976934015750885,31.0
+268,8.933,31.0,Right hand Moving with object grasped,0.976934015750885,31.0
+269,8.967,31.0,Right hand Moving with object grasped,0.9833600521087646,31.0
+270,9.0,31.0,Right hand Moving with object grasped,0.9833600521087646,31.0
+271,9.033,31.0,Right hand Moving with object grasped,0.9643937945365906,31.0
+272,9.067,31.0,Right hand Moving with object grasped,0.9643937945365906,31.0
+273,9.1,31.0,Right hand Moving with object grasped,0.9926693439483643,31.0
+274,9.133,31.0,Right hand Moving with object grasped,0.9926693439483643,31.0
+275,9.167,31.0,Right hand Moving with object grasped,0.9926693439483643,31.0
+276,9.2,31.0,Right hand Moving with object grasped,0.9971197843551636,31.0
+277,9.233,31.0,Right hand Moving with object grasped,0.9934626817703247,31.0
+278,9.267,31.0,Right hand Moving with object grasped,0.9935826659202576,31.0
+279,9.3,31.0,Right hand Moving with object grasped,0.9898757338523865,31.0
+280,9.333,31.0,Right hand Moving with object grasped,0.9898757338523865,31.0
+281,9.367,31.0,Right hand Moving with object grasped,0.9898474812507629,31.0
+282,9.4,31.0,Right hand Moving with object grasped,0.9865213632583618,31.0
+283,9.433,31.0,Right hand Moving with object grasped,0.9750245213508606,31.0
+284,9.467,31.0,Right hand Moving with object grasped,0.9750245213508606,31.0
+285,9.5,31.0,Right hand Moving with object grasped,0.9846707582473755,31.0
+286,9.533,31.0,Right hand Moving with object grasped,0.9846707582473755,31.0
+287,9.567,31.0,Right hand Moving with object grasped,0.9882838726043701,31.0
+288,9.6,31.0,Right hand Moving with object grasped,0.9882838726043701,31.0
+289,9.633,31.0,Right hand Moving with object grasped,0.9935911893844604,31.0
+290,9.667,31.0,Right hand Moving with object grasped,0.9935911893844604,31.0
+291,9.7,31.0,Right hand Moving with object grasped,0.9943960905075073,31.0
+292,9.733,31.0,Right hand Moving with object grasped,0.9943960905075073,31.0
+293,9.767,31.0,Right hand Moving with object grasped,0.9917201995849609,31.0
+294,9.8,31.0,Right hand Moving with object grasped,0.9947463274002075,31.0
+295,9.833,31.0,Right hand Moving with object grasped,0.9845787286758423,31.0
+296,9.867,31.0,Right hand Moving with object grasped,0.9845787286758423,31.0
+297,9.9,31.0,Right hand Moving with object grasped,0.9845787286758423,31.0
+298,9.933,31.0,Right hand Moving with object grasped,0.9858548045158386,31.0
+299,9.967,31.0,Right hand Moving with object grasped,0.9805015921592712,31.0
+300,10.0,31.0,Right hand Moving with object grasped,0.9878831505775452,31.0
+301,10.033,31.0,Right hand Moving with object grasped,0.9929424524307251,31.0
+302,10.067,31.0,Right hand Moving with object grasped,0.9929424524307251,31.0
+303,10.1,31.0,Right hand Moving with object grasped,0.9891310930252075,31.0
+304,10.133,31.0,Right hand Moving with object grasped,0.9891310930252075,31.0
+305,10.167,31.0,Right hand Moving with object grasped,0.9934125542640686,31.0
+306,10.2,31.0,Right hand Moving with object grasped,0.9934125542640686,31.0
+307,10.233,31.0,Right hand Moving with object grasped,0.9934125542640686,31.0
+308,10.267,31.0,Right hand Moving with object grasped,0.9728579521179199,31.0
+309,10.3,31.0,Right hand Moving with object grasped,0.9751333594322205,31.0
+310,10.333,31.0,Right hand Moving with object grasped,0.9724416136741638,31.0
+311,10.367,31.0,Right hand Moving with object grasped,0.9911031723022461,31.0
+312,10.4,31.0,Right hand Moving with object grasped,0.9902837872505188,31.0
+313,10.433,31.0,Right hand Moving with object grasped,0.9923607707023621,31.0
+314,10.467,31.0,Right hand Moving with object grasped,0.9923607707023621,31.0
+315,10.5,31.0,Right hand Moving with object grasped,0.9929589033126831,31.0
+316,10.533,31.0,Right hand Moving with object grasped,0.9929589033126831,31.0
+317,10.567,31.0,Right hand Moving with object grasped,0.9889330863952637,31.0
+318,10.6,31.0,Right hand Moving with object grasped,0.9889330863952637,31.0
+319,10.633,31.0,Right hand Moving with object grasped,0.9793440699577332,31.0
+320,10.667,31.0,Right hand Moving with object grasped,0.9738315343856812,31.0
+321,10.7,31.0,Right hand Moving with object grasped,0.9855786561965942,31.0
+322,10.733,31.0,Right hand Moving with object grasped,0.9855786561965942,31.0
+323,10.767,31.0,Right hand Moving with object grasped,0.9800764918327332,31.0
+324,10.8,31.0,Right hand Moving with object grasped,0.9800764918327332,31.0
+325,10.833,31.0,Right hand Moving with object grasped,0.9800764918327332,31.0
+326,10.867,31.0,Right hand Moving with object grasped,0.9800764918327332,31.0
+327,10.9,31.0,Right hand Moving with object grasped,0.9866676330566406,31.0
+328,10.933,31.0,Right hand Moving with object grasped,0.9866676330566406,31.0
+329,10.967,31.0,Right hand Moving with object grasped,0.9866558313369751,31.0
+330,11.0,31.0,Right hand Moving with object grasped,0.9866558313369751,31.0
+331,11.033,31.0,Right hand Moving with object grasped,0.9713160395622253,31.0
+332,11.067,31.0,Right hand Moving with object grasped,0.9713160395622253,31.0
+333,11.1,31.0,Right hand Moving with object grasped,0.9713160395622253,31.0
+334,11.133,31.0,Right hand Moving with object grasped,0.9713160395622253,31.0
+335,11.167,31.0,Right hand Moving with object grasped,0.9557710886001587,31.0
+336,11.2,31.0,Right hand Moving with object grasped,0.9702121019363403,31.0
+337,11.233,31.0,Right hand Moving with object grasped,0.9696100950241089,31.0
+338,11.267,31.0,Right hand Moving with object grasped,0.9696100950241089,31.0
+339,11.3,31.0,Right hand Moving with object grasped,0.9846989512443542,31.0
+340,11.333,31.0,Right hand Moving with object grasped,0.9846989512443542,31.0
+341,11.367,31.0,Right hand Moving with object grasped,0.9775852560997009,31.0
+342,11.4,31.0,Right hand Moving with object grasped,0.9775852560997009,31.0
+343,11.433,31.0,Right hand Moving with object grasped,0.9808114767074585,31.0
+344,11.467,31.0,Right hand Moving with object grasped,0.9808114767074585,31.0
+345,11.5,31.0,Right hand Moving with object grasped,0.9853970408439636,31.0
+346,11.533,31.0,Right hand Moving with object grasped,0.9853970408439636,31.0
+347,11.567,31.0,Right hand Moving with object grasped,0.9719669222831726,31.0
+348,11.6,31.0,Right hand Moving with object grasped,0.9719669222831726,31.0
+349,11.633,31.0,Right hand Moving with object grasped,0.9897261261940002,31.0
+350,11.667,31.0,Right hand Moving with object grasped,0.9897261261940002,31.0
+351,11.7,31.0,Right hand Moving with object grasped,0.9911988377571106,31.0
+352,11.733,31.0,Right hand Moving with object grasped,0.9911988377571106,31.0
+353,11.767,31.0,Right hand Moving with object grasped,0.9895323514938354,31.0
+354,11.8,31.0,Right hand Moving with object grasped,0.9895323514938354,31.0
+355,11.833,31.0,Right hand Moving with object grasped,0.9938032627105713,31.0
+356,11.867,31.0,Right hand Moving with object grasped,0.9938032627105713,31.0
+357,11.9,31.0,Right hand Moving with object grasped,0.9937815070152283,31.0
+358,11.933,31.0,Right hand Moving with object grasped,0.9937815070152283,31.0
+359,11.967,31.0,Right hand Moving with object grasped,0.9937815070152283,31.0
+360,12.0,31.0,Right hand Moving with object grasped,0.9903839826583862,31.0
+361,12.033,31.0,Right hand Moving with object grasped,0.9903839826583862,31.0
+362,12.067,31.0,Right hand Moving with object grasped,0.9903839826583862,31.0
+363,12.1,31.0,Right hand Moving with object grasped,0.9904261231422424,31.0
+364,12.133,31.0,Right hand Moving with object grasped,0.9905217885971069,31.0
+365,12.167,31.0,Right hand Moving with object grasped,0.9908342957496643,31.0
+366,12.2,31.0,Right hand Moving with object grasped,0.9908342957496643,31.0
+367,12.233,31.0,Right hand Moving with object grasped,0.9908342957496643,31.0
+368,12.267,31.0,Right hand Moving with object grasped,0.9908342957496643,31.0
+369,12.3,31.0,Right hand Moving with object grasped,0.9935010075569153,31.0
+370,12.333,31.0,Right hand Moving with object grasped,0.9935010075569153,31.0
+371,12.367,31.0,Right hand Moving with object grasped,0.9910311698913574,31.0
+372,12.4,31.0,Right hand Moving with object grasped,0.9910311698913574,31.0
+373,12.433,31.0,Right hand Moving with object grasped,0.9929232597351074,31.0
+374,12.467,31.0,Right hand Moving with object grasped,0.9929232597351074,31.0
+375,12.5,31.0,Right hand Moving with object grasped,0.9961148500442505,31.0
+376,12.533,31.0,Right hand Moving with object grasped,0.9961148500442505,31.0
+377,12.567,31.0,Right hand Moving with object grasped,0.9935838580131531,31.0
+378,12.6,31.0,Right hand Moving with object grasped,0.9935838580131531,31.0
+379,12.633,31.0,Right hand Moving with object grasped,0.9904419779777527,31.0
+380,12.667,31.0,Right hand Moving with object grasped,0.9904419779777527,31.0
+381,12.7,31.0,Right hand Moving with object grasped,0.9904419779777527,31.0
+382,12.733,31.0,Right hand Moving with object grasped,0.9904419779777527,31.0
+383,12.767,31.0,Right hand Moving with object grasped,0.9894540309906006,31.0
+384,12.8,31.0,Right hand Moving with object grasped,0.9918903112411499,31.0
+385,12.833,31.0,Right hand Moving with object grasped,0.9918903112411499,31.0
+386,12.867,31.0,Right hand Moving with object grasped,0.9918903112411499,31.0
+387,12.9,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+388,12.933,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+389,12.967,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+390,13.0,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+391,13.033,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+392,13.067,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+393,13.1,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+394,13.133,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+395,13.167,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+396,13.2,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+397,13.233,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+398,13.267,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+399,13.3,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+400,13.333,31.0,Right hand Moving with object grasped,0.9897403717041016,31.0
+401,13.367,31.0,Right hand Moving with object grasped,0.9895853400230408,31.0
+402,13.4,31.0,Right hand Moving with object grasped,0.9895853400230408,31.0
+403,13.433,31.0,Right hand Moving with object grasped,0.9895853400230408,31.0
+404,13.467,31.0,Right hand Moving with object grasped,0.9895853400230408,31.0
+405,13.5,31.0,Right hand Moving with object grasped,0.9895853400230408,31.0
+406,13.533,31.0,Right hand Moving with object grasped,0.9895853400230408,31.0
+407,13.567,31.0,Right hand Moving with object grasped,0.9911280870437622,31.0
+408,13.6,31.0,Right hand Moving with object grasped,0.9911280870437622,31.0
+409,13.633,31.0,Right hand Moving with object grasped,0.9871926307678223,31.0
+410,13.667,31.0,Right hand Moving with object grasped,0.9871926307678223,31.0
+411,13.7,31.0,Right hand Moving with object grasped,0.9871926307678223,31.0
+412,13.733,31.0,Right hand Moving with object grasped,0.9871926307678223,31.0
+413,13.767,31.0,Right hand Moving with object grasped,0.9871926307678223,31.0
+414,13.8,31.0,Right hand Moving with object grasped,0.9871926307678223,31.0
+415,13.833,31.0,Right hand Moving with object grasped,0.98699551820755,31.0
+416,13.867,31.0,Right hand Moving with object grasped,0.98699551820755,31.0
+417,13.9,31.0,Right hand Moving with object grasped,0.9871390461921692,31.0
+418,13.933,31.0,Right hand Moving with object grasped,0.9871390461921692,31.0
+419,13.967,31.0,Right hand Moving with object grasped,0.9947721362113953,31.0
+420,14.0,31.0,Right hand Moving with object grasped,0.9947721362113953,31.0
+421,14.033,31.0,Right hand Moving with object grasped,0.9947368502616882,31.0
+422,14.067,31.0,Right hand Moving with object grasped,0.9947368502616882,31.0
+423,14.1,31.0,Right hand Moving with object grasped,0.9791897535324097,31.0
+424,14.133,31.0,Right hand Moving with object grasped,0.9791897535324097,31.0
+425,14.167,31.0,Right hand Moving with object grasped,0.9947368502616882,31.0
+426,14.2,31.0,Right hand Moving with object grasped,0.9947368502616882,31.0
+427,14.233,31.0,Right hand Moving with object grasped,0.9945716261863708,31.0
+428,14.267,31.0,Right hand Moving with object grasped,0.9946566820144653,31.0
+429,14.3,31.0,Right hand Moving with object grasped,0.9945358037948608,31.0
+430,14.333,31.0,Right hand Moving with object grasped,0.9945358037948608,31.0
+431,14.367,31.0,Right hand Moving with object grasped,0.9945358037948608,31.0
+432,14.4,31.0,Right hand Moving with object grasped,0.9929336309432983,31.0
+433,14.433,31.0,Right hand Moving with object grasped,0.9945358037948608,31.0
+434,14.467,31.0,Right hand Moving with object grasped,0.9928237199783325,31.0
+435,14.5,31.0,Right hand Moving with object grasped,0.9929336309432983,31.0
+436,14.533,31.0,Right hand Moving with object grasped,0.9929336309432983,31.0
+437,14.567,31.0,Right hand Moving with object grasped,0.9937663078308105,31.0
+438,14.6,31.0,Right hand Moving with object grasped,0.9825078845024109,31.0
+439,14.633,31.0,Right hand Moving with object grasped,0.9942446351051331,31.0
+440,14.667,31.0,Right hand Moving with object grasped,0.9942446351051331,31.0
+441,14.7,31.0,Right hand Moving with object grasped,0.9942446351051331,31.0
+442,14.733,31.0,Right hand Moving with object grasped,0.9942446351051331,31.0
+443,14.767,31.0,Right hand Moving with object grasped,0.9792869091033936,31.0
+444,14.8,31.0,Right hand Moving with object grasped,0.9792869091033936,31.0
+445,14.833,31.0,Right hand Moving with object grasped,0.9792869091033936,31.0
+446,14.867,31.0,Right hand Moving with object grasped,0.9792869091033936,31.0
+447,14.9,31.0,Right hand Moving with object grasped,0.9792869091033936,31.0
+448,14.933,31.0,Right hand Moving with object grasped,0.976405918598175,31.0
+449,14.967,31.0,Right hand Moving with object grasped,0.9792869091033936,31.0
+450,15.0,31.0,Right hand Moving with object grasped,0.9792869091033936,31.0
+451,15.033,31.0,Right hand Moving with object grasped,0.9804151058197021,31.0
+452,15.067,31.0,Right hand Moving with object grasped,0.9804151058197021,31.0
+453,15.1,31.0,Right hand Moving with object grasped,0.9687972664833069,31.0
+454,15.133,31.0,Right hand Moving with object grasped,0.9790617823600769,31.0
+455,15.167,31.0,Right hand Moving with object grasped,0.9930263757705688,31.0
+456,15.2,31.0,Right hand Moving with object grasped,0.9934660792350769,31.0
+457,15.233,31.0,Right hand Moving with object grasped,0.9399420619010925,31.0
+458,15.267,31.0,Right hand Moving with object grasped,0.9399420619010925,31.0
+459,15.3,31.0,Right hand Moving with object grasped,0.9389768838882446,31.0
+460,15.333,31.0,Right hand Moving with object grasped,0.9357405304908752,31.0
+461,15.367,31.0,Right hand Moving with object grasped,0.9389620423316956,31.0
+462,15.4,31.0,Right hand Moving with object grasped,0.956139087677002,31.0
+463,15.433,31.0,Right hand Moving with object grasped,0.9502397179603577,31.0
+464,15.467,31.0,Right hand Moving with object grasped,0.9475674629211426,31.0
+465,15.5,31.0,Right hand Moving with object grasped,0.9782080054283142,31.0
+466,15.533,31.0,Right hand Moving with object grasped,0.9782080054283142,31.0
+467,15.567,31.0,Right hand Moving with object grasped,0.9770876169204712,31.0
+468,15.6,31.0,Right hand Moving with object grasped,0.9770876169204712,31.0
+469,15.633,31.0,Right hand Moving with object grasped,0.6748490929603577,41.0
+470,15.667,31.0,Right hand Moving with object grasped,0.5651070475578308,41.0
+471,15.7,31.0,Right hand Moving with object grasped,0.5362975001335144,41.0
+472,15.733,31.0,Right hand Moving with object grasped,0.6035231351852417,41.0
+473,15.767,41.0,Right hand leaving the object,0.5924758911132812,41.0
+474,15.8,41.0,Right hand leaving the object,0.5915564894676208,41.0
+475,15.833,41.0,Right hand leaving the object,0.632330596446991,41.0
+476,15.867,41.0,Right hand leaving the object,0.6397775411605835,41.0
+477,15.9,41.0,Right hand leaving the object,0.6467286348342896,41.0
+478,15.933,41.0,Right hand leaving the object,0.6467286348342896,41.0
+479,15.967,41.0,Right hand leaving the object,0.6403482556343079,41.0
+480,16.0,41.0,Right hand leaving the object,0.6403482556343079,41.0
+481,16.033,41.0,Right hand leaving the object,0.6403482556343079,41.0
+482,16.067,41.0,Right hand leaving the object,0.6351491212844849,41.0
+483,16.1,41.0,Right hand leaving the object,0.5183200836181641,41.0
+484,16.133,41.0,Right hand leaving the object,0.5052193403244019,41.0
+485,16.167,41.0,Right hand leaving the object,0.5282281041145325,41.0
+486,16.2,41.0,Right hand leaving the object,0.5194694399833679,41.0
+487,16.233,41.0,Right hand leaving the object,0.5337392091751099,41.0
+488,16.267,41.0,Right hand leaving the object,0.527614414691925,41.0
+489,16.3,41.0,Right hand leaving the object,0.5133708715438843,41.0
+490,16.333,41.0,Right hand leaving the object,0.5060190558433533,41.0
+491,16.367,41.0,Right hand leaving the object,0.5109043717384338,41.0
+492,16.4,41.0,Right hand leaving the object,0.8576135635375977,41.0
+493,16.433,41.0,Right hand leaving the object,0.5393673777580261,41.0
+494,16.467,41.0,Right hand leaving the object,0.60915207862854,41.0
+495,16.5,41.0,Right hand leaving the object,0.60915207862854,41.0
+496,16.533,41.0,Right hand leaving the object,0.5129498243331909,41.0
+497,16.567,41.0,Right hand leaving the object,0.5129498243331909,11.0
+498,16.6,41.0,Right hand leaving the object,0.6651188135147095,11.0
+499,16.633,41.0,Right hand leaving the object,0.6651188135147095,11.0
+500,16.667,31.0,Right hand Moving with object grasped,0.6651188135147095,11.0
+501,16.7,31.0,Right hand Moving with object grasped,0.5760339498519897,11.0
+502,16.733,31.0,Right hand Moving with object grasped,0.585810124874115,11.0
+503,16.767,31.0,Right hand Moving with object grasped,0.5470350384712219,11.0
+504,16.8,31.0,Right hand Moving with object grasped,0.5470350384712219,11.0
+505,16.833,31.0,Right hand Moving with object grasped,0.5192739963531494,11.0
+506,16.867,31.0,Right hand Moving with object grasped,0.5192739963531494,11.0
+507,16.9,31.0,Right hand Moving with object grasped,0.5615714192390442,11.0
+508,16.933,31.0,Right hand Moving with object grasped,0.5615714192390442,11.0
+509,16.967,31.0,Right hand Moving with object grasped,0.5631749629974365,11.0
+510,17.0,31.0,Right hand Moving with object grasped,0.5631749629974365,11.0
+511,17.033,31.0,Right hand Moving with object grasped,0.5906707048416138,11.0
+512,17.067,31.0,Right hand Moving with object grasped,0.5906707048416138,11.0
+513,17.1,11.0,Right hand Moving empty,0.7212759852409363,11.0
+514,17.133,11.0,Right hand Moving empty,0.7212759852409363,11.0
+515,17.167,11.0,Right hand Moving empty,0.6264156699180603,11.0
+516,17.2,11.0,Right hand Moving empty,0.6264156699180603,11.0
+517,17.233,11.0,Right hand Moving empty,0.5499641299247742,11.0
+518,17.267,11.0,Right hand Moving empty,0.5536983013153076,11.0
+519,17.3,11.0,Right hand Moving empty,0.6230987906455994,11.0
+520,17.333,11.0,Right hand Moving empty,0.6230987906455994,11.0
+521,17.367,11.0,Right hand Moving empty,0.6017733812332153,11.0
+522,17.4,11.0,Right hand Moving empty,0.6017733812332153,11.0
+523,17.433,11.0,Right hand Moving empty,0.6139538884162903,11.0
+524,17.467,11.0,Right hand Moving empty,0.6139538884162903,11.0
+525,17.5,11.0,Right hand Moving empty,0.6139538884162903,11.0
+526,17.533,11.0,Right hand Moving empty,0.6104282736778259,11.0
+527,17.567,11.0,Right hand Moving empty,0.6104282736778259,11.0
+528,17.6,11.0,Right hand Moving empty,0.6886301636695862,11.0
+529,17.633,11.0,Right hand Moving empty,0.5795801877975464,11.0
+530,17.667,11.0,Right hand Moving empty,0.5795801877975464,11.0
+531,17.7,11.0,Right hand Moving empty,0.8569973707199097,11.0
+532,17.733,11.0,Right hand Moving empty,0.8569973707199097,11.0
+533,17.767,11.0,Right hand Moving empty,0.6045804619789124,11.0
+534,17.8,11.0,Right hand Moving empty,0.6045804619789124,11.0
+535,17.833,11.0,Right hand Moving empty,0.6258065700531006,11.0
+536,17.867,11.0,Right hand Moving empty,0.6258065700531006,11.0
+537,17.9,11.0,Right hand Moving empty,0.610262393951416,11.0
+538,17.933,11.0,Right hand Moving empty,0.610345721244812,11.0
+539,17.967,11.0,Right hand Moving empty,0.6604108810424805,11.0
+540,18.0,11.0,Right hand Moving empty,0.6514599919319153,11.0
+541,18.033,11.0,Right hand Moving empty,0.6751448512077332,11.0
+542,18.067,11.0,Right hand Moving empty,0.6751448512077332,11.0
+543,18.1,11.0,Right hand Moving empty,0.6047645211219788,11.0
+544,18.133,11.0,Right hand Moving empty,0.6047645211219788,11.0
+545,18.167,11.0,Right hand Moving empty,0.8140446543693542,11.0
+546,18.2,11.0,Right hand Moving empty,0.8140446543693542,11.0
+547,18.233,11.0,Right hand Moving empty,0.8149861097335815,11.0
+548,18.267,11.0,Right hand Moving empty,0.8149861097335815,11.0
+549,18.3,11.0,Right hand Moving empty,0.8144662380218506,11.0
+550,18.333,11.0,Right hand Moving empty,0.8144662380218506,11.0
+551,18.367,11.0,Right hand Moving empty,0.8144662380218506,11.0
+552,18.4,11.0,Right hand Moving empty,0.750659704208374,11.0
+553,18.433,11.0,Right hand Moving empty,0.750659704208374,11.0
+554,18.467,11.0,Right hand Moving empty,0.8427212238311768,11.0
+555,18.5,11.0,Right hand Moving empty,0.858501136302948,11.0
+556,18.533,11.0,Right hand Moving empty,0.858501136302948,11.0
+557,18.567,11.0,Right hand Moving empty,0.7763125896453857,11.0
+558,18.6,11.0,Right hand Moving empty,0.7763125896453857,11.0
+559,18.633,11.0,Right hand Moving empty,0.768380343914032,11.0
+560,18.667,11.0,Right hand Moving empty,0.768380343914032,11.0
+561,18.7,11.0,Right hand Moving empty,0.7775365114212036,11.0
+562,18.733,11.0,Right hand Moving empty,0.7552339434623718,11.0
+563,18.767,11.0,Right hand Moving empty,0.7552339434623718,11.0
+564,18.8,11.0,Right hand Moving empty,0.7552339434623718,11.0
+565,18.833,11.0,Right hand Moving empty,0.8308300971984863,11.0
+566,18.867,11.0,Right hand Moving empty,0.8308300971984863,11.0
+567,18.9,11.0,Right hand Moving empty,0.7680960893630981,11.0
+568,18.933,11.0,Right hand Moving empty,0.7680960893630981,11.0
+569,18.967,11.0,Right hand Moving empty,0.8260282278060913,11.0
+570,19.0,11.0,Right hand Moving empty,0.8280569911003113,11.0
+571,19.033,11.0,Right hand Moving empty,0.6999425292015076,11.0
+572,19.067,11.0,Right hand Moving empty,0.6999425292015076,11.0
+573,19.1,11.0,Right hand Moving empty,0.8196986317634583,11.0
+574,19.133,11.0,Right hand Moving empty,0.8196986317634583,11.0
+575,19.167,11.0,Right hand Moving empty,0.8217591047286987,11.0
+576,19.2,11.0,Right hand Moving empty,0.8217591047286987,11.0
+577,19.233,11.0,Right hand Moving empty,0.8217591047286987,11.0
+578,19.267,11.0,Right hand Moving empty,0.8064588308334351,11.0
+579,19.3,11.0,Right hand Moving empty,0.8064588308334351,11.0
+580,19.333,11.0,Right hand Moving empty,0.8064588308334351,11.0
+581,19.367,11.0,Right hand Moving empty,0.8267537355422974,11.0
+582,19.4,11.0,Right hand Moving empty,0.8267537355422974,11.0
+583,19.433,11.0,Right hand Moving empty,0.8377856016159058,11.0
+584,19.467,11.0,Right hand Moving empty,0.8377856016159058,11.0
+585,19.5,11.0,Right hand Moving empty,0.8152582049369812,11.0
+586,19.533,11.0,Right hand Moving empty,0.8152582049369812,11.0
+587,19.567,11.0,Right hand Moving empty,0.8377846479415894,11.0
+588,19.6,11.0,Right hand Moving empty,0.8377856016159058,11.0
+589,19.633,11.0,Right hand Moving empty,0.8793558478355408,11.0
+590,19.667,11.0,Right hand Moving empty,0.8793558478355408,11.0
+591,19.7,11.0,Right hand Moving empty,0.8311787247657776,11.0
+592,19.733,11.0,Right hand Moving empty,0.8311787247657776,11.0
+593,19.767,11.0,Right hand Moving empty,0.8714240789413452,11.0
+594,19.8,11.0,Right hand Moving empty,0.8714240789413452,11.0
+595,19.833,11.0,Right hand Moving empty,0.8730231523513794,11.0
+596,19.867,11.0,Right hand Moving empty,0.8730231523513794,11.0
+597,19.9,11.0,Right hand Moving empty,0.8204938173294067,11.0
+598,19.933,11.0,Right hand Moving empty,0.8435208201408386,11.0
+599,19.967,11.0,Right hand Moving empty,0.8711993098258972,11.0
+600,20.0,11.0,Right hand Moving empty,0.9111220836639404,11.0
+601,20.033,11.0,Right hand Moving empty,0.8739497065544128,11.0
+602,20.067,11.0,Right hand Moving empty,0.9111220836639404,11.0
+603,20.1,11.0,Right hand Moving empty,0.9111220836639404,11.0
+604,20.133,11.0,Right hand Moving empty,0.9144158959388733,11.0
+605,20.167,11.0,Right hand Moving empty,0.9144158959388733,11.0
+606,20.2,11.0,Right hand Moving empty,0.8932816386222839,11.0
+607,20.233,11.0,Right hand Moving empty,0.8932816386222839,11.0
+608,20.267,11.0,Right hand Moving empty,0.8468462228775024,11.0
+609,20.3,11.0,Right hand Moving empty,0.8632137179374695,11.0
+610,20.333,11.0,Right hand Moving empty,0.8632137179374695,11.0
+611,20.367,11.0,Right hand Moving empty,0.8743791580200195,11.0
+612,20.4,11.0,Right hand Moving empty,0.8743791580200195,11.0
+613,20.433,11.0,Right hand Moving empty,0.8451644778251648,11.0
+614,20.467,11.0,Right hand Moving empty,0.8451644778251648,11.0
+615,20.5,11.0,Right hand Moving empty,0.8909956216812134,11.0
+616,20.533,11.0,Right hand Moving empty,0.8909956216812134,11.0
+617,20.567,11.0,Right hand Moving empty,0.8937764167785645,11.0
+618,20.6,11.0,Right hand Moving empty,0.8937764167785645,11.0
+619,20.633,11.0,Right hand Moving empty,0.8921522498130798,11.0
+620,20.667,11.0,Right hand Moving empty,0.8921522498130798,11.0
+621,20.7,11.0,Right hand Moving empty,0.894739031791687,11.0
+622,20.733,11.0,Right hand Moving empty,0.7984257340431213,11.0
+623,20.767,11.0,Right hand Moving empty,0.7984257340431213,11.0
+624,20.8,11.0,Right hand Moving empty,0.7984257340431213,11.0
+625,20.833,11.0,Right hand Moving empty,0.8791088461875916,11.0
+626,20.867,11.0,Right hand Moving empty,0.8791088461875916,11.0
+627,20.9,11.0,Right hand Moving empty,0.8622367978096008,11.0
+628,20.933,11.0,Right hand Moving empty,0.8622367978096008,11.0
+629,20.967,11.0,Right hand Moving empty,0.8622367978096008,11.0
+630,21.0,11.0,Right hand Moving empty,0.9256224632263184,11.0
+631,21.033,11.0,Right hand Moving empty,0.9256224632263184,11.0
+632,21.067,11.0,Right hand Moving empty,0.9256224632263184,11.0
+633,21.1,11.0,Right hand Moving empty,0.9256224632263184,11.0
+634,21.133,11.0,Right hand Moving empty,0.9256224632263184,11.0
+635,21.167,11.0,Right hand Moving empty,0.9212220311164856,11.0
+636,21.2,11.0,Right hand Moving empty,0.9212220311164856,11.0
+637,21.233,11.0,Right hand Moving empty,0.9261735677719116,11.0
+638,21.267,11.0,Right hand Moving empty,0.9261735677719116,11.0
+639,21.3,11.0,Right hand Moving empty,0.9212220311164856,11.0
+640,21.333,11.0,Right hand Moving empty,0.9212220311164856,11.0
+641,21.367,11.0,Right hand Moving empty,0.9097075462341309,11.0
+642,21.4,11.0,Right hand Moving empty,0.926194429397583,11.0
+643,21.433,11.0,Right hand Moving empty,0.9037508368492126,11.0
+644,21.467,11.0,Right hand Moving empty,0.9037508368492126,11.0
+645,21.5,11.0,Right hand Moving empty,0.9212441444396973,11.0
+646,21.533,11.0,Right hand Moving empty,0.9212441444396973,11.0
+647,21.567,11.0,Right hand Moving empty,0.9212441444396973,11.0
+648,21.6,11.0,Right hand Moving empty,0.9212441444396973,11.0
+649,21.633,11.0,Right hand Moving empty,0.9212441444396973,11.0
+650,21.667,11.0,Right hand Moving empty,0.9212441444396973,11.0
+651,21.7,11.0,Right hand Moving empty,0.926194429397583,11.0
+652,21.733,11.0,Right hand Moving empty,0.926194429397583,11.0
+653,21.767,11.0,Right hand Moving empty,0.9271200299263,11.0
+654,21.8,11.0,Right hand Moving empty,0.9271200299263,11.0
+655,21.833,11.0,Right hand Moving empty,0.9271200299263,11.0
+656,21.867,11.0,Right hand Moving empty,0.9271200299263,11.0
+657,21.9,11.0,Right hand Moving empty,0.9271200299263,11.0
+658,21.933,11.0,Right hand Moving empty,0.9254963397979736,11.0
+659,21.967,11.0,Right hand Moving empty,0.8526647686958313,11.0
+660,22.0,11.0,Right hand Moving empty,0.8526647686958313,11.0
+661,22.033,11.0,Right hand Moving empty,0.8293963074684143,11.0
+662,22.067,11.0,Right hand Moving empty,0.8293963074684143,11.0
+663,22.1,11.0,Right hand Moving empty,0.8505050539970398,11.0
+664,22.133,11.0,Right hand Moving empty,0.8505050539970398,11.0
+665,22.167,11.0,Right hand Moving empty,0.8491366505622864,11.0
+666,22.2,11.0,Right hand Moving empty,0.8504579067230225,11.0
+667,22.233,11.0,Right hand Moving empty,0.8533567786216736,11.0
+668,22.267,11.0,Right hand Moving empty,0.8533567786216736,11.0
+669,22.3,11.0,Right hand Moving empty,0.8223788738250732,11.0
+670,22.333,11.0,Right hand Moving empty,0.691469669342041,11.0
+671,22.367,11.0,Right hand Moving empty,0.691469669342041,11.0
+672,22.4,11.0,Right hand Moving empty,0.6779441833496094,11.0
+673,22.433,11.0,Right hand Moving empty,0.5669264197349548,11.0
+674,22.467,11.0,Right hand Moving empty,0.5669264197349548,11.0
+675,22.5,11.0,Right hand Moving empty,0.4090823233127594,11.0
+676,22.533,11.0,Right hand Moving empty,0.4090823233127594,11.0
+677,22.567,11.0,Right hand Moving empty,0.6345422267913818,21.0
+678,22.6,11.0,Right hand Moving empty,0.63934326171875,21.0
+679,22.633,21.0,Right hand Grasping,0.72743159532547,21.0
+680,22.667,21.0,Right hand Grasping,0.7171887755393982,21.0
+681,22.7,21.0,Right hand Grasping,0.7171887755393982,21.0
+682,22.733,21.0,Right hand Grasping,0.7171887755393982,21.0
+683,22.767,21.0,Right hand Grasping,0.7171711325645447,21.0
+684,22.8,21.0,Right hand Grasping,0.7044604420661926,21.0
+685,22.833,21.0,Right hand Grasping,0.6873388290405273,21.0
+686,22.867,21.0,Right hand Grasping,0.7131626605987549,21.0
+687,22.9,21.0,Right hand Grasping,0.6748865842819214,21.0
+688,22.933,21.0,Right hand Grasping,0.6873388290405273,21.0
+689,22.967,21.0,Right hand Grasping,0.7476343512535095,21.0
+690,23.0,21.0,Right hand Grasping,0.7476343512535095,21.0
+691,23.033,21.0,Right hand Grasping,0.7248960733413696,21.0
+692,23.067,21.0,Right hand Grasping,0.7324532270431519,21.0
+693,23.1,21.0,Right hand Grasping,0.7324532270431519,21.0
+694,23.133,21.0,Right hand Grasping,0.7345840930938721,21.0
+695,23.167,21.0,Right hand Grasping,0.7164161205291748,21.0
+696,23.2,21.0,Right hand Grasping,0.7164161205291748,21.0
+697,23.233,21.0,Right hand Grasping,0.7182773947715759,21.0
+698,23.267,21.0,Right hand Grasping,0.7182773947715759,21.0
+699,23.3,21.0,Right hand Grasping,0.672148585319519,21.0
+700,23.333,21.0,Right hand Grasping,0.6768662929534912,21.0
+701,23.367,21.0,Right hand Grasping,0.6812201142311096,21.0
+702,23.4,21.0,Right hand Grasping,0.5180792212486267,21.0
+703,23.433,21.0,Right hand Grasping,0.8797496557235718,21.0
+704,23.467,31.0,Right hand Moving with object grasped,0.8891352415084839,31.0
+705,23.5,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+706,23.533,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+707,23.567,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+708,23.6,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+709,23.633,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+710,23.667,31.0,Right hand Moving with object grasped,0.9266337752342224,31.0
+711,23.7,31.0,Right hand Moving with object grasped,0.9266337752342224,31.0
+712,23.733,31.0,Right hand Moving with object grasped,0.9266337752342224,31.0
+713,23.767,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+714,23.8,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+715,23.833,31.0,Right hand Moving with object grasped,0.9266337752342224,31.0
+716,23.867,31.0,Right hand Moving with object grasped,0.9266337752342224,31.0
+717,23.9,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+718,23.933,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+719,23.967,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+720,24.0,31.0,Right hand Moving with object grasped,0.9223170280456543,31.0
+721,24.033,31.0,Right hand Moving with object grasped,0.983642578125,31.0
+722,24.067,31.0,Right hand Moving with object grasped,0.983642578125,31.0
+723,24.1,31.0,Right hand Moving with object grasped,0.9740691184997559,31.0
+724,24.133,31.0,Right hand Moving with object grasped,0.9740691184997559,31.0
+725,24.167,31.0,Right hand Moving with object grasped,0.9612218141555786,31.0
+726,24.2,31.0,Right hand Moving with object grasped,0.9740691184997559,31.0
+727,24.233,31.0,Right hand Moving with object grasped,0.9789653420448303,31.0
+728,24.267,31.0,Right hand Moving with object grasped,0.9862536191940308,31.0
+729,24.3,31.0,Right hand Moving with object grasped,0.9792870283126831,31.0
+730,24.333,31.0,Right hand Moving with object grasped,0.9792870283126831,31.0
+731,24.367,31.0,Right hand Moving with object grasped,0.9839984178543091,31.0
+732,24.4,31.0,Right hand Moving with object grasped,0.9839984178543091,31.0
+733,24.433,31.0,Right hand Moving with object grasped,0.9254149794578552,31.0
+734,24.467,31.0,Right hand Moving with object grasped,0.9254149794578552,31.0
+735,24.5,31.0,Right hand Moving with object grasped,0.9254149794578552,31.0
+736,24.533,31.0,Right hand Moving with object grasped,0.9254149794578552,31.0
+737,24.567,31.0,Right hand Moving with object grasped,0.9655554890632629,31.0
+738,24.6,31.0,Right hand Moving with object grasped,0.965662956237793,31.0
+739,24.633,31.0,Right hand Moving with object grasped,0.9424517154693604,31.0
+740,24.667,31.0,Right hand Moving with object grasped,0.9583860039710999,31.0
+741,24.7,31.0,Right hand Moving with object grasped,0.9718471169471741,31.0
+742,24.733,31.0,Right hand Moving with object grasped,0.9718471169471741,31.0
+743,24.767,31.0,Right hand Moving with object grasped,0.9819670915603638,31.0
+744,24.8,31.0,Right hand Moving with object grasped,0.9819670915603638,31.0
+745,24.833,31.0,Right hand Moving with object grasped,0.9794617295265198,31.0
+746,24.867,31.0,Right hand Moving with object grasped,0.9210611581802368,31.0
+747,24.9,31.0,Right hand Moving with object grasped,0.980083703994751,31.0
+748,24.933,31.0,Right hand Moving with object grasped,0.9817740321159363,31.0
+749,24.967,31.0,Right hand Moving with object grasped,0.9567962884902954,31.0
+750,25.0,31.0,Right hand Moving with object grasped,0.9679036736488342,31.0
+751,25.033,31.0,Right hand Moving with object grasped,0.9617536664009094,31.0
+752,25.067,31.0,Right hand Moving with object grasped,0.9617536664009094,31.0
+753,25.1,31.0,Right hand Moving with object grasped,0.9795513153076172,31.0
+754,25.133,31.0,Right hand Moving with object grasped,0.9795513153076172,31.0
+755,25.167,31.0,Right hand Moving with object grasped,0.9903342127799988,31.0
+756,25.2,31.0,Right hand Moving with object grasped,0.9903342127799988,31.0
+757,25.233,31.0,Right hand Moving with object grasped,0.9903342127799988,31.0
+758,25.267,31.0,Right hand Moving with object grasped,0.9408554434776306,31.0
+759,25.3,31.0,Right hand Moving with object grasped,0.9912621974945068,31.0
+760,25.333,31.0,Right hand Moving with object grasped,0.9895831346511841,31.0
+761,25.367,31.0,Right hand Moving with object grasped,0.9901738166809082,31.0
+762,25.4,31.0,Right hand Moving with object grasped,0.9901738166809082,31.0
+763,25.433,31.0,Right hand Moving with object grasped,0.990149736404419,31.0
+764,25.467,31.0,Right hand Moving with object grasped,0.9913316965103149,31.0
+765,25.5,31.0,Right hand Moving with object grasped,0.9913316965103149,31.0
+766,25.533,31.0,Right hand Moving with object grasped,0.9862242937088013,31.0
+767,25.567,31.0,Right hand Moving with object grasped,0.9862242937088013,31.0
+768,25.6,31.0,Right hand Moving with object grasped,0.9862242937088013,31.0
+769,25.633,31.0,Right hand Moving with object grasped,0.9862242937088013,31.0
+770,25.667,31.0,Right hand Moving with object grasped,0.9651526808738708,31.0
+771,25.7,31.0,Right hand Moving with object grasped,0.9676858186721802,31.0
+772,25.733,31.0,Right hand Moving with object grasped,0.9676858186721802,31.0
+773,25.767,31.0,Right hand Moving with object grasped,0.9676858186721802,31.0
+774,25.8,31.0,Right hand Moving with object grasped,0.9795373678207397,31.0
+775,25.833,31.0,Right hand Moving with object grasped,0.9863041043281555,31.0
+776,25.867,31.0,Right hand Moving with object grasped,0.9863041043281555,31.0
+777,25.9,31.0,Right hand Moving with object grasped,0.9863041043281555,31.0
+778,25.933,31.0,Right hand Moving with object grasped,0.962662935256958,31.0
+779,25.967,31.0,Right hand Moving with object grasped,0.9676979780197144,31.0
+780,26.0,31.0,Right hand Moving with object grasped,0.9676979780197144,31.0
+781,26.033,31.0,Right hand Moving with object grasped,0.9866071939468384,31.0
+782,26.067,31.0,Right hand Moving with object grasped,0.9868907332420349,31.0
+783,26.1,31.0,Right hand Moving with object grasped,0.9851871132850647,31.0
+784,26.133,31.0,Right hand Moving with object grasped,0.9699515104293823,31.0
+785,26.167,31.0,Right hand Moving with object grasped,0.9710280299186707,31.0
+786,26.2,31.0,Right hand Moving with object grasped,0.9710280299186707,31.0
+787,26.233,31.0,Right hand Moving with object grasped,0.9710280299186707,31.0
+788,26.267,31.0,Right hand Moving with object grasped,0.9664547443389893,31.0
+789,26.3,31.0,Right hand Moving with object grasped,0.973770797252655,31.0
+790,26.333,31.0,Right hand Moving with object grasped,0.9881609678268433,31.0
+791,26.367,31.0,Right hand Moving with object grasped,0.9808711409568787,31.0
+792,26.4,31.0,Right hand Moving with object grasped,0.9929822683334351,31.0
+793,26.433,31.0,Right hand Moving with object grasped,0.9929822683334351,31.0
+794,26.467,31.0,Right hand Moving with object grasped,0.9929822683334351,31.0
+795,26.5,31.0,Right hand Moving with object grasped,0.989797830581665,31.0
+796,26.533,31.0,Right hand Moving with object grasped,0.990898072719574,31.0
+797,26.567,31.0,Right hand Moving with object grasped,0.990898072719574,31.0
+798,26.6,31.0,Right hand Moving with object grasped,0.990898072719574,31.0
+799,26.633,31.0,Right hand Moving with object grasped,0.990898072719574,31.0
+800,26.667,31.0,Right hand Moving with object grasped,0.9673179388046265,31.0
+801,26.7,31.0,Right hand Moving with object grasped,0.9705837965011597,31.0
+802,26.733,31.0,Right hand Moving with object grasped,0.9705837965011597,31.0
+803,26.767,31.0,Right hand Moving with object grasped,0.9908226728439331,31.0
+804,26.8,31.0,Right hand Moving with object grasped,0.9908226728439331,31.0
+805,26.833,31.0,Right hand Moving with object grasped,0.9908226728439331,31.0
+806,26.867,31.0,Right hand Moving with object grasped,0.9697298407554626,31.0
+807,26.9,31.0,Right hand Moving with object grasped,0.9697298407554626,31.0
+808,26.933,31.0,Right hand Moving with object grasped,0.963659942150116,31.0
+809,26.967,31.0,Right hand Moving with object grasped,0.9778701066970825,31.0
+810,27.0,31.0,Right hand Moving with object grasped,0.9778701066970825,31.0
+811,27.033,31.0,Right hand Moving with object grasped,0.9778701066970825,31.0
+812,27.067,31.0,Right hand Moving with object grasped,0.9925676584243774,31.0
+813,27.1,31.0,Right hand Moving with object grasped,0.9925676584243774,31.0
+814,27.133,31.0,Right hand Moving with object grasped,0.980326771736145,31.0
+815,27.167,31.0,Right hand Moving with object grasped,0.980326771736145,31.0
+816,27.2,31.0,Right hand Moving with object grasped,0.9363054633140564,31.0
+817,27.233,31.0,Right hand Moving with object grasped,0.9363054633140564,31.0
+818,27.267,31.0,Right hand Moving with object grasped,0.9901149272918701,31.0
+819,27.3,31.0,Right hand Moving with object grasped,0.979730486869812,31.0
+820,27.333,31.0,Right hand Moving with object grasped,0.9935595989227295,31.0
+821,27.367,31.0,Right hand Moving with object grasped,0.9935595989227295,31.0
+822,27.4,31.0,Right hand Moving with object grasped,0.9935595989227295,31.0
+823,27.433,31.0,Right hand Moving with object grasped,0.9864392280578613,31.0
+824,27.467,31.0,Right hand Moving with object grasped,0.9937103986740112,31.0
+825,27.5,31.0,Right hand Moving with object grasped,0.9937103986740112,31.0
+826,27.533,31.0,Right hand Moving with object grasped,0.9937103986740112,31.0
+827,27.567,31.0,Right hand Moving with object grasped,0.9937103986740112,31.0
+828,27.6,31.0,Right hand Moving with object grasped,0.9937843084335327,31.0
+829,27.633,31.0,Right hand Moving with object grasped,0.9937843084335327,31.0
+830,27.667,31.0,Right hand Moving with object grasped,0.993846595287323,31.0
+831,27.7,31.0,Right hand Moving with object grasped,0.9964399933815002,31.0
+832,27.733,31.0,Right hand Moving with object grasped,0.9964399933815002,31.0
+833,27.767,31.0,Right hand Moving with object grasped,0.9964399933815002,31.0
+834,27.8,31.0,Right hand Moving with object grasped,0.9955998659133911,31.0
+835,27.833,31.0,Right hand Moving with object grasped,0.9955998659133911,31.0
+836,27.867,31.0,Right hand Moving with object grasped,0.9955998659133911,31.0
+837,27.9,31.0,Right hand Moving with object grasped,0.9955998659133911,31.0
+838,27.933,31.0,Right hand Moving with object grasped,0.9948286414146423,31.0
+839,27.967,31.0,Right hand Moving with object grasped,0.9948286414146423,31.0
+840,28.0,31.0,Right hand Moving with object grasped,0.9954543113708496,31.0
+841,28.033,31.0,Right hand Moving with object grasped,0.9954543113708496,31.0
+842,28.067,31.0,Right hand Moving with object grasped,0.9834035038948059,31.0
+843,28.1,31.0,Right hand Moving with object grasped,0.9941197633743286,31.0
+844,28.133,31.0,Right hand Moving with object grasped,0.9940183162689209,31.0
+845,28.167,31.0,Right hand Moving with object grasped,0.9928079843521118,31.0
+846,28.2,31.0,Right hand Moving with object grasped,0.9785736203193665,31.0
+847,28.233,31.0,Right hand Moving with object grasped,0.9717267751693726,31.0
+848,28.267,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+849,28.3,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+850,28.333,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+851,28.367,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+852,28.4,31.0,Right hand Moving with object grasped,0.9831551313400269,31.0
+853,28.433,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+854,28.467,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+855,28.5,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+856,28.533,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+857,28.567,31.0,Right hand Moving with object grasped,0.9934794902801514,31.0
+858,28.6,31.0,Right hand Moving with object grasped,0.9934604167938232,31.0
+859,28.633,31.0,Right hand Moving with object grasped,0.992768406867981,31.0
+860,28.667,31.0,Right hand Moving with object grasped,0.992768406867981,31.0
+861,28.7,31.0,Right hand Moving with object grasped,0.992768406867981,31.0
+862,28.733,31.0,Right hand Moving with object grasped,0.9890007972717285,31.0
+863,28.767,31.0,Right hand Moving with object grasped,0.9889754056930542,31.0
+864,28.8,31.0,Right hand Moving with object grasped,0.9889754056930542,31.0
+865,28.833,31.0,Right hand Moving with object grasped,0.9856120347976685,31.0
+866,28.867,31.0,Right hand Moving with object grasped,0.9856120347976685,31.0
+867,28.9,31.0,Right hand Moving with object grasped,0.983374834060669,31.0
+868,28.933,31.0,Right hand Moving with object grasped,0.9856120347976685,31.0
+869,28.967,31.0,Right hand Moving with object grasped,0.9879725575447083,31.0
+870,29.0,31.0,Right hand Moving with object grasped,0.9879725575447083,31.0
+871,29.033,31.0,Right hand Moving with object grasped,0.9879725575447083,31.0
+872,29.067,31.0,Right hand Moving with object grasped,0.9922324419021606,31.0
+873,29.1,31.0,Right hand Moving with object grasped,0.9925798773765564,31.0
+874,29.133,31.0,Right hand Moving with object grasped,0.9925798773765564,31.0
+875,29.167,31.0,Right hand Moving with object grasped,0.9925798773765564,31.0
+876,29.2,31.0,Right hand Moving with object grasped,0.9877191781997681,31.0
+877,29.233,31.0,Right hand Moving with object grasped,0.9877191781997681,31.0
+878,29.267,31.0,Right hand Moving with object grasped,0.9877191781997681,31.0
+879,29.3,31.0,Right hand Moving with object grasped,0.9877191781997681,31.0
+880,29.333,31.0,Right hand Moving with object grasped,0.9877191781997681,31.0
+881,29.367,31.0,Right hand Moving with object grasped,0.9877191781997681,31.0
+882,29.4,31.0,Right hand Moving with object grasped,0.9918888211250305,31.0
+883,29.433,31.0,Right hand Moving with object grasped,0.9918888211250305,31.0
+884,29.467,31.0,Right hand Moving with object grasped,0.9900566935539246,31.0
+885,29.5,31.0,Right hand Moving with object grasped,0.9900566935539246,31.0
+886,29.533,31.0,Right hand Moving with object grasped,0.9862418174743652,31.0
+887,29.567,31.0,Right hand Moving with object grasped,0.9534999132156372,31.0
+888,29.6,31.0,Right hand Moving with object grasped,0.9534999132156372,31.0
+889,29.633,31.0,Right hand Moving with object grasped,0.9534999132156372,31.0
+890,29.667,31.0,Right hand Moving with object grasped,0.9536905884742737,31.0
+891,29.7,31.0,Right hand Moving with object grasped,0.9491982460021973,31.0
+892,29.733,31.0,Right hand Moving with object grasped,0.9491982460021973,31.0
+893,29.767,31.0,Right hand Moving with object grasped,0.9491982460021973,31.0
+894,29.8,31.0,Right hand Moving with object grasped,0.9491982460021973,31.0
+895,29.833,31.0,Right hand Moving with object grasped,0.9491982460021973,31.0
+896,29.867,31.0,Right hand Moving with object grasped,0.9843777418136597,31.0
+897,29.9,31.0,Right hand Moving with object grasped,0.9843777418136597,31.0
+898,29.933,31.0,Right hand Moving with object grasped,0.9843777418136597,31.0
+899,29.967,31.0,Right hand Moving with object grasped,0.9843777418136597,31.0
+900,30.0,31.0,Right hand Moving with object grasped,0.934050977230072,31.0
+901,30.033,31.0,Right hand Moving with object grasped,0.9881880879402161,31.0
+902,30.067,31.0,Right hand Moving with object grasped,0.98823082447052,31.0
+903,30.1,31.0,Right hand Moving with object grasped,0.9876184463500977,31.0
+904,30.133,31.0,Right hand Moving with object grasped,0.9876184463500977,31.0
+905,30.167,31.0,Right hand Moving with object grasped,0.9876184463500977,31.0
+906,30.2,31.0,Right hand Moving with object grasped,0.9876184463500977,31.0
+907,30.233,31.0,Right hand Moving with object grasped,0.9876184463500977,31.0
+908,30.267,31.0,Right hand Moving with object grasped,0.9876184463500977,31.0
+909,30.3,31.0,Right hand Moving with object grasped,0.9841352105140686,31.0
+910,30.333,31.0,Right hand Moving with object grasped,0.9841352105140686,31.0
+911,30.367,31.0,Right hand Moving with object grasped,0.9806523323059082,31.0
+912,30.4,31.0,Right hand Moving with object grasped,0.9806523323059082,31.0
+913,30.433,31.0,Right hand Moving with object grasped,0.9808530211448669,31.0
+914,30.467,31.0,Right hand Moving with object grasped,0.9808530211448669,31.0
+915,30.5,31.0,Right hand Moving with object grasped,0.9808530211448669,31.0
+916,30.533,31.0,Right hand Moving with object grasped,0.9837815761566162,31.0
+917,30.567,31.0,Right hand Moving with object grasped,0.9837815761566162,31.0
+918,30.6,31.0,Right hand Moving with object grasped,0.9837815761566162,31.0
+919,30.633,31.0,Right hand Moving with object grasped,0.9837815761566162,31.0
+920,30.667,31.0,Right hand Moving with object grasped,0.9837815761566162,31.0
+921,30.7,31.0,Right hand Moving with object grasped,0.9802683591842651,31.0
+922,30.733,31.0,Right hand Moving with object grasped,0.9802683591842651,31.0
+923,30.767,31.0,Right hand Moving with object grasped,0.9802683591842651,31.0
+924,30.8,31.0,Right hand Moving with object grasped,0.9802683591842651,31.0
+925,30.833,31.0,Right hand Moving with object grasped,0.9802683591842651,31.0
+926,30.867,31.0,Right hand Moving with object grasped,0.9802117347717285,31.0
+927,30.9,31.0,Right hand Moving with object grasped,0.980277955532074,31.0
+928,30.933,31.0,Right hand Moving with object grasped,0.9803749918937683,31.0
+929,30.967,31.0,Right hand Moving with object grasped,0.9803749918937683,31.0
+930,31.0,31.0,Right hand Moving with object grasped,0.9803749918937683,31.0
+931,31.033,31.0,Right hand Moving with object grasped,0.980277955532074,31.0
+932,31.067,31.0,Right hand Moving with object grasped,0.980277955532074,31.0
+933,31.1,31.0,Right hand Moving with object grasped,0.980277955532074,31.0
+934,31.133,31.0,Right hand Moving with object grasped,0.980277955532074,31.0
+935,31.167,31.0,Right hand Moving with object grasped,0.980277955532074,31.0
+936,31.2,31.0,Right hand Moving with object grasped,0.980277955532074,31.0
+937,31.233,31.0,Right hand Moving with object grasped,0.9799750447273254,31.0
+938,31.267,31.0,Right hand Moving with object grasped,0.9799750447273254,31.0
+939,31.3,31.0,Right hand Moving with object grasped,0.9799750447273254,31.0
+940,31.333,31.0,Right hand Moving with object grasped,0.9744173288345337,31.0
+941,31.367,31.0,Right hand Moving with object grasped,0.9593905806541443,31.0
+942,31.4,31.0,Right hand Moving with object grasped,0.9593905806541443,31.0
+943,31.433,31.0,Right hand Moving with object grasped,0.9593905806541443,31.0
+944,31.467,31.0,Right hand Moving with object grasped,0.9562901854515076,31.0
+945,31.5,31.0,Right hand Moving with object grasped,0.9706281423568726,31.0
+946,31.533,31.0,Right hand Moving with object grasped,0.9706281423568726,31.0
+947,31.567,31.0,Right hand Moving with object grasped,0.9706281423568726,31.0
+948,31.6,31.0,Right hand Moving with object grasped,0.9782888889312744,31.0
+949,31.633,31.0,Right hand Moving with object grasped,0.9782888889312744,31.0
+950,31.667,31.0,Right hand Moving with object grasped,0.9782888889312744,31.0
+951,31.7,31.0,Right hand Moving with object grasped,0.9782888889312744,31.0
+952,31.733,31.0,Right hand Moving with object grasped,0.9643389582633972,31.0
+953,31.767,31.0,Right hand Moving with object grasped,0.9632517695426941,31.0
+954,31.8,31.0,Right hand Moving with object grasped,0.8942480087280273,31.0
+955,31.833,31.0,Right hand Moving with object grasped,0.8942480087280273,31.0
+956,31.867,31.0,Right hand Moving with object grasped,0.9393572807312012,31.0
+957,31.9,31.0,Right hand Moving with object grasped,0.9393572807312012,31.0
+958,31.933,31.0,Right hand Moving with object grasped,0.9395838379859924,31.0
+959,31.967,31.0,Right hand Moving with object grasped,0.9395838379859924,31.0
+960,32.0,31.0,Right hand Moving with object grasped,0.9395838379859924,31.0
+961,32.033,31.0,Right hand Moving with object grasped,0.9360077381134033,31.0
+962,32.067,31.0,Right hand Moving with object grasped,0.7527154088020325,41.0
+963,32.1,31.0,Right hand Moving with object grasped,0.8270983099937439,41.0
+964,32.133,31.0,Right hand Moving with object grasped,0.8289265036582947,41.0
+965,32.167,41.0,Right hand leaving the object,0.8289265036582947,41.0
+966,32.2,41.0,Right hand leaving the object,0.8400223851203918,41.0
+967,32.233,41.0,Right hand leaving the object,0.488800585269928,41.0
+968,32.267,41.0,Right hand leaving the object,0.8586574792861938,41.0
+969,32.3,41.0,Right hand leaving the object,0.8586574792861938,41.0
+970,32.333,41.0,Right hand leaving the object,0.8586574792861938,41.0
+971,32.367,41.0,Right hand leaving the object,0.8586574792861938,41.0
+972,32.4,41.0,Right hand leaving the object,0.7525720000267029,41.0
+973,32.433,41.0,Right hand leaving the object,0.8062679767608643,41.0
+974,32.467,41.0,Right hand leaving the object,0.8062679767608643,41.0
+975,32.5,41.0,Right hand leaving the object,0.8062679767608643,41.0
+976,32.533,41.0,Right hand leaving the object,0.8062679767608643,41.0
+977,32.567,41.0,Right hand leaving the object,0.8062679767608643,41.0
+978,32.6,41.0,Right hand leaving the object,0.8059477210044861,41.0
+979,32.633,41.0,Right hand leaving the object,0.8059477210044861,41.0
+980,32.667,41.0,Right hand leaving the object,0.8536040186882019,41.0
+981,32.7,41.0,Right hand leaving the object,0.8536040186882019,41.0
+982,32.733,41.0,Right hand leaving the object,0.8818086981773376,41.0
+983,32.767,41.0,Right hand leaving the object,0.8818086981773376,41.0
+984,32.8,41.0,Right hand leaving the object,0.8818086981773376,41.0
+985,32.833,41.0,Right hand leaving the object,0.8818086981773376,41.0
+986,32.867,41.0,Right hand leaving the object,0.8818086981773376,41.0
+987,32.9,41.0,Right hand leaving the object,0.8818086981773376,41.0
+988,32.933,41.0,Right hand leaving the object,0.8818086981773376,41.0
+989,32.967,41.0,Right hand leaving the object,0.8818086981773376,41.0
+990,33.0,41.0,Right hand leaving the object,0.8818086981773376,41.0
+991,33.033,41.0,Right hand leaving the object,0.8789767026901245,41.0
+992,33.067,41.0,Right hand leaving the object,0.8789767026901245,41.0
+993,33.1,41.0,Right hand leaving the object,0.8789767026901245,41.0
+994,33.133,41.0,Right hand leaving the object,0.8789767026901245,41.0
+995,33.167,41.0,Right hand leaving the object,0.7937238812446594,41.0
+996,33.2,41.0,Right hand leaving the object,0.7937238812446594,41.0
+997,33.233,41.0,Right hand leaving the object,0.7937238812446594,41.0
+998,33.267,41.0,Right hand leaving the object,0.8670712113380432,41.0
+999,33.3,41.0,Right hand leaving the object,0.779900074005127,41.0
+1000,33.333,41.0,Right hand leaving the object,0.779900074005127,41.0
+1001,33.367,41.0,Right hand leaving the object,0.4627849757671356,41.0
+1002,33.4,41.0,Right hand leaving the object,0.4627849757671356,10.0
+1003,33.433,10.0,Left hand Moving empty,0.4627849757671356,10.0
+1004,33.467,10.0,Left hand Moving empty,0.4910958707332611,10.0
+1005,33.5,10.0,Left hand Moving empty,0.522182285785675,10.0
+1006,33.533,41.0,Right hand leaving the object,0.4910958707332611,10.0
+1007,33.567,41.0,Right hand leaving the object,0.7735453248023987,10.0
+1008,33.6,41.0,Right hand leaving the object,0.8576875329017639,10.0
+1009,33.633,41.0,Right hand leaving the object,0.4024510383605957,10.0
+1010,33.667,41.0,Right hand leaving the object,0.40271615982055664,10.0
+1011,33.7,41.0,Right hand leaving the object,0.40271615982055664,10.0
+1012,33.733,41.0,Right hand leaving the object,0.8722697496414185,10.0
+1013,33.767,41.0,Right hand leaving the object,0.8722697496414185,10.0
+1014,33.8,10.0,Left hand Moving empty,0.4310963749885559,10.0
+1015,33.833,10.0,Left hand Moving empty,0.4310963749885559,10.0
+1016,33.867,10.0,Left hand Moving empty,0.4310963749885559,10.0
+1017,33.9,10.0,Left hand Moving empty,0.8469921946525574,10.0
+1018,33.933,10.0,Left hand Moving empty,0.8540353178977966,10.0
+1019,33.967,10.0,Left hand Moving empty,0.8540353178977966,10.0
+1020,34.0,10.0,Left hand Moving empty,0.7783178687095642,10.0
+1021,34.033,10.0,Left hand Moving empty,0.9308583736419678,10.0
+1022,34.067,10.0,Left hand Moving empty,0.9308583736419678,10.0
+1023,34.1,10.0,Left hand Moving empty,0.9308583736419678,10.0
+1024,34.133,10.0,Left hand Moving empty,0.7825968861579895,10.0
+1025,34.167,10.0,Left hand Moving empty,0.786385178565979,10.0
+1026,34.2,10.0,Left hand Moving empty,0.786385178565979,10.0
+1027,34.233,10.0,Left hand Moving empty,0.9213588833808899,10.0
+1028,34.267,10.0,Left hand Moving empty,0.9213588833808899,10.0
+1029,34.3,10.0,Left hand Moving empty,0.9213588833808899,10.0
+1030,34.333,10.0,Left hand Moving empty,0.9213588833808899,10.0
+1031,34.367,10.0,Left hand Moving empty,0.9213588833808899,10.0
+1032,34.4,10.0,Left hand Moving empty,0.9213588833808899,10.0
+1033,34.433,10.0,Left hand Moving empty,0.9213588833808899,10.0
+1034,34.467,10.0,Left hand Moving empty,0.9213693141937256,10.0
+1035,34.5,10.0,Left hand Moving empty,0.9213693141937256,10.0
+1036,34.533,10.0,Left hand Moving empty,0.4688025712966919,10.0
+1037,34.567,10.0,Left hand Moving empty,0.4688025712966919,10.0
+1038,34.6,10.0,Left hand Moving empty,0.5197733640670776,10.0
+1039,34.633,10.0,Left hand Moving empty,0.5197733640670776,10.0
+1040,34.667,10.0,Left hand Moving empty,0.644409716129303,10.0
+1041,34.7,10.0,Left hand Moving empty,0.4734525680541992,10.0
+1042,34.733,31.0,Right hand Moving with object grasped,0.4734525680541992,10.0
+1043,34.767,31.0,Right hand Moving with object grasped,0.4734525680541992,10.0
+1044,34.8,31.0,Right hand Moving with object grasped,0.6709967255592346,10.0
+1045,34.833,31.0,Right hand Moving with object grasped,0.6709967255592346,10.0
+1046,34.867,31.0,Right hand Moving with object grasped,0.6644364595413208,10.0
+1047,34.9,31.0,Right hand Moving with object grasped,0.47635847330093384,10.0
+1048,34.933,31.0,Right hand Moving with object grasped,0.47635847330093384,10.0
+1049,34.967,10.0,Left hand Moving empty,0.5093161463737488,10.0
+1050,35.0,10.0,Left hand Moving empty,0.5280246734619141,10.0
+1051,35.033,10.0,Left hand Moving empty,0.5280246734619141,10.0
+1052,35.067,10.0,Left hand Moving empty,0.8270736932754517,10.0
+1053,35.1,10.0,Left hand Moving empty,0.8270736932754517,10.0
+1054,35.133,10.0,Left hand Moving empty,0.5053764581680298,10.0
+1055,35.167,10.0,Left hand Moving empty,0.5053764581680298,10.0
+1056,35.2,10.0,Left hand Moving empty,0.5449798107147217,10.0
+1057,35.233,10.0,Left hand Moving empty,0.5601863265037537,10.0
+1058,35.267,10.0,Left hand Moving empty,0.7287256121635437,10.0
+1059,35.3,10.0,Left hand Moving empty,0.7287256121635437,10.0
+1060,35.333,10.0,Left hand Moving empty,0.5545637011528015,10.0
+1061,35.367,31.0,Right hand Moving with object grasped,0.46133944392204285,10.0
+1062,35.4,31.0,Right hand Moving with object grasped,0.4605923891067505,10.0
+1063,35.433,31.0,Right hand Moving with object grasped,0.9117178916931152,10.0
+1064,35.467,10.0,Left hand Moving empty,0.7862672209739685,10.0
+1065,35.5,10.0,Left hand Moving empty,0.7862672209739685,10.0
+1066,35.533,10.0,Left hand Moving empty,0.7825549244880676,10.0
+1067,35.567,10.0,Left hand Moving empty,0.7825549244880676,10.0
+1068,35.6,10.0,Left hand Moving empty,0.7825549244880676,10.0
+1069,35.633,10.0,Left hand Moving empty,0.9152382612228394,10.0
+1070,35.667,10.0,Left hand Moving empty,0.9152382612228394,10.0
+1071,35.7,10.0,Left hand Moving empty,0.9152382612228394,10.0
+1072,35.733,10.0,Left hand Moving empty,0.9162037968635559,10.0
+1073,35.767,10.0,Left hand Moving empty,0.9160007238388062,10.0
+1074,35.8,10.0,Left hand Moving empty,0.9170946478843689,10.0
+1075,35.833,10.0,Left hand Moving empty,0.9144079089164734,10.0
+1076,35.867,10.0,Left hand Moving empty,0.9144644141197205,10.0
+1077,35.9,10.0,Left hand Moving empty,0.9144644141197205,10.0
+1078,35.933,10.0,Left hand Moving empty,0.9144079089164734,10.0
+1079,35.967,10.0,Left hand Moving empty,0.9143069386482239,10.0
+1080,36.0,10.0,Left hand Moving empty,0.9143069386482239,10.0
+1081,36.033,10.0,Left hand Moving empty,0.8908466696739197,10.0
+1082,36.067,10.0,Left hand Moving empty,0.8908466696739197,10.0
+1083,36.1,10.0,Left hand Moving empty,0.7902349829673767,10.0
+1084,36.133,10.0,Left hand Moving empty,0.7902349829673767,10.0
+1085,36.167,10.0,Left hand Moving empty,0.7903503775596619,10.0
+1086,36.2,10.0,Left hand Moving empty,0.7903503775596619,10.0
+1087,36.233,10.0,Left hand Moving empty,0.7903503775596619,10.0
+1088,36.267,10.0,Left hand Moving empty,0.8414725065231323,10.0
+1089,36.3,10.0,Left hand Moving empty,0.8414725065231323,10.0
+1090,36.333,10.0,Left hand Moving empty,0.8414725065231323,10.0
+1091,36.367,10.0,Left hand Moving empty,0.8414725065231323,10.0
+1092,36.4,10.0,Left hand Moving empty,0.7904549241065979,10.0
+1093,36.433,10.0,Left hand Moving empty,0.7904549241065979,10.0
+1094,36.467,10.0,Left hand Moving empty,0.7951491475105286,10.0
+1095,36.5,10.0,Left hand Moving empty,0.7951491475105286,10.0
+1096,36.533,10.0,Left hand Moving empty,0.7951491475105286,10.0
+1097,36.567,10.0,Left hand Moving empty,0.7951206564903259,10.0
+1098,36.6,10.0,Left hand Moving empty,0.7951206564903259,10.0
+1099,36.633,10.0,Left hand Moving empty,0.7951206564903259,10.0
+1100,36.667,10.0,Left hand Moving empty,0.7951912879943848,10.0
+1101,36.7,10.0,Left hand Moving empty,0.7987304329872131,10.0
+1102,36.733,10.0,Left hand Moving empty,0.795074462890625,10.0
+1103,36.767,10.0,Left hand Moving empty,0.795074462890625,10.0
+1104,36.8,10.0,Left hand Moving empty,0.7987304329872131,10.0
+1105,36.833,10.0,Left hand Moving empty,0.7987304329872131,10.0
+1106,36.867,10.0,Left hand Moving empty,0.7987304329872131,10.0
+1107,36.9,10.0,Left hand Moving empty,0.7987304329872131,10.0
+1108,36.933,10.0,Left hand Moving empty,0.9182155728340149,10.0
+1109,36.967,10.0,Left hand Moving empty,0.9212072491645813,10.0
+1110,37.0,10.0,Left hand Moving empty,0.9212072491645813,10.0
+1111,37.033,10.0,Left hand Moving empty,0.924331545829773,10.0
+1112,37.067,10.0,Left hand Moving empty,0.924331545829773,10.0
+1113,37.1,10.0,Left hand Moving empty,0.924331545829773,10.0
+1114,37.133,10.0,Left hand Moving empty,0.924331545829773,10.0
+1115,37.167,10.0,Left hand Moving empty,0.9236183166503906,10.0
+1116,37.2,10.0,Left hand Moving empty,0.9236183166503906,10.0
+1117,37.233,10.0,Left hand Moving empty,0.9207046031951904,10.0
+1118,37.267,10.0,Left hand Moving empty,0.9207046031951904,10.0
+1119,37.3,10.0,Left hand Moving empty,0.9207046031951904,10.0
+1120,37.333,10.0,Left hand Moving empty,0.9194611310958862,10.0
+1121,37.367,10.0,Left hand Moving empty,0.922416627407074,10.0
+1122,37.4,10.0,Left hand Moving empty,0.9194611310958862,10.0
+1123,37.433,10.0,Left hand Moving empty,0.9194611310958862,10.0
+1124,37.467,10.0,Left hand Moving empty,0.922416627407074,10.0
+1125,37.5,10.0,Left hand Moving empty,0.922416627407074,10.0
+1126,37.533,10.0,Left hand Moving empty,0.922416627407074,10.0
+1127,37.567,10.0,Left hand Moving empty,0.9223939776420593,10.0
+1128,37.6,10.0,Left hand Moving empty,0.9223939776420593,10.0
+1129,37.633,10.0,Left hand Moving empty,0.9223939776420593,10.0
+1130,37.667,10.0,Left hand Moving empty,0.9223939776420593,10.0
+1131,37.7,10.0,Left hand Moving empty,0.9223800897598267,10.0
+1132,37.733,10.0,Left hand Moving empty,0.9223800897598267,10.0
+1133,37.767,10.0,Left hand Moving empty,0.9173521995544434,10.0
+1134,37.8,10.0,Left hand Moving empty,0.9173521995544434,10.0
+1135,37.833,10.0,Left hand Moving empty,0.9173824787139893,10.0
+1136,37.867,10.0,Left hand Moving empty,0.9173824787139893,10.0
+1137,37.9,10.0,Left hand Moving empty,0.9187113046646118,10.0
+1138,37.933,10.0,Left hand Moving empty,0.9187113046646118,10.0
+1139,37.967,10.0,Left hand Moving empty,0.9187113046646118,10.0
+1140,38.0,10.0,Left hand Moving empty,0.9187113046646118,10.0
+1141,38.033,10.0,Left hand Moving empty,0.9185148477554321,10.0
+1142,38.067,10.0,Left hand Moving empty,0.918053150177002,10.0
+1143,38.1,10.0,Left hand Moving empty,0.9210948348045349,10.0
+1144,38.133,10.0,Left hand Moving empty,0.9210948348045349,10.0
+1145,38.167,10.0,Left hand Moving empty,0.9210948348045349,10.0
+1146,38.2,10.0,Left hand Moving empty,0.9210948348045349,10.0
+1147,38.233,10.0,Left hand Moving empty,0.9200506806373596,10.0
+1148,38.267,10.0,Left hand Moving empty,0.9200506806373596,10.0
+1149,38.3,10.0,Left hand Moving empty,0.9200506806373596,10.0
+1150,38.333,10.0,Left hand Moving empty,0.9200506806373596,10.0
+1151,38.367,10.0,Left hand Moving empty,0.9198958873748779,10.0
+1152,38.4,10.0,Left hand Moving empty,0.9198958873748779,10.0
+1153,38.433,10.0,Left hand Moving empty,0.92083740234375,10.0
+1154,38.467,10.0,Left hand Moving empty,0.92083740234375,10.0
+1155,38.5,10.0,Left hand Moving empty,0.9260655045509338,10.0
+1156,38.533,10.0,Left hand Moving empty,0.9260655045509338,10.0
+1157,38.567,10.0,Left hand Moving empty,0.9263116717338562,10.0
+1158,38.6,10.0,Left hand Moving empty,0.9261182546615601,10.0
+1159,38.633,10.0,Left hand Moving empty,0.4971800148487091,10.0
+1160,38.667,10.0,Left hand Moving empty,0.4971800148487091,10.0
+1161,38.7,10.0,Left hand Moving empty,0.9435018301010132,10.0
+1162,38.733,10.0,Left hand Moving empty,0.9435018301010132,10.0
+1163,38.767,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1164,38.8,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1165,38.833,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1166,38.867,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1167,38.9,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1168,38.933,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1169,38.967,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1170,39.0,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1171,39.033,10.0,Left hand Moving empty,0.9339598417282104,10.0
+1172,39.067,10.0,Left hand Moving empty,0.9341325163841248,10.0
+1173,39.1,10.0,Left hand Moving empty,0.9317674040794373,10.0
+1174,39.133,10.0,Left hand Moving empty,0.9317674040794373,10.0
+1175,39.167,10.0,Left hand Moving empty,0.9317674040794373,10.0
+1176,39.2,10.0,Left hand Moving empty,0.9319698810577393,10.0
+1177,39.233,10.0,Left hand Moving empty,0.9311571717262268,10.0
+1178,39.267,10.0,Left hand Moving empty,0.9311571717262268,10.0
+1179,39.3,10.0,Left hand Moving empty,0.9304336309432983,10.0
+1180,39.333,10.0,Left hand Moving empty,0.9304336309432983,10.0
+1181,39.367,10.0,Left hand Moving empty,0.9318391680717468,10.0
+1182,39.4,10.0,Left hand Moving empty,0.9318391680717468,10.0
+1183,39.433,10.0,Left hand Moving empty,0.9318391680717468,10.0
+1184,39.467,10.0,Left hand Moving empty,0.9305770993232727,10.0
+1185,39.5,10.0,Left hand Moving empty,0.9228984713554382,10.0
+1186,39.533,10.0,Left hand Moving empty,0.9173131585121155,10.0
+1187,39.567,10.0,Left hand Moving empty,0.9187510013580322,10.0
+1188,39.6,10.0,Left hand Moving empty,0.9187510013580322,10.0
+1189,39.633,10.0,Left hand Moving empty,0.9219152331352234,10.0
+1190,39.667,10.0,Left hand Moving empty,0.9219152331352234,10.0
+1191,39.7,10.0,Left hand Moving empty,0.9212336540222168,10.0
+1192,39.733,10.0,Left hand Moving empty,0.9212336540222168,10.0
+1193,39.767,10.0,Left hand Moving empty,0.9246765971183777,10.0
+1194,39.8,10.0,Left hand Moving empty,0.9246765971183777,10.0
+1195,39.833,10.0,Left hand Moving empty,0.923296332359314,10.0
+1196,39.867,10.0,Left hand Moving empty,0.9195957183837891,10.0
+1197,39.9,10.0,Left hand Moving empty,0.9201624989509583,10.0
+1198,39.933,10.0,Left hand Moving empty,0.9200893044471741,10.0
+1199,39.967,10.0,Left hand Moving empty,0.9202169179916382,10.0
+1200,40.0,10.0,Left hand Moving empty,0.7890788316726685,10.0
+1201,40.033,10.0,Left hand Moving empty,0.7974671721458435,10.0
+1202,40.067,10.0,Left hand Moving empty,0.9272665977478027,10.0
+1203,40.1,10.0,Left hand Moving empty,0.9272665977478027,10.0
+1204,40.133,10.0,Left hand Moving empty,0.9272665977478027,10.0
+1205,40.167,10.0,Left hand Moving empty,0.9188592433929443,10.0
+1206,40.2,10.0,Left hand Moving empty,0.9188592433929443,10.0
+1207,40.233,10.0,Left hand Moving empty,0.9188592433929443,10.0
+1208,40.267,10.0,Left hand Moving empty,0.9261616468429565,10.0
+1209,40.3,10.0,Left hand Moving empty,0.9261616468429565,10.0
+1210,40.333,10.0,Left hand Moving empty,0.932858943939209,10.0
+1211,40.367,10.0,Left hand Moving empty,0.9326795935630798,10.0
+1212,40.4,10.0,Left hand Moving empty,0.9326795935630798,10.0
+1213,40.433,10.0,Left hand Moving empty,0.9309174418449402,10.0
+1214,40.467,10.0,Left hand Moving empty,0.9243863224983215,10.0
+1215,40.5,10.0,Left hand Moving empty,0.9241189956665039,10.0
+1216,40.533,10.0,Left hand Moving empty,0.9241189956665039,10.0
+1217,40.567,10.0,Left hand Moving empty,0.9241189956665039,10.0
+1218,40.6,10.0,Left hand Moving empty,0.9241189956665039,10.0
+1219,40.633,10.0,Left hand Moving empty,0.9238606691360474,10.0
+1220,40.667,10.0,Left hand Moving empty,0.9199906587600708,10.0
+1221,40.7,10.0,Left hand Moving empty,0.9201086759567261,10.0
+1222,40.733,10.0,Left hand Moving empty,0.9201086759567261,10.0
+1223,40.767,10.0,Left hand Moving empty,0.9201086759567261,10.0
+1224,40.8,10.0,Left hand Moving empty,0.924657940864563,10.0
+1225,40.833,10.0,Left hand Moving empty,0.9218050241470337,10.0
+1226,40.867,10.0,Left hand Moving empty,0.9218050241470337,10.0
+1227,40.9,10.0,Left hand Moving empty,0.9218050241470337,10.0
+1228,40.933,10.0,Left hand Moving empty,0.9214581847190857,10.0
+1229,40.967,10.0,Left hand Moving empty,0.9606733322143555,20.0
+1230,41.0,10.0,Left hand Moving empty,0.9629426002502441,20.0
+1231,41.033,20.0,Left hand Grasping,0.9668752551078796,20.0
+1232,41.067,20.0,Left hand Grasping,0.9668752551078796,20.0
+1233,41.1,20.0,Left hand Grasping,0.9668752551078796,20.0
+1234,41.133,20.0,Left hand Grasping,0.9668752551078796,20.0
+1235,41.167,20.0,Left hand Grasping,0.9668752551078796,20.0
+1236,41.2,20.0,Left hand Grasping,0.9663527011871338,20.0
+1237,41.233,20.0,Left hand Grasping,0.9668752551078796,20.0
+1238,41.267,20.0,Left hand Grasping,0.9619117379188538,20.0
+1239,41.3,20.0,Left hand Grasping,0.9719762802124023,20.0
+1240,41.333,20.0,Left hand Grasping,0.9719762802124023,20.0
+1241,41.367,20.0,Left hand Grasping,0.9729625582695007,20.0
+1242,41.4,20.0,Left hand Grasping,0.9729625582695007,20.0
+1243,41.433,20.0,Left hand Grasping,0.9729625582695007,20.0
+1244,41.467,20.0,Left hand Grasping,0.971900999546051,20.0
+1245,41.5,20.0,Left hand Grasping,0.971900999546051,20.0
+1246,41.533,20.0,Left hand Grasping,0.968255877494812,20.0
+1247,41.567,20.0,Left hand Grasping,0.971900999546051,20.0
+1248,41.6,20.0,Left hand Grasping,0.9702547192573547,20.0
+1249,41.633,20.0,Left hand Grasping,0.968255877494812,20.0
+1250,41.667,20.0,Left hand Grasping,0.9689447283744812,20.0
+1251,41.7,20.0,Left hand Grasping,0.968255877494812,20.0
+1252,41.733,20.0,Left hand Grasping,0.968255877494812,20.0
+1253,41.767,20.0,Left hand Grasping,0.968255877494812,20.0
+1254,41.8,20.0,Left hand Grasping,0.9847411513328552,20.0
+1255,41.833,20.0,Left hand Grasping,0.9867463707923889,20.0
+1256,41.867,20.0,Left hand Grasping,0.9867463707923889,20.0
+1257,41.9,20.0,Left hand Grasping,0.9865663647651672,20.0
+1258,41.933,20.0,Left hand Grasping,0.9865663647651672,20.0
+1259,41.967,20.0,Left hand Grasping,0.9888935685157776,20.0
+1260,42.0,20.0,Left hand Grasping,0.9888935685157776,20.0
+1261,42.033,20.0,Left hand Grasping,0.9854039549827576,20.0
+1262,42.067,20.0,Left hand Grasping,0.9854039549827576,20.0
+1263,42.1,20.0,Left hand Grasping,0.9881696701049805,20.0
+1264,42.133,20.0,Left hand Grasping,0.9885461926460266,20.0
+1265,42.167,20.0,Left hand Grasping,0.9889935851097107,20.0
+1266,42.2,20.0,Left hand Grasping,0.9889935851097107,20.0
+1267,42.233,20.0,Left hand Grasping,0.9889935851097107,20.0
+1268,42.267,20.0,Left hand Grasping,0.9889935851097107,20.0
+1269,42.3,20.0,Left hand Grasping,0.7550489902496338,20.0
+1270,42.333,20.0,Left hand Grasping,0.9886903762817383,20.0
+1271,42.367,20.0,Left hand Grasping,0.9886903762817383,20.0
+1272,42.4,20.0,Left hand Grasping,0.9889935851097107,20.0
+1273,42.433,20.0,Left hand Grasping,0.9889935851097107,20.0
+1274,42.467,20.0,Left hand Grasping,0.9889935851097107,20.0
+1275,42.5,20.0,Left hand Grasping,0.9886903762817383,20.0
+1276,42.533,20.0,Left hand Grasping,0.9886903762817383,20.0
+1277,42.567,20.0,Left hand Grasping,0.9886903762817383,20.0
+1278,42.6,20.0,Left hand Grasping,0.9886903762817383,20.0
+1279,42.633,20.0,Left hand Grasping,0.9886903762817383,20.0
+1280,42.667,20.0,Left hand Grasping,0.9883890151977539,20.0
+1281,42.7,20.0,Left hand Grasping,0.9883890151977539,20.0
+1282,42.733,20.0,Left hand Grasping,0.9879992008209229,20.0
+1283,42.767,20.0,Left hand Grasping,0.9885461926460266,20.0
+1284,42.8,20.0,Left hand Grasping,0.9885461926460266,20.0
+1285,42.833,20.0,Left hand Grasping,0.9885461926460266,20.0
+1286,42.867,20.0,Left hand Grasping,0.9885461926460266,20.0
+1287,42.9,20.0,Left hand Grasping,0.9863904714584351,20.0
+1288,42.933,20.0,Left hand Grasping,0.9863904714584351,20.0
+1289,42.967,20.0,Left hand Grasping,0.986920952796936,20.0
+1290,43.0,20.0,Left hand Grasping,0.986920952796936,20.0
+1291,43.033,20.0,Left hand Grasping,0.9616725444793701,20.0
+1292,43.067,20.0,Left hand Grasping,0.9616725444793701,20.0
+1293,43.1,20.0,Left hand Grasping,0.9879992008209229,20.0
+1294,43.133,20.0,Left hand Grasping,0.9879992008209229,20.0
+1295,43.167,20.0,Left hand Grasping,0.9862067103385925,20.0
+1296,43.2,20.0,Left hand Grasping,0.9879992008209229,20.0
+1297,43.233,20.0,Left hand Grasping,0.9660852551460266,20.0
+1298,43.267,20.0,Left hand Grasping,0.9660852551460266,20.0
+1299,43.3,20.0,Left hand Grasping,0.9851690530776978,20.0
+1300,43.333,20.0,Left hand Grasping,0.9851690530776978,20.0
+1301,43.367,20.0,Left hand Grasping,0.9851690530776978,20.0
+1302,43.4,20.0,Left hand Grasping,0.9851618409156799,20.0
+1303,43.433,20.0,Left hand Grasping,0.984904944896698,20.0
+1304,43.467,20.0,Left hand Grasping,0.9842944145202637,20.0
+1305,43.5,20.0,Left hand Grasping,0.9790352582931519,20.0
+1306,43.533,20.0,Left hand Grasping,0.9773948788642883,20.0
+1307,43.567,20.0,Left hand Grasping,0.9453043341636658,20.0
+1308,43.6,20.0,Left hand Grasping,0.9453043341636658,20.0
+1309,43.633,20.0,Left hand Grasping,0.9453043341636658,20.0
+1310,43.667,20.0,Left hand Grasping,0.9787006974220276,20.0
+1311,43.7,20.0,Left hand Grasping,0.9777389168739319,20.0
+1312,43.733,20.0,Left hand Grasping,0.9778107404708862,20.0
+1313,43.767,20.0,Left hand Grasping,0.9855175614356995,20.0
+1314,43.8,20.0,Left hand Grasping,0.9855175614356995,20.0
+1315,43.833,20.0,Left hand Grasping,0.9792973399162292,20.0
+1316,43.867,20.0,Left hand Grasping,0.9867319464683533,20.0
+1317,43.9,20.0,Left hand Grasping,0.9848796725273132,20.0
+1318,43.933,20.0,Left hand Grasping,0.886974573135376,20.0
+1319,43.967,20.0,Left hand Grasping,0.9012410044670105,50.0
+1320,44.0,20.0,Left hand Grasping,0.967734158039093,50.0
+1321,44.033,50.0,Left hand passing to right hand,0.976686954498291,50.0
+1322,44.067,50.0,Left hand passing to right hand,0.976686954498291,50.0
+1323,44.1,50.0,Left hand passing to right hand,0.9937798380851746,50.0
+1324,44.133,50.0,Left hand passing to right hand,0.9937798380851746,50.0
+1325,44.167,50.0,Left hand passing to right hand,0.9937798380851746,50.0
+1326,44.2,50.0,Left hand passing to right hand,0.9934326410293579,50.0
+1327,44.233,50.0,Left hand passing to right hand,0.9934326410293579,50.0
+1328,44.267,50.0,Left hand passing to right hand,0.9923237562179565,50.0
+1329,44.3,50.0,Left hand passing to right hand,0.9920640587806702,50.0
+1330,44.333,50.0,Left hand passing to right hand,0.9920015335083008,50.0
+1331,44.367,50.0,Left hand passing to right hand,0.9919914603233337,50.0
+1332,44.4,50.0,Left hand passing to right hand,0.9919914603233337,50.0
+1333,44.433,50.0,Left hand passing to right hand,0.9919562339782715,50.0
+1334,44.467,50.0,Left hand passing to right hand,0.9919562339782715,50.0
+1335,44.5,50.0,Left hand passing to right hand,0.9930818676948547,50.0
+1336,44.533,50.0,Left hand passing to right hand,0.9930818676948547,50.0
+1337,44.567,50.0,Left hand passing to right hand,0.9938669800758362,50.0
+1338,44.6,50.0,Left hand passing to right hand,0.9917654395103455,50.0
+1339,44.633,50.0,Left hand passing to right hand,0.9920178651809692,50.0
+1340,44.667,50.0,Left hand passing to right hand,0.9920178651809692,50.0
+1341,44.7,50.0,Left hand passing to right hand,0.9923572540283203,50.0
+1342,44.733,50.0,Left hand passing to right hand,0.9933761954307556,50.0
+1343,44.767,50.0,Left hand passing to right hand,0.9933761954307556,50.0
+1344,44.8,50.0,Left hand passing to right hand,0.992374837398529,50.0
+1345,44.833,50.0,Left hand passing to right hand,0.992374837398529,50.0
+1346,44.867,50.0,Left hand passing to right hand,0.9842451214790344,50.0
+1347,44.9,50.0,Left hand passing to right hand,0.9919373393058777,50.0
+1348,44.933,50.0,Left hand passing to right hand,0.992152988910675,50.0
+1349,44.967,50.0,Left hand passing to right hand,0.9928357005119324,50.0
+1350,45.0,50.0,Left hand passing to right hand,0.9928357005119324,50.0
+1351,45.033,50.0,Left hand passing to right hand,0.9934675097465515,50.0
+1352,45.067,50.0,Left hand passing to right hand,0.9934675097465515,50.0
+1353,45.1,50.0,Left hand passing to right hand,0.9939536452293396,50.0
+1354,45.133,50.0,Left hand passing to right hand,0.9939536452293396,50.0
+1355,45.167,50.0,Left hand passing to right hand,0.9939536452293396,50.0
+1356,45.2,50.0,Left hand passing to right hand,0.9939536452293396,50.0
+1357,45.233,50.0,Left hand passing to right hand,0.9939714074134827,50.0
+1358,45.267,50.0,Left hand passing to right hand,0.9940688610076904,50.0
+1359,45.3,50.0,Left hand passing to right hand,0.9940688610076904,50.0
+1360,45.333,50.0,Left hand passing to right hand,0.9940688610076904,50.0
+1361,45.367,50.0,Left hand passing to right hand,0.9942398071289062,50.0
+1362,45.4,50.0,Left hand passing to right hand,0.9936822652816772,50.0
+1363,45.433,50.0,Left hand passing to right hand,0.9942398071289062,50.0
+1364,45.467,50.0,Left hand passing to right hand,0.9942398071289062,50.0
+1365,45.5,50.0,Left hand passing to right hand,0.9942398071289062,50.0
+1366,45.533,50.0,Left hand passing to right hand,0.9892625212669373,50.0
+1367,45.567,50.0,Left hand passing to right hand,0.9942871928215027,50.0
+1368,45.6,50.0,Left hand passing to right hand,0.9937977194786072,50.0
+1369,45.633,50.0,Left hand passing to right hand,0.9942871928215027,50.0
+1370,45.667,50.0,Left hand passing to right hand,0.9942871928215027,50.0
+1371,45.7,50.0,Left hand passing to right hand,0.9942871928215027,50.0
+1372,45.733,50.0,Left hand passing to right hand,0.9708179831504822,50.0
+1373,45.767,50.0,Left hand passing to right hand,0.991933286190033,50.0
+1374,45.8,50.0,Left hand passing to right hand,0.993759036064148,50.0
+1375,45.833,50.0,Left hand passing to right hand,0.9937589168548584,50.0
+1376,45.867,50.0,Left hand passing to right hand,0.9937589168548584,50.0
+1377,45.9,50.0,Left hand passing to right hand,0.9939038157463074,50.0
+1378,45.933,50.0,Left hand passing to right hand,0.9918503165245056,50.0
+1379,45.967,50.0,Left hand passing to right hand,0.9918503165245056,50.0
+1380,46.0,50.0,Left hand passing to right hand,0.9937663078308105,50.0
+1381,46.033,50.0,Left hand passing to right hand,0.9938981533050537,50.0
+1382,46.067,50.0,Left hand passing to right hand,0.9928593635559082,50.0
+1383,46.1,50.0,Left hand passing to right hand,0.9942197799682617,50.0
+1384,46.133,50.0,Left hand passing to right hand,0.9942197799682617,50.0
+1385,46.167,50.0,Left hand passing to right hand,0.994175374507904,50.0
+1386,46.2,50.0,Left hand passing to right hand,0.994175374507904,50.0
+1387,46.233,50.0,Left hand passing to right hand,0.9936602711677551,50.0
+1388,46.267,50.0,Left hand passing to right hand,0.9936602711677551,50.0
+1389,46.3,50.0,Left hand passing to right hand,0.9918057918548584,50.0
+1390,46.333,50.0,Left hand passing to right hand,0.9918057918548584,50.0
+1391,46.367,50.0,Left hand passing to right hand,0.9936602711677551,50.0
+1392,46.4,50.0,Left hand passing to right hand,0.9936602711677551,50.0
+1393,46.433,50.0,Left hand passing to right hand,0.9936602711677551,50.0
+1394,46.467,50.0,Left hand passing to right hand,0.9936655163764954,50.0
+1395,46.5,50.0,Left hand passing to right hand,0.9942197799682617,50.0
+1396,46.533,50.0,Left hand passing to right hand,0.9940747618675232,50.0
+1397,46.567,50.0,Left hand passing to right hand,0.9938862919807434,50.0
+1398,46.6,50.0,Left hand passing to right hand,0.9938862919807434,50.0
+1399,46.633,50.0,Left hand passing to right hand,0.9936889410018921,50.0
+1400,46.667,50.0,Left hand passing to right hand,0.9936889410018921,50.0
+1401,46.7,50.0,Left hand passing to right hand,0.9936889410018921,50.0
+1402,46.733,50.0,Left hand passing to right hand,0.9939115047454834,50.0
+1403,46.767,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1404,46.8,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1405,46.833,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1406,46.867,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1407,46.9,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1408,46.933,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1409,46.967,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1410,47.0,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1411,47.033,50.0,Left hand passing to right hand,0.9941986799240112,50.0
+1412,47.067,50.0,Left hand passing to right hand,0.993911862373352,50.0
+1413,47.1,50.0,Left hand passing to right hand,0.993911862373352,50.0
+1414,47.133,50.0,Left hand passing to right hand,0.993911862373352,50.0
+1415,47.167,50.0,Left hand passing to right hand,0.9854759573936462,50.0
+1416,47.2,50.0,Left hand passing to right hand,0.9854759573936462,50.0
+1417,47.233,50.0,Left hand passing to right hand,0.99149489402771,50.0
+1418,47.267,50.0,Left hand passing to right hand,0.99149489402771,50.0
+1419,47.3,50.0,Left hand passing to right hand,0.99149489402771,50.0
+1420,47.333,50.0,Left hand passing to right hand,0.99149489402771,50.0
+1421,47.367,50.0,Left hand passing to right hand,0.99149489402771,50.0
+1422,47.4,50.0,Left hand passing to right hand,0.9882051944732666,50.0
+1423,47.433,50.0,Left hand passing to right hand,0.9888788461685181,50.0
+1424,47.467,50.0,Left hand passing to right hand,0.9888788461685181,50.0
+1425,47.5,50.0,Left hand passing to right hand,0.9888788461685181,50.0
+1426,47.533,50.0,Left hand passing to right hand,0.9888788461685181,50.0
+1427,47.567,50.0,Left hand passing to right hand,0.9949855804443359,50.0
+1428,47.6,50.0,Left hand passing to right hand,0.9949855804443359,50.0
+1429,47.633,50.0,Left hand passing to right hand,0.9949855804443359,50.0
+1430,47.667,50.0,Left hand passing to right hand,0.9949855804443359,50.0
+1431,47.7,50.0,Left hand passing to right hand,0.994679868221283,50.0
+1432,47.733,50.0,Left hand passing to right hand,0.994679868221283,50.0
+1433,47.767,50.0,Left hand passing to right hand,0.9949855804443359,50.0
+1434,47.8,50.0,Left hand passing to right hand,0.9949855804443359,50.0
+1435,47.833,50.0,Left hand passing to right hand,0.9940782785415649,50.0
+1436,47.867,50.0,Left hand passing to right hand,0.9947947859764099,50.0
+1437,47.9,50.0,Left hand passing to right hand,0.9947947859764099,50.0
+1438,47.933,50.0,Left hand passing to right hand,0.9958736300468445,50.0
+1439,47.967,50.0,Left hand passing to right hand,0.9958736300468445,50.0
+1440,48.0,50.0,Left hand passing to right hand,0.9958736300468445,50.0
+1441,48.033,50.0,Left hand passing to right hand,0.9960141181945801,50.0
+1442,48.067,50.0,Left hand passing to right hand,0.9960141181945801,50.0
+1443,48.1,50.0,Left hand passing to right hand,0.9960141181945801,50.0
+1444,48.133,50.0,Left hand passing to right hand,0.995857298374176,50.0
+1445,48.167,50.0,Left hand passing to right hand,0.995857298374176,50.0
+1446,48.2,50.0,Left hand passing to right hand,0.995857298374176,50.0
+1447,48.233,50.0,Left hand passing to right hand,0.9946087598800659,50.0
+1448,48.267,50.0,Left hand passing to right hand,0.9942198991775513,50.0
+1449,48.3,50.0,Left hand passing to right hand,0.9946056008338928,50.0
+1450,48.333,50.0,Left hand passing to right hand,0.9946056008338928,50.0
+1451,48.367,50.0,Left hand passing to right hand,0.9949776530265808,50.0
+1452,48.4,50.0,Left hand passing to right hand,0.9949776530265808,50.0
+1453,48.433,50.0,Left hand passing to right hand,0.9947865009307861,50.0
+1454,48.467,50.0,Left hand passing to right hand,0.9932674169540405,50.0
+1455,48.5,50.0,Left hand passing to right hand,0.9937937259674072,50.0
+1456,48.533,50.0,Left hand passing to right hand,0.9937937259674072,50.0
+1457,48.567,50.0,Left hand passing to right hand,0.9932389259338379,50.0
+1458,48.6,50.0,Left hand passing to right hand,0.9932389259338379,50.0
+1459,48.633,50.0,Left hand passing to right hand,0.9926894307136536,50.0
+1460,48.667,50.0,Left hand passing to right hand,0.9926894307136536,50.0
+1461,48.7,50.0,Left hand passing to right hand,0.992747962474823,50.0
+1462,48.733,50.0,Left hand passing to right hand,0.9928938746452332,50.0
+1463,48.767,50.0,Left hand passing to right hand,0.9929627776145935,50.0
+1464,48.8,50.0,Left hand passing to right hand,0.9928966164588928,50.0
+1465,48.833,50.0,Left hand passing to right hand,0.9928966164588928,50.0
+1466,48.867,50.0,Left hand passing to right hand,0.9928966164588928,50.0
+1467,48.9,50.0,Left hand passing to right hand,0.9918770790100098,50.0
+1468,48.933,50.0,Left hand passing to right hand,0.9918850660324097,50.0
+1469,48.967,50.0,Left hand passing to right hand,0.9918850660324097,50.0
+1470,49.0,50.0,Left hand passing to right hand,0.9918850660324097,50.0
+1471,49.033,50.0,Left hand passing to right hand,0.9921303391456604,50.0
+1472,49.067,50.0,Left hand passing to right hand,0.9921303391456604,50.0
+1473,49.1,50.0,Left hand passing to right hand,0.9891726970672607,50.0
+1474,49.133,50.0,Left hand passing to right hand,0.9891726970672607,50.0
+1475,49.167,50.0,Left hand passing to right hand,0.9897840619087219,50.0
+1476,49.2,50.0,Left hand passing to right hand,0.9897840619087219,50.0
+1477,49.233,50.0,Left hand passing to right hand,0.9897840619087219,50.0
+1478,49.267,50.0,Left hand passing to right hand,0.9892461895942688,50.0
+1479,49.3,50.0,Left hand passing to right hand,0.9892461895942688,50.0
+1480,49.333,50.0,Left hand passing to right hand,0.9892461895942688,50.0
+1481,49.367,50.0,Left hand passing to right hand,0.9888483285903931,50.0
+1482,49.4,50.0,Left hand passing to right hand,0.9888483285903931,50.0
+1483,49.433,50.0,Left hand passing to right hand,0.9903945326805115,50.0
+1484,49.467,50.0,Left hand passing to right hand,0.9878548979759216,50.0
+1485,49.5,50.0,Left hand passing to right hand,0.9883983731269836,50.0
+1486,49.533,50.0,Left hand passing to right hand,0.9883983731269836,50.0
+1487,49.567,50.0,Left hand passing to right hand,0.9899587035179138,50.0
+1488,49.6,50.0,Left hand passing to right hand,0.9899587035179138,50.0
+1489,49.633,50.0,Left hand passing to right hand,0.9899771213531494,50.0
+1490,49.667,50.0,Left hand passing to right hand,0.9878323078155518,50.0
+1491,49.7,50.0,Left hand passing to right hand,0.9851527214050293,50.0
+1492,49.733,50.0,Left hand passing to right hand,0.9851527214050293,50.0
+1493,49.767,50.0,Left hand passing to right hand,0.9851527214050293,50.0
+1494,49.8,50.0,Left hand passing to right hand,0.9851527214050293,50.0
+1495,49.833,50.0,Left hand passing to right hand,0.9855586290359497,51.0
+1496,49.867,50.0,Left hand passing to right hand,0.5447328090667725,51.0
+1497,49.9,50.0,Left hand passing to right hand,0.535864531993866,51.0
+1498,49.933,31.0,Right hand Moving with object grasped,0.5348113179206848,51.0
+1499,49.967,31.0,Right hand Moving with object grasped,0.5603761672973633,51.0
+1500,50.0,31.0,Right hand Moving with object grasped,0.5568656325340271,51.0
+1501,50.033,31.0,Right hand Moving with object grasped,0.5561454892158508,51.0
+1502,50.067,31.0,Right hand Moving with object grasped,0.5627334713935852,51.0
+1503,50.1,31.0,Right hand Moving with object grasped,0.5085577368736267,51.0
+1504,50.133,31.0,Right hand Moving with object grasped,0.5085577368736267,51.0
+1505,50.167,31.0,Right hand Moving with object grasped,0.5000037550926208,51.0
+1506,50.2,31.0,Right hand Moving with object grasped,0.5000037550926208,51.0
+1507,50.233,31.0,Right hand Moving with object grasped,0.5117917656898499,51.0
+1508,50.267,31.0,Right hand Moving with object grasped,0.5075781345367432,51.0
+1509,50.3,31.0,Right hand Moving with object grasped,0.5111531019210815,51.0
+1510,50.333,31.0,Right hand Moving with object grasped,0.5134183764457703,51.0
+1511,50.367,31.0,Right hand Moving with object grasped,0.5270372629165649,51.0
+1512,50.4,31.0,Right hand Moving with object grasped,0.5194787979125977,51.0
+1513,50.433,31.0,Right hand Moving with object grasped,0.5194787979125977,51.0
+1514,50.467,31.0,Right hand Moving with object grasped,0.5266109108924866,51.0
+1515,50.5,31.0,Right hand Moving with object grasped,0.5378930568695068,51.0
+1516,50.533,31.0,Right hand Moving with object grasped,0.508675754070282,51.0
+1517,50.567,31.0,Right hand Moving with object grasped,0.5118048787117004,51.0
+1518,50.6,31.0,Right hand Moving with object grasped,0.5118048787117004,51.0
+1519,50.633,31.0,Right hand Moving with object grasped,0.5163499712944031,51.0
+1520,50.667,31.0,Right hand Moving with object grasped,0.5163499712944031,51.0
+1521,50.7,31.0,Right hand Moving with object grasped,0.5163499712944031,51.0
+1522,50.733,31.0,Right hand Moving with object grasped,0.5163499712944031,51.0
+1523,50.767,31.0,Right hand Moving with object grasped,0.5163499712944031,51.0
+1524,50.8,31.0,Right hand Moving with object grasped,0.5163499712944031,51.0
+1525,50.833,31.0,Right hand Moving with object grasped,0.5165731310844421,51.0
+1526,50.867,31.0,Right hand Moving with object grasped,0.5165731310844421,51.0
+1527,50.9,31.0,Right hand Moving with object grasped,0.7698944211006165,51.0
+1528,50.933,31.0,Right hand Moving with object grasped,0.7654096484184265,51.0
+1529,50.967,31.0,Right hand Moving with object grasped,0.7654096484184265,51.0
+1530,51.0,31.0,Right hand Moving with object grasped,0.7654096484184265,51.0
+1531,51.033,31.0,Right hand Moving with object grasped,0.5268880724906921,51.0
+1532,51.067,31.0,Right hand Moving with object grasped,0.519767165184021,51.0
+1533,51.1,31.0,Right hand Moving with object grasped,0.519767165184021,51.0
+1534,51.133,31.0,Right hand Moving with object grasped,0.509839653968811,51.0
+1535,51.167,31.0,Right hand Moving with object grasped,0.7664437294006348,51.0
+1536,51.2,31.0,Right hand Moving with object grasped,0.7639108300209045,51.0
+1537,51.233,31.0,Right hand Moving with object grasped,0.7639108300209045,51.0
+1538,51.267,31.0,Right hand Moving with object grasped,0.7639108300209045,51.0
+1539,51.3,31.0,Right hand Moving with object grasped,0.7559825778007507,51.0
+1540,51.333,31.0,Right hand Moving with object grasped,0.7559825778007507,51.0
+1541,51.367,31.0,Right hand Moving with object grasped,0.7560856938362122,51.0
+1542,51.4,31.0,Right hand Moving with object grasped,0.7560856938362122,51.0
+1543,51.433,31.0,Right hand Moving with object grasped,0.7602169513702393,51.0
+1544,51.467,31.0,Right hand Moving with object grasped,0.7602169513702393,51.0
+1545,51.5,31.0,Right hand Moving with object grasped,0.7643699049949646,51.0
+1546,51.533,31.0,Right hand Moving with object grasped,0.7683196663856506,51.0
+1547,51.567,31.0,Right hand Moving with object grasped,0.5420325994491577,51.0
+1548,51.6,31.0,Right hand Moving with object grasped,0.5420325994491577,51.0
+1549,51.633,31.0,Right hand Moving with object grasped,0.5420325994491577,51.0
+1550,51.667,31.0,Right hand Moving with object grasped,0.5515332818031311,51.0
+1551,51.7,31.0,Right hand Moving with object grasped,0.5158179998397827,51.0
+1552,51.733,31.0,Right hand Moving with object grasped,0.5210626125335693,51.0
+1553,51.767,31.0,Right hand Moving with object grasped,0.524257481098175,51.0
+1554,51.8,31.0,Right hand Moving with object grasped,0.524257481098175,51.0
+1555,51.833,31.0,Right hand Moving with object grasped,0.5439998507499695,51.0
+1556,51.867,31.0,Right hand Moving with object grasped,0.5439998507499695,51.0
+1557,51.9,31.0,Right hand Moving with object grasped,0.5427306294441223,51.0
+1558,51.933,31.0,Right hand Moving with object grasped,0.5425159335136414,51.0
+1559,51.967,31.0,Right hand Moving with object grasped,0.5516973733901978,51.0
+1560,52.0,31.0,Right hand Moving with object grasped,0.5516973733901978,51.0
+1561,52.033,31.0,Right hand Moving with object grasped,0.5583941340446472,51.0
+1562,52.067,31.0,Right hand Moving with object grasped,0.5598908066749573,51.0
+1563,52.1,31.0,Right hand Moving with object grasped,0.5577586889266968,51.0
+1564,52.133,31.0,Right hand Moving with object grasped,0.547951340675354,51.0
+1565,52.167,31.0,Right hand Moving with object grasped,0.5751662254333496,51.0
+1566,52.2,31.0,Right hand Moving with object grasped,0.5712103843688965,51.0
+1567,52.233,31.0,Right hand Moving with object grasped,0.7888549566268921,51.0
+1568,52.267,31.0,Right hand Moving with object grasped,0.8252751231193542,51.0
+1569,52.3,31.0,Right hand Moving with object grasped,0.83878093957901,31.0
+1570,52.333,31.0,Right hand Moving with object grasped,0.83878093957901,31.0
+1571,52.367,31.0,Right hand Moving with object grasped,0.8548988699913025,31.0
+1572,52.4,31.0,Right hand Moving with object grasped,0.8555275201797485,31.0
+1573,52.433,31.0,Right hand Moving with object grasped,0.8555275201797485,31.0
+1574,52.467,31.0,Right hand Moving with object grasped,0.8582074642181396,31.0
+1575,52.5,31.0,Right hand Moving with object grasped,0.8469473123550415,31.0
+1576,52.533,31.0,Right hand Moving with object grasped,0.8469473123550415,31.0
+1577,52.567,31.0,Right hand Moving with object grasped,0.8472937345504761,31.0
+1578,52.6,31.0,Right hand Moving with object grasped,0.8472937345504761,31.0
+1579,52.633,31.0,Right hand Moving with object grasped,0.8472937345504761,31.0
+1580,52.667,31.0,Right hand Moving with object grasped,0.9316118955612183,31.0
+1581,52.7,31.0,Right hand Moving with object grasped,0.9316118955612183,31.0
+1582,52.733,31.0,Right hand Moving with object grasped,0.9347339272499084,31.0
+1583,52.767,31.0,Right hand Moving with object grasped,0.8555532693862915,31.0
+1584,52.8,31.0,Right hand Moving with object grasped,0.8573958873748779,31.0
+1585,52.833,31.0,Right hand Moving with object grasped,0.9347339272499084,31.0
+1586,52.867,31.0,Right hand Moving with object grasped,0.9350165724754333,31.0
+1587,52.9,31.0,Right hand Moving with object grasped,0.9350165724754333,31.0
+1588,52.933,31.0,Right hand Moving with object grasped,0.9322087168693542,31.0
+1589,52.967,31.0,Right hand Moving with object grasped,0.8235737681388855,31.0
+1590,53.0,31.0,Right hand Moving with object grasped,0.9272268414497375,31.0
+1591,53.033,31.0,Right hand Moving with object grasped,0.9280621409416199,31.0
+1592,53.067,31.0,Right hand Moving with object grasped,0.9280621409416199,31.0
+1593,53.1,31.0,Right hand Moving with object grasped,0.7853152751922607,31.0
+1594,53.133,31.0,Right hand Moving with object grasped,0.7853152751922607,31.0
+1595,53.167,31.0,Right hand Moving with object grasped,0.7820209860801697,31.0
+1596,53.2,31.0,Right hand Moving with object grasped,0.7820209860801697,31.0
+1597,53.233,31.0,Right hand Moving with object grasped,0.9155799150466919,31.0
+1598,53.267,31.0,Right hand Moving with object grasped,0.9427546262741089,31.0
+1599,53.3,31.0,Right hand Moving with object grasped,0.9165916442871094,31.0
+1600,53.333,31.0,Right hand Moving with object grasped,0.9165916442871094,31.0
+1601,53.367,31.0,Right hand Moving with object grasped,0.9156926274299622,31.0
+1602,53.4,31.0,Right hand Moving with object grasped,0.9156926274299622,31.0
+1603,53.433,31.0,Right hand Moving with object grasped,0.9156926274299622,31.0
+1604,53.467,31.0,Right hand Moving with object grasped,0.926618754863739,31.0
+1605,53.5,31.0,Right hand Moving with object grasped,0.9266721606254578,31.0
+1606,53.533,31.0,Right hand Moving with object grasped,0.9266721606254578,31.0
+1607,53.567,31.0,Right hand Moving with object grasped,0.8436059951782227,31.0
+1608,53.6,31.0,Right hand Moving with object grasped,0.915375292301178,31.0
+1609,53.633,31.0,Right hand Moving with object grasped,0.9181971549987793,31.0
+1610,53.667,31.0,Right hand Moving with object grasped,0.9181971549987793,31.0
+1611,53.7,31.0,Right hand Moving with object grasped,0.9587088823318481,31.0
+1612,53.733,31.0,Right hand Moving with object grasped,0.979925811290741,31.0
+1613,53.767,31.0,Right hand Moving with object grasped,0.9792832732200623,31.0
+1614,53.8,31.0,Right hand Moving with object grasped,0.9884110689163208,31.0
+1615,53.833,31.0,Right hand Moving with object grasped,0.9792832732200623,31.0
+1616,53.867,31.0,Right hand Moving with object grasped,0.9792832732200623,31.0
+1617,53.9,31.0,Right hand Moving with object grasped,0.9790640473365784,31.0
+1618,53.933,31.0,Right hand Moving with object grasped,0.9790640473365784,31.0
+1619,53.967,31.0,Right hand Moving with object grasped,0.9807028770446777,31.0
+1620,54.0,31.0,Right hand Moving with object grasped,0.9807028770446777,31.0
+1621,54.033,31.0,Right hand Moving with object grasped,0.9898532032966614,31.0
+1622,54.067,31.0,Right hand Moving with object grasped,0.9898532032966614,31.0
+1623,54.1,31.0,Right hand Moving with object grasped,0.9895867109298706,31.0
+1624,54.133,31.0,Right hand Moving with object grasped,0.9895867109298706,31.0
+1625,54.167,31.0,Right hand Moving with object grasped,0.9899340271949768,31.0
+1626,54.2,31.0,Right hand Moving with object grasped,0.9899340271949768,31.0
+1627,54.233,31.0,Right hand Moving with object grasped,0.9899340271949768,31.0
+1628,54.267,31.0,Right hand Moving with object grasped,0.9884534478187561,31.0
+1629,54.3,31.0,Right hand Moving with object grasped,0.9743490219116211,31.0
+1630,54.333,31.0,Right hand Moving with object grasped,0.9743490219116211,31.0
+1631,54.367,31.0,Right hand Moving with object grasped,0.9743490219116211,31.0
+1632,54.4,31.0,Right hand Moving with object grasped,0.9745538830757141,31.0
+1633,54.433,31.0,Right hand Moving with object grasped,0.9077922105789185,31.0
+1634,54.467,31.0,Right hand Moving with object grasped,0.9809707999229431,31.0
+1635,54.5,31.0,Right hand Moving with object grasped,0.9077922105789185,31.0
+1636,54.533,31.0,Right hand Moving with object grasped,0.980455756187439,31.0
+1637,54.567,31.0,Right hand Moving with object grasped,0.9790509939193726,31.0
+1638,54.6,31.0,Right hand Moving with object grasped,0.9800469279289246,31.0
+1639,54.633,31.0,Right hand Moving with object grasped,0.9890974760055542,31.0
+1640,54.667,31.0,Right hand Moving with object grasped,0.9890974760055542,31.0
+1641,54.7,31.0,Right hand Moving with object grasped,0.9790807366371155,31.0
+1642,54.733,31.0,Right hand Moving with object grasped,0.9790807366371155,31.0
+1643,54.767,31.0,Right hand Moving with object grasped,0.9785147309303284,31.0
+1644,54.8,31.0,Right hand Moving with object grasped,0.9898627996444702,31.0
+1645,54.833,31.0,Right hand Moving with object grasped,0.9900566935539246,31.0
+1646,54.867,31.0,Right hand Moving with object grasped,0.9900566935539246,31.0
+1647,54.9,31.0,Right hand Moving with object grasped,0.9900215268135071,31.0
+1648,54.933,31.0,Right hand Moving with object grasped,0.9807177186012268,31.0
+1649,54.967,31.0,Right hand Moving with object grasped,0.9803502559661865,31.0
+1650,55.0,31.0,Right hand Moving with object grasped,0.9803502559661865,31.0
+1651,55.033,31.0,Right hand Moving with object grasped,0.9692472219467163,31.0
+1652,55.067,31.0,Right hand Moving with object grasped,0.9697097539901733,31.0
+1653,55.1,31.0,Right hand Moving with object grasped,0.9697097539901733,31.0
+1654,55.133,31.0,Right hand Moving with object grasped,0.9792041778564453,31.0
+1655,55.167,31.0,Right hand Moving with object grasped,0.9735199213027954,31.0
+1656,55.2,31.0,Right hand Moving with object grasped,0.9735199213027954,31.0
+1657,55.233,31.0,Right hand Moving with object grasped,0.9907224178314209,31.0
+1658,55.267,31.0,Right hand Moving with object grasped,0.9907224178314209,31.0
+1659,55.3,31.0,Right hand Moving with object grasped,0.9907994866371155,31.0
+1660,55.333,31.0,Right hand Moving with object grasped,0.9849877953529358,31.0
+1661,55.367,31.0,Right hand Moving with object grasped,0.9870491623878479,31.0
+1662,55.4,31.0,Right hand Moving with object grasped,0.9870491623878479,31.0
+1663,55.433,31.0,Right hand Moving with object grasped,0.9870491623878479,31.0
+1664,55.467,31.0,Right hand Moving with object grasped,0.9908118844032288,31.0
+1665,55.5,31.0,Right hand Moving with object grasped,0.9907370209693909,31.0
+1666,55.533,31.0,Right hand Moving with object grasped,0.9907370209693909,31.0
+1667,55.567,31.0,Right hand Moving with object grasped,0.9907370209693909,31.0
+1668,55.6,31.0,Right hand Moving with object grasped,0.9891190528869629,31.0
+1669,55.633,31.0,Right hand Moving with object grasped,0.9909738898277283,31.0
+1670,55.667,31.0,Right hand Moving with object grasped,0.9909738898277283,31.0
+1671,55.7,31.0,Right hand Moving with object grasped,0.9909738898277283,31.0
+1672,55.733,31.0,Right hand Moving with object grasped,0.9827659130096436,31.0
+1673,55.767,31.0,Right hand Moving with object grasped,0.9766506552696228,31.0
+1674,55.8,31.0,Right hand Moving with object grasped,0.9766506552696228,31.0
+1675,55.833,31.0,Right hand Moving with object grasped,0.9765400290489197,31.0
+1676,55.867,31.0,Right hand Moving with object grasped,0.9765400290489197,31.0
+1677,55.9,31.0,Right hand Moving with object grasped,0.9898943305015564,31.0
+1678,55.933,31.0,Right hand Moving with object grasped,0.9898943305015564,31.0
+1679,55.967,31.0,Right hand Moving with object grasped,0.9898943305015564,31.0
+1680,56.0,31.0,Right hand Moving with object grasped,0.9748347401618958,31.0
+1681,56.033,31.0,Right hand Moving with object grasped,0.960682213306427,31.0
+1682,56.067,31.0,Right hand Moving with object grasped,0.960682213306427,31.0
+1683,56.1,31.0,Right hand Moving with object grasped,0.9404811263084412,31.0
+1684,56.133,31.0,Right hand Moving with object grasped,0.9404811263084412,31.0
+1685,56.167,31.0,Right hand Moving with object grasped,0.9783349633216858,31.0
+1686,56.2,31.0,Right hand Moving with object grasped,0.9783349633216858,31.0
+1687,56.233,31.0,Right hand Moving with object grasped,0.9369014501571655,31.0
+1688,56.267,31.0,Right hand Moving with object grasped,0.9369014501571655,31.0
+1689,56.3,31.0,Right hand Moving with object grasped,0.9027149081230164,31.0
+1690,56.333,31.0,Right hand Moving with object grasped,0.9027149081230164,31.0
+1691,56.367,31.0,Right hand Moving with object grasped,0.8128609657287598,31.0
+1692,56.4,31.0,Right hand Moving with object grasped,0.8863347768783569,31.0
+1693,56.433,31.0,Right hand Moving with object grasped,0.8601105809211731,31.0
+1694,56.467,31.0,Right hand Moving with object grasped,0.8817230463027954,31.0
+1695,56.5,31.0,Right hand Moving with object grasped,0.8817230463027954,31.0
+1696,56.533,31.0,Right hand Moving with object grasped,0.9765682220458984,31.0
+1697,56.567,31.0,Right hand Moving with object grasped,0.9636051654815674,31.0
+1698,56.6,31.0,Right hand Moving with object grasped,0.9636051654815674,31.0
+1699,56.633,31.0,Right hand Moving with object grasped,0.9636051654815674,31.0
+1700,56.667,31.0,Right hand Moving with object grasped,0.9761817455291748,31.0
+1701,56.7,31.0,Right hand Moving with object grasped,0.9710100293159485,31.0
+1702,56.733,31.0,Right hand Moving with object grasped,0.9721022844314575,31.0
+1703,56.767,31.0,Right hand Moving with object grasped,0.9106582999229431,31.0
+1704,56.8,31.0,Right hand Moving with object grasped,0.9106582999229431,31.0
+1705,56.833,31.0,Right hand Moving with object grasped,0.982023298740387,31.0
+1706,56.867,31.0,Right hand Moving with object grasped,0.982023298740387,31.0
+1707,56.9,31.0,Right hand Moving with object grasped,0.982023298740387,31.0
+1708,56.933,31.0,Right hand Moving with object grasped,0.9820588231086731,31.0
+1709,56.967,31.0,Right hand Moving with object grasped,0.975024402141571,31.0
+1710,57.0,31.0,Right hand Moving with object grasped,0.975024402141571,31.0
+1711,57.033,31.0,Right hand Moving with object grasped,0.9752829670906067,31.0
+1712,57.067,31.0,Right hand Moving with object grasped,0.9752829670906067,31.0
+1713,57.1,31.0,Right hand Moving with object grasped,0.969321608543396,31.0
+1714,57.133,31.0,Right hand Moving with object grasped,0.969321608543396,31.0
+1715,57.167,31.0,Right hand Moving with object grasped,0.9634078741073608,31.0
+1716,57.2,31.0,Right hand Moving with object grasped,0.9634078741073608,31.0
+1717,57.233,31.0,Right hand Moving with object grasped,0.9671509861946106,31.0
+1718,57.267,31.0,Right hand Moving with object grasped,0.9671509861946106,31.0
+1719,57.3,31.0,Right hand Moving with object grasped,0.9633621573448181,31.0
+1720,57.333,31.0,Right hand Moving with object grasped,0.9633621573448181,31.0
+1721,57.367,31.0,Right hand Moving with object grasped,0.9657878279685974,31.0
+1722,57.4,31.0,Right hand Moving with object grasped,0.9657878279685974,31.0
+1723,57.433,31.0,Right hand Moving with object grasped,0.9657878279685974,31.0
+1724,57.467,31.0,Right hand Moving with object grasped,0.9623733162879944,31.0
+1725,57.5,31.0,Right hand Moving with object grasped,0.9623733162879944,31.0
+1726,57.533,31.0,Right hand Moving with object grasped,0.9623733162879944,31.0
+1727,57.567,31.0,Right hand Moving with object grasped,0.9678975343704224,31.0
+1728,57.6,31.0,Right hand Moving with object grasped,0.9678975343704224,31.0
+1729,57.633,31.0,Right hand Moving with object grasped,0.9686561822891235,31.0
+1730,57.667,31.0,Right hand Moving with object grasped,0.9544396996498108,31.0
+1731,57.7,31.0,Right hand Moving with object grasped,0.9684158563613892,31.0
+1732,57.733,31.0,Right hand Moving with object grasped,0.9684158563613892,31.0
+1733,57.767,31.0,Right hand Moving with object grasped,0.9686561822891235,31.0
+1734,57.8,31.0,Right hand Moving with object grasped,0.9686561822891235,31.0
+1735,57.833,31.0,Right hand Moving with object grasped,0.9686561822891235,31.0
+1736,57.867,31.0,Right hand Moving with object grasped,0.826660692691803,31.0
+1737,57.9,31.0,Right hand Moving with object grasped,0.826660692691803,31.0
+1738,57.933,31.0,Right hand Moving with object grasped,0.7300898432731628,31.0
+1739,57.967,31.0,Right hand Moving with object grasped,0.9611104726791382,31.0
+1740,58.0,31.0,Right hand Moving with object grasped,0.9676680564880371,31.0
+1741,58.033,31.0,Right hand Moving with object grasped,0.9676680564880371,31.0
+1742,58.067,31.0,Right hand Moving with object grasped,0.8898584246635437,31.0
+1743,58.1,31.0,Right hand Moving with object grasped,0.945758044719696,31.0
+1744,58.133,31.0,Right hand Moving with object grasped,0.945758044719696,31.0
+1745,58.167,31.0,Right hand Moving with object grasped,0.8789770603179932,31.0
+1746,58.2,31.0,Right hand Moving with object grasped,0.8789770603179932,31.0
+1747,58.233,31.0,Right hand Moving with object grasped,0.9487345814704895,31.0
+1748,58.267,31.0,Right hand Moving with object grasped,0.9487345814704895,31.0
+1749,58.3,31.0,Right hand Moving with object grasped,0.9544350504875183,31.0
+1750,58.333,31.0,Right hand Moving with object grasped,0.9544350504875183,31.0
+1751,58.367,31.0,Right hand Moving with object grasped,0.9544350504875183,31.0
+1752,58.4,31.0,Right hand Moving with object grasped,0.9131999611854553,31.0
+1753,58.433,31.0,Right hand Moving with object grasped,0.9215664863586426,31.0
+1754,58.467,31.0,Right hand Moving with object grasped,0.9215664863586426,31.0
+1755,58.5,31.0,Right hand Moving with object grasped,0.9330589771270752,31.0
+1756,58.533,31.0,Right hand Moving with object grasped,0.9330589771270752,31.0
+1757,58.567,31.0,Right hand Moving with object grasped,0.9330589771270752,31.0
+1758,58.6,31.0,Right hand Moving with object grasped,0.9224303960800171,31.0
+1759,58.633,31.0,Right hand Moving with object grasped,0.7436261177062988,31.0
+1760,58.667,31.0,Right hand Moving with object grasped,0.7890052199363708,31.0
+1761,58.7,31.0,Right hand Moving with object grasped,0.7890052199363708,31.0
+1762,58.733,31.0,Right hand Moving with object grasped,0.7436261177062988,31.0
+1763,58.767,31.0,Right hand Moving with object grasped,0.8081030249595642,31.0
+1764,58.8,31.0,Right hand Moving with object grasped,0.8081030249595642,31.0
+1765,58.833,31.0,Right hand Moving with object grasped,0.5461210012435913,41.0
+1766,58.867,31.0,Right hand Moving with object grasped,0.7990714311599731,41.0
+1767,58.9,31.0,Right hand Moving with object grasped,0.7990714311599731,41.0
+1768,58.933,41.0,Right hand leaving the object,0.7255684733390808,41.0
+1769,58.967,41.0,Right hand leaving the object,0.8226112723350525,41.0
+1770,59.0,41.0,Right hand leaving the object,0.8200488686561584,41.0
+1771,59.033,41.0,Right hand leaving the object,0.8200488686561584,41.0
+1772,59.067,41.0,Right hand leaving the object,0.8607956171035767,41.0
+1773,59.1,41.0,Right hand leaving the object,0.8619500994682312,41.0
+1774,59.133,41.0,Right hand leaving the object,0.8619500994682312,41.0
+1775,59.167,41.0,Right hand leaving the object,0.8889210820198059,41.0
+1776,59.2,41.0,Right hand leaving the object,0.8889210820198059,41.0
+1777,59.233,41.0,Right hand leaving the object,0.8656681180000305,41.0
+1778,59.267,41.0,Right hand leaving the object,0.8623557686805725,41.0
+1779,59.3,41.0,Right hand leaving the object,0.888106644153595,41.0
+1780,59.333,41.0,Right hand leaving the object,0.8594326972961426,41.0
+1781,59.367,41.0,Right hand leaving the object,0.8906433582305908,41.0
+1782,59.4,41.0,Right hand leaving the object,0.8906433582305908,41.0
+1783,59.433,41.0,Right hand leaving the object,0.872545599937439,41.0
+1784,59.467,41.0,Right hand leaving the object,0.8614553213119507,41.0
+1785,59.5,41.0,Right hand leaving the object,0.8798764944076538,41.0
+1786,59.533,41.0,Right hand leaving the object,0.8798764944076538,41.0
+1787,59.567,41.0,Right hand leaving the object,0.8908481001853943,41.0
+1788,59.6,41.0,Right hand leaving the object,0.8870375752449036,41.0
+1789,59.633,41.0,Right hand leaving the object,0.8876803517341614,41.0
+1790,59.667,41.0,Right hand leaving the object,0.880837619304657,41.0
+1791,59.7,41.0,Right hand leaving the object,0.8145379424095154,41.0
+1792,59.733,41.0,Right hand leaving the object,0.6343719959259033,41.0
+1793,59.767,41.0,Right hand leaving the object,0.5256933569908142,41.0
+1794,59.8,41.0,Right hand leaving the object,0.7962429523468018,41.0
+1795,59.833,41.0,Right hand leaving the object,0.7962429523468018,41.0
+1796,59.867,11.0,Right hand Moving empty,0.7962429523468018,11.0
+1797,59.9,11.0,Right hand Moving empty,0.7962429523468018,11.0
+1798,59.933,11.0,Right hand Moving empty,0.6289042830467224,11.0
+1799,59.967,11.0,Right hand Moving empty,0.7821266651153564,11.0
+1800,60.0,11.0,Right hand Moving empty,0.6868342757225037,11.0
+1801,60.033,11.0,Right hand Moving empty,0.7821266651153564,11.0
+1802,60.067,11.0,Right hand Moving empty,0.8344390392303467,11.0
+1803,60.1,11.0,Right hand Moving empty,0.8344390392303467,11.0
+1804,60.133,11.0,Right hand Moving empty,0.9687048196792603,11.0
+1805,60.167,11.0,Right hand Moving empty,0.933306872844696,11.0
+1806,60.2,11.0,Right hand Moving empty,0.933306872844696,11.0
+1807,60.233,11.0,Right hand Moving empty,0.933306872844696,11.0
+1808,60.267,11.0,Right hand Moving empty,0.9437170028686523,11.0
+1809,60.3,11.0,Right hand Moving empty,0.96918785572052,11.0
+1810,60.333,11.0,Right hand Moving empty,0.96918785572052,11.0
+1811,60.367,11.0,Right hand Moving empty,0.980205237865448,11.0
+1812,60.4,11.0,Right hand Moving empty,0.980205237865448,11.0
+1813,60.433,11.0,Right hand Moving empty,0.983546257019043,11.0
+1814,60.467,11.0,Right hand Moving empty,0.980205237865448,11.0
+1815,60.5,11.0,Right hand Moving empty,0.9834187030792236,11.0
+1816,60.533,11.0,Right hand Moving empty,0.9834187030792236,11.0
+1817,60.567,11.0,Right hand Moving empty,0.9838355779647827,11.0
+1818,60.6,11.0,Right hand Moving empty,0.9838355779647827,11.0
+1819,60.633,11.0,Right hand Moving empty,0.9838355779647827,11.0
+1820,60.667,11.0,Right hand Moving empty,0.9838355779647827,11.0
+1821,60.7,11.0,Right hand Moving empty,0.9838355779647827,11.0
+1822,60.733,11.0,Right hand Moving empty,0.9834187030792236,11.0
+1823,60.767,11.0,Right hand Moving empty,0.9834187030792236,11.0
+1824,60.8,11.0,Right hand Moving empty,0.9834187030792236,11.0
+1825,60.833,11.0,Right hand Moving empty,0.9834187030792236,11.0
+1826,60.867,11.0,Right hand Moving empty,0.9834187030792236,11.0
+1827,60.9,11.0,Right hand Moving empty,0.980748176574707,11.0
+1828,60.933,11.0,Right hand Moving empty,0.980748176574707,11.0
+1829,60.967,11.0,Right hand Moving empty,0.9807393550872803,11.0
+1830,61.0,11.0,Right hand Moving empty,0.9807393550872803,11.0
+1831,61.033,11.0,Right hand Moving empty,0.9590929746627808,11.0
+1832,61.067,11.0,Right hand Moving empty,0.9590929746627808,11.0
+1833,61.1,11.0,Right hand Moving empty,0.9590929746627808,11.0
+1834,61.133,11.0,Right hand Moving empty,0.9805759787559509,11.0
+1835,61.167,11.0,Right hand Moving empty,0.9805759787559509,11.0
+1836,61.2,11.0,Right hand Moving empty,0.981306791305542,11.0
+1837,61.233,11.0,Right hand Moving empty,0.9610027074813843,11.0
+1838,61.267,11.0,Right hand Moving empty,0.9610027074813843,11.0
+1839,61.3,11.0,Right hand Moving empty,0.9586429595947266,11.0
+1840,61.333,11.0,Right hand Moving empty,0.9586429595947266,11.0
+1841,61.367,11.0,Right hand Moving empty,0.9586429595947266,11.0
+1842,61.4,11.0,Right hand Moving empty,0.9586429595947266,11.0
+1843,61.433,11.0,Right hand Moving empty,0.9886013865470886,11.0
+1844,61.467,11.0,Right hand Moving empty,0.9886013865470886,11.0
+1845,61.5,11.0,Right hand Moving empty,0.9654963612556458,11.0
+1846,61.533,11.0,Right hand Moving empty,0.9654963612556458,11.0
+1847,61.567,11.0,Right hand Moving empty,0.9817565679550171,11.0
+1848,61.6,11.0,Right hand Moving empty,0.9817565679550171,11.0
+1849,61.633,11.0,Right hand Moving empty,0.9817565679550171,11.0
+1850,61.667,11.0,Right hand Moving empty,0.9809316992759705,11.0
+1851,61.7,11.0,Right hand Moving empty,0.9805856347084045,11.0
+1852,61.733,11.0,Right hand Moving empty,0.9805856347084045,11.0
+1853,61.767,11.0,Right hand Moving empty,0.9805856347084045,11.0
+1854,61.8,11.0,Right hand Moving empty,0.9758185148239136,11.0
+1855,61.833,11.0,Right hand Moving empty,0.9839625954627991,11.0
+1856,61.867,11.0,Right hand Moving empty,0.9839625954627991,11.0
+1857,61.9,11.0,Right hand Moving empty,0.9844430088996887,11.0
+1858,61.933,11.0,Right hand Moving empty,0.9844430088996887,11.0
+1859,61.967,11.0,Right hand Moving empty,0.9754757881164551,11.0
+1860,62.0,11.0,Right hand Moving empty,0.9754757881164551,11.0
+1861,62.033,11.0,Right hand Moving empty,0.9754757881164551,11.0
+1862,62.067,11.0,Right hand Moving empty,0.9770235419273376,11.0
+1863,62.1,11.0,Right hand Moving empty,0.9848741888999939,11.0
+1864,62.133,11.0,Right hand Moving empty,0.9848741888999939,11.0
+1865,62.167,11.0,Right hand Moving empty,0.9848741888999939,11.0
+1866,62.2,11.0,Right hand Moving empty,0.9770235419273376,11.0
+1867,62.233,11.0,Right hand Moving empty,0.9770235419273376,11.0
+1868,62.267,11.0,Right hand Moving empty,0.9770235419273376,11.0
+1869,62.3,11.0,Right hand Moving empty,0.9759684801101685,11.0
+1870,62.333,11.0,Right hand Moving empty,0.9759684801101685,11.0
+1871,62.367,11.0,Right hand Moving empty,0.9754794239997864,11.0
+1872,62.4,11.0,Right hand Moving empty,0.9754794239997864,11.0
+1873,62.433,11.0,Right hand Moving empty,0.9756405353546143,11.0
+1874,62.467,11.0,Right hand Moving empty,0.9756405353546143,11.0
+1875,62.5,11.0,Right hand Moving empty,0.9796693921089172,11.0
+1876,62.533,11.0,Right hand Moving empty,0.9909029603004456,11.0
+1877,62.567,11.0,Right hand Moving empty,0.9909029603004456,11.0
+1878,62.6,11.0,Right hand Moving empty,0.9913773536682129,11.0
+1879,62.633,11.0,Right hand Moving empty,0.9871516227722168,11.0
+1880,62.667,11.0,Right hand Moving empty,0.9871516227722168,11.0
+1881,62.7,11.0,Right hand Moving empty,0.9871516227722168,11.0
+1882,62.733,11.0,Right hand Moving empty,0.9628423452377319,11.0
+1883,62.767,11.0,Right hand Moving empty,0.9808869361877441,11.0
+1884,62.8,11.0,Right hand Moving empty,0.9808869361877441,11.0
+1885,62.833,11.0,Right hand Moving empty,0.9808869361877441,11.0
+1886,62.867,11.0,Right hand Moving empty,0.9808869361877441,11.0
+1887,62.9,11.0,Right hand Moving empty,0.9808869361877441,11.0
+1888,62.933,11.0,Right hand Moving empty,0.9899753928184509,11.0
+1889,62.967,11.0,Right hand Moving empty,0.9879371523857117,11.0
+1890,63.0,11.0,Right hand Moving empty,0.9879371523857117,11.0
+1891,63.033,11.0,Right hand Moving empty,0.9879371523857117,11.0
+1892,63.067,11.0,Right hand Moving empty,0.9879371523857117,11.0
+1893,63.1,11.0,Right hand Moving empty,0.9879381060600281,11.0
+1894,63.133,11.0,Right hand Moving empty,0.9879381060600281,11.0
+1895,63.167,11.0,Right hand Moving empty,0.9879381060600281,11.0
+1896,63.2,11.0,Right hand Moving empty,0.9708723425865173,11.0
+1897,63.233,11.0,Right hand Moving empty,0.9751371145248413,11.0
+1898,63.267,11.0,Right hand Moving empty,0.9751371145248413,11.0
+1899,63.3,11.0,Right hand Moving empty,0.9910547137260437,11.0
+1900,63.333,11.0,Right hand Moving empty,0.9910547137260437,11.0
+1901,63.367,11.0,Right hand Moving empty,0.9912185072898865,11.0
+1902,63.4,11.0,Right hand Moving empty,0.9912185072898865,11.0
+1903,63.433,11.0,Right hand Moving empty,0.9912185072898865,11.0
+1904,63.467,11.0,Right hand Moving empty,0.9909471273422241,11.0
+1905,63.5,11.0,Right hand Moving empty,0.9733160138130188,11.0
+1906,63.533,11.0,Right hand Moving empty,0.9733160138130188,11.0
+1907,63.567,11.0,Right hand Moving empty,0.976901113986969,11.0
+1908,63.6,11.0,Right hand Moving empty,0.976901113986969,11.0
+1909,63.633,11.0,Right hand Moving empty,0.976901113986969,11.0
+1910,63.667,11.0,Right hand Moving empty,0.9795680046081543,11.0
+1911,63.7,11.0,Right hand Moving empty,0.9913930892944336,11.0
+1912,63.733,11.0,Right hand Moving empty,0.9913930892944336,11.0
+1913,63.767,11.0,Right hand Moving empty,0.9913930892944336,11.0
+1914,63.8,11.0,Right hand Moving empty,0.9764875173568726,11.0
+1915,63.833,11.0,Right hand Moving empty,0.9875871539115906,11.0
+1916,63.867,11.0,Right hand Moving empty,0.9875871539115906,11.0
+1917,63.9,11.0,Right hand Moving empty,0.9875871539115906,11.0
+1918,63.933,11.0,Right hand Moving empty,0.9875871539115906,11.0
+1919,63.967,11.0,Right hand Moving empty,0.9868739247322083,11.0
+1920,64.0,11.0,Right hand Moving empty,0.9868739247322083,11.0
+1921,64.033,11.0,Right hand Moving empty,0.9868739247322083,11.0
+1922,64.067,11.0,Right hand Moving empty,0.9868739247322083,11.0
+1923,64.1,11.0,Right hand Moving empty,0.9886788725852966,11.0
+1924,64.133,11.0,Right hand Moving empty,0.9886788725852966,11.0
+1925,64.167,11.0,Right hand Moving empty,0.9883665442466736,11.0
+1926,64.2,11.0,Right hand Moving empty,0.9883665442466736,11.0
+1927,64.233,11.0,Right hand Moving empty,0.9914181232452393,11.0
+1928,64.267,11.0,Right hand Moving empty,0.9914181232452393,11.0
+1929,64.3,11.0,Right hand Moving empty,0.9868953824043274,11.0
+1930,64.333,11.0,Right hand Moving empty,0.9868953824043274,11.0
+1931,64.367,11.0,Right hand Moving empty,0.9868953824043274,11.0
+1932,64.4,11.0,Right hand Moving empty,0.9915408492088318,11.0
+1933,64.433,11.0,Right hand Moving empty,0.9915408492088318,11.0
+1934,64.467,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1935,64.5,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1936,64.533,11.0,Right hand Moving empty,0.9919597506523132,11.0
+1937,64.567,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1938,64.6,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1939,64.633,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1940,64.667,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1941,64.7,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1942,64.733,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1943,64.767,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1944,64.8,11.0,Right hand Moving empty,0.9918699264526367,11.0
+1945,64.833,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1946,64.867,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1947,64.9,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1948,64.933,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1949,64.967,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1950,65.0,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1951,65.033,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1952,65.067,11.0,Right hand Moving empty,0.9924584031105042,11.0
+1953,65.1,11.0,Right hand Moving empty,0.9923720359802246,11.0
+1954,65.133,11.0,Right hand Moving empty,0.9923720359802246,11.0
+1955,65.167,11.0,Right hand Moving empty,0.9866852760314941,11.0
+1956,65.2,11.0,Right hand Moving empty,0.9866852760314941,11.0
+1957,65.233,11.0,Right hand Moving empty,0.9922786951065063,11.0
+1958,65.267,11.0,Right hand Moving empty,0.9922786951065063,11.0
+1959,65.3,11.0,Right hand Moving empty,0.9922786951065063,11.0
+1960,65.333,11.0,Right hand Moving empty,0.9922786951065063,11.0
+1961,65.367,11.0,Right hand Moving empty,0.9880214929580688,11.0
+1962,65.4,11.0,Right hand Moving empty,0.9886913299560547,11.0
+1963,65.433,11.0,Right hand Moving empty,0.9886913299560547,11.0
+1964,65.467,11.0,Right hand Moving empty,0.9886913299560547,11.0
+1965,65.5,11.0,Right hand Moving empty,0.9885282516479492,11.0
+1966,65.533,11.0,Right hand Moving empty,0.9885282516479492,11.0
+1967,65.567,11.0,Right hand Moving empty,0.9930826425552368,11.0
+1968,65.6,11.0,Right hand Moving empty,0.9930826425552368,11.0
+1969,65.633,11.0,Right hand Moving empty,0.9930826425552368,11.0
+1970,65.667,11.0,Right hand Moving empty,0.992207944393158,11.0
+1971,65.7,11.0,Right hand Moving empty,0.9873573780059814,11.0
+1972,65.733,11.0,Right hand Moving empty,0.9871172308921814,11.0
+1973,65.767,11.0,Right hand Moving empty,0.9873573780059814,11.0
+1974,65.8,11.0,Right hand Moving empty,0.9922702312469482,11.0
+1975,65.833,11.0,Right hand Moving empty,0.9922702312469482,11.0
+1976,65.867,11.0,Right hand Moving empty,0.9922702312469482,11.0
+1977,65.9,11.0,Right hand Moving empty,0.9922339916229248,11.0
+1978,65.933,11.0,Right hand Moving empty,0.9922339916229248,11.0
+1979,65.967,11.0,Right hand Moving empty,0.9922339916229248,11.0
+1980,66.0,11.0,Right hand Moving empty,0.992228090763092,11.0
+1981,66.033,11.0,Right hand Moving empty,0.992228090763092,11.0
+1982,66.067,11.0,Right hand Moving empty,0.992228090763092,11.0
+1983,66.1,11.0,Right hand Moving empty,0.9873725771903992,11.0
+1984,66.133,11.0,Right hand Moving empty,0.9873725771903992,11.0
+1985,66.167,11.0,Right hand Moving empty,0.9738664627075195,11.0
+1986,66.2,11.0,Right hand Moving empty,0.9738664627075195,11.0
+1987,66.233,11.0,Right hand Moving empty,0.9873725771903992,11.0
+1988,66.267,11.0,Right hand Moving empty,0.9873725771903992,11.0
+1989,66.3,11.0,Right hand Moving empty,0.9873725771903992,11.0
+1990,66.333,11.0,Right hand Moving empty,0.9873725771903992,11.0
+1991,66.367,11.0,Right hand Moving empty,0.9798214435577393,11.0
+1992,66.4,11.0,Right hand Moving empty,0.9798214435577393,11.0
+1993,66.433,11.0,Right hand Moving empty,0.9798214435577393,11.0
+1994,66.467,11.0,Right hand Moving empty,0.9788457155227661,11.0
+1995,66.5,11.0,Right hand Moving empty,0.9788457155227661,11.0
+1996,66.533,11.0,Right hand Moving empty,0.9893544912338257,11.0
+1997,66.567,11.0,Right hand Moving empty,0.9882186651229858,11.0
+1998,66.6,11.0,Right hand Moving empty,0.9882186651229858,11.0
+1999,66.633,11.0,Right hand Moving empty,0.9881935715675354,11.0
+2000,66.667,11.0,Right hand Moving empty,0.9881935715675354,11.0
+2001,66.7,11.0,Right hand Moving empty,0.9881935715675354,11.0
+2002,66.733,11.0,Right hand Moving empty,0.9784131646156311,11.0
+2003,66.767,11.0,Right hand Moving empty,0.9784131646156311,11.0
+2004,66.8,11.0,Right hand Moving empty,0.9738664627075195,11.0
+2005,66.833,11.0,Right hand Moving empty,0.973345160484314,11.0
+2006,66.867,11.0,Right hand Moving empty,0.973345160484314,11.0
+2007,66.9,11.0,Right hand Moving empty,0.973345160484314,11.0
+2008,66.933,11.0,Right hand Moving empty,0.973345160484314,11.0
+2009,66.967,11.0,Right hand Moving empty,0.973345160484314,11.0
+2010,67.0,11.0,Right hand Moving empty,0.973345160484314,11.0
+2011,67.033,11.0,Right hand Moving empty,0.9871172308921814,11.0
+2012,67.067,11.0,Right hand Moving empty,0.9871172308921814,11.0
+2013,67.1,11.0,Right hand Moving empty,0.9871172308921814,11.0
+2014,67.133,11.0,Right hand Moving empty,0.9871172308921814,11.0
+2015,67.167,11.0,Right hand Moving empty,0.9871172308921814,11.0
+2016,67.2,11.0,Right hand Moving empty,0.9871172308921814,11.0
+2017,67.233,11.0,Right hand Moving empty,0.987846851348877,11.0
+2018,67.267,11.0,Right hand Moving empty,0.987846851348877,11.0
+2019,67.3,11.0,Right hand Moving empty,0.987846851348877,11.0
+2020,67.333,11.0,Right hand Moving empty,0.987809419631958,11.0
+2021,67.367,11.0,Right hand Moving empty,0.987840473651886,11.0
+2022,67.4,11.0,Right hand Moving empty,0.987840473651886,11.0
+2023,67.433,11.0,Right hand Moving empty,0.987840473651886,11.0
+2024,67.467,11.0,Right hand Moving empty,0.987840473651886,11.0
+2025,67.5,11.0,Right hand Moving empty,0.9888399243354797,11.0
+2026,67.533,11.0,Right hand Moving empty,0.9888399243354797,11.0
+2027,67.567,11.0,Right hand Moving empty,0.9888446927070618,11.0
+2028,67.6,11.0,Right hand Moving empty,0.9888446927070618,11.0
+2029,67.633,11.0,Right hand Moving empty,0.9888446927070618,11.0
+2030,67.667,11.0,Right hand Moving empty,0.9888446927070618,11.0
+2031,67.7,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2032,67.733,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2033,67.767,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2034,67.8,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2035,67.833,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2036,67.867,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2037,67.9,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2038,67.933,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2039,67.967,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2040,68.0,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2041,68.033,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2042,68.067,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2043,68.1,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2044,68.133,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2045,68.167,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2046,68.2,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2047,68.233,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2048,68.267,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2049,68.3,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2050,68.333,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2051,68.367,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2052,68.4,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2053,68.433,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2054,68.467,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2055,68.5,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2056,68.533,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2057,68.567,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2058,68.6,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2059,68.633,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2060,68.667,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2061,68.7,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2062,68.733,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2063,68.767,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2064,68.8,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2065,68.833,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2066,68.867,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2067,68.9,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2068,68.933,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2069,68.967,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2070,69.0,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2071,69.033,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2072,69.067,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2073,69.1,11.0,Right hand Moving empty,0.9883899688720703,11.0
+2074,69.133,11.0,Right hand Moving empty,0.987806499004364,
+2075,69.167,11.0,Right hand Moving empty,0.987806499004364,
+2076,69.2,11.0,Right hand Moving empty,0.9838433861732483,
+2077,69.233,11.0,Right hand Moving empty,0.9838433861732483,
+2078,69.267,11.0,Right hand Moving empty,0.9838433861732483,
+2079,69.3,11.0,Right hand Moving empty,0.9838433861732483,
+2080,69.333,11.0,Right hand Moving empty,0.9838433861732483,
+2081,69.367,11.0,Right hand Moving empty,0.9838433861732483,
+2082,69.4,11.0,Right hand Moving empty,0.9838433861732483,
+2083,69.433,11.0,Right hand Moving empty,0.9838433861732483,
+2084,69.467,11.0,Right hand Moving empty,0.9838433861732483,
+2085,69.5,11.0,Right hand Moving empty,0.9838433861732483,
+2086,69.533,11.0,Right hand Moving empty,0.9838433861732483,
+2087,69.567,11.0,Right hand Moving empty,0.9838433861732483,
+2088,69.6,11.0,Right hand Moving empty,0.9841519594192505,
+2089,69.633,11.0,Right hand Moving empty,0.9841519594192505,
+2090,69.667,11.0,Right hand Moving empty,0.9841519594192505,
+2091,69.7,11.0,Right hand Moving empty,0.9841519594192505,
+2092,69.733,11.0,Right hand Moving empty,0.9842393398284912,
+2093,69.767,11.0,Right hand Moving empty,0.9842393398284912,
+2094,69.8,11.0,Right hand Moving empty,0.9842393398284912,
+2095,69.833,11.0,Right hand Moving empty,0.9842393398284912,
+2096,69.867,11.0,Right hand Moving empty,0.9842393398284912,
+2097,69.9,11.0,Right hand Moving empty,0.9842393398284912,
+2098,69.933,11.0,Right hand Moving empty,0.9842393398284912,
+2099,69.967,11.0,Right hand Moving empty,0.9842393398284912,
+2100,70.0,11.0,Right hand Moving empty,0.9842393398284912,
+2101,70.033,11.0,Right hand Moving empty,0.985101580619812,
+2102,70.067,11.0,Right hand Moving empty,0.9630009531974792,
+2103,70.1,11.0,Right hand Moving empty,0.9630009531974792,
+2104,70.133,11.0,Right hand Moving empty,0.9630009531974792,
+2105,70.167,11.0,Right hand Moving empty,0.9630009531974792,
+2106,70.2,11.0,Right hand Moving empty,0.9654353857040405,
+2107,70.233,11.0,Right hand Moving empty,0.9654353857040405,
+2108,70.267,11.0,Right hand Moving empty,0.9654353857040405,
+2109,70.3,11.0,Right hand Moving empty,0.9654353857040405,
+2110,70.333,11.0,Right hand Moving empty,0.9654353857040405,

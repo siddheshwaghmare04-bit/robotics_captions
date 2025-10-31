@@ -1,0 +1,3 @@
+pick
+left_arm_open
+right_arm_close

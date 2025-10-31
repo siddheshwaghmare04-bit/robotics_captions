@@ -1,0 +1,42 @@
+# 🦾 Robotic Action Recognition
+
+A real-time robotic arm action recognition system using YOLOv8 for object detection and XGBoost for action classification.
+
+## 🚀 Live Demo
+
+Try the model on Hugging Face Spaces: [Your HF Space Link]
+
+## 📋 Features
+
+- **Real-time Object Detection**: Fine-tuned YOLOv8 for robotic arms and tools
+- **Action Classification**: 14 different robotic actions
+- **Temporal Smoothing**: Multi-stage smoothing for stable predictions
+- **Interactive Interface**: Gradio web interface for easy testing
+- **Export Results**: Download predictions and annotated videos
+
+## 🎯 Supported Actions
+
+1. **Both arms idle** - No movement detected
+2. **Left/Right hand Moving empty** - Arm moving without object
+3. **Left/Right hand Grasping** - Arm grasping an object
+4. **Left/Right hand Moving with object** - Arm moving while holding
+5. **Left/Right hand leaving object** - Arm releasing object
+6. **Handover actions** - Passing objects between arms
+
+## 🔧 Usage
+
+1. **Upload a video** of robotic arms in action
+2. **Adjust confidence threshold** if needed
+3. **Click Process Video** to run the pipeline
+4. **View results** including annotated video and predictions
+5. **Download results** as CSV and video files
+
+## 🛠 Technical Details
+
+- **Object Detection**: YOLOv8m (fine-tuned)
+- **Action Recognition**: XGBoost Classifier
+- **Feature Engineering**: 150+ temporal and spatial features
+- **Processing Speed**: ~15 FPS on CPU
+- **Input Support**: MP4, AVI, MOV videos; JPEG, PNG images
+
+## 📁 Project Structure

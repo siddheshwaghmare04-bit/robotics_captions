@@ -1,0 +1,7 @@
+
+path: D:/robotic_annotation_project/datasets/action_dataset
+train: train
+val: valid
+
+nc: 10
+names: ['Flower_vase', 'LeftRobotic Arm', 'Left_Robotic_Arm', 'Pen', 'Pen_holder', 'Red_Rose', 'Right RoboticArm', 'Right_Robotic_Arm', 'pink_Rose', 'white_Rose']

@@ -1,0 +1,28 @@
+{
+  "all_tags": [
+    "pick",
+    "place",
+    "right_arm_close",
+    "right_arm_open",
+    "right_arm_partial",
+    "left_arm_open"
+  ],
+  "tag_counts": {
+    "pick": 60,
+    "place": 40,
+    "right_arm_close": 43,
+    "right_arm_open": 52,
+    "right_arm_partial": 5,
+    "left_arm_open": 100
+  },
+  "action_tags": [
+    "pick",
+    "place"
+  ],
+  "arm_state_tags": [
+    "right_arm_close",
+    "right_arm_open",
+    "right_arm_partial",
+    "left_arm_open"
+  ]
+}

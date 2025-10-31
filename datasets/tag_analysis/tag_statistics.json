@@ -1,0 +1,35 @@
+{
+  "unique_tags": [
+    "pick",
+    "left_arm_open",
+    "right_arm_open",
+    "place",
+    "right_arm_close",
+    "right_arm_partial"
+  ],
+  "tag_counts": {
+    "pick": 68,
+    "left_arm_open": 110,
+    "right_arm_open": 59,
+    "place": 42,
+    "right_arm_close": 45,
+    "right_arm_partial": 6
+  },
+  "combination_counts": {
+    "['left_arm_open', 'pick', 'right_arm_open']": 59,
+    "['left_arm_open', 'place', 'right_arm_close']": 42,
+    "['left_arm_open', 'pick', 'right_arm_partial']": 6,
+    "['left_arm_open', 'pick', 'right_arm_close']": 3
+  },
+  "action_tags": [
+    "pick",
+    "place"
+  ],
+  "arm_state_tags": [
+    "left_arm_open",
+    "right_arm_open",
+    "right_arm_close",
+    "right_arm_partial"
+  ],
+  "total_images_with_tags": 110
+}

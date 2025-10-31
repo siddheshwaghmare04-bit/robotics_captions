@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['LRA-left', 'LRA-right', 'Pen', 'Pen_holder', 'RRA-left', 'RRA-right']
+
+roboflow:
+  workspace: robot-arm-b9syx
+  project: my-first-project-p9amq
+  version: 13
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/robot-arm-b9syx/my-first-project-p9amq/dataset/13

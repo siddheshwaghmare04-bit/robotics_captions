@@ -1,0 +1,992 @@
+{
+  "video1_mp4-0134_jpg.rf.a9017486098be4f534c1eb4c81923c99.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 0
+  },
+  "video1_mp4-0127_jpg.rf.bb4d4101d72c574b04cfa46c3b2048df.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 1
+  },
+  "video1_mp4-0133_jpg.rf.bd645c5312e2426665272d05095fb620.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 2
+  },
+  "video1_mp4-0026_jpg.rf.45c67f8d7634aaefe65863628bb239a2.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 3
+  },
+  "video1_mp4-0012_jpg.rf.78152c74e91652bad4cb04d98815afce.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_partial"
+    ],
+    "split": "train",
+    "image_id": 4
+  },
+  "video1_mp4-0009_jpg.rf.152ac043e9713da927e2eb805465cd5a.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 5
+  },
+  "video1_mp4-0135_jpg.rf.b4fdd1a50898734d1d27d360efc2b00b.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 6
+  },
+  "video1_mp4-0074_jpg.rf.33efd260adc4d92207ed2fa5c3595eb9.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 7
+  },
+  "video1_mp4-0051_jpg.rf.4e4697755f95fbe25c83334b6f5568df.jpg": {
+    "tags": [
+      "left_arm_open",
+      "right_arm_close",
+      "place"
+    ],
+    "split": "train",
+    "image_id": 8
+  },
+  "video1_mp4-0065_jpg.rf.d3c32cf8ccecf92233824a4ae1631e15.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 9
+  },
+  "video1_mp4-0050_jpg.rf.58070d0334eb294a2a7dfac62462bf5f.jpg": {
+    "tags": [
+      "right_arm_close",
+      "left_arm_open",
+      "place"
+    ],
+    "split": "train",
+    "image_id": 10
+  },
+  "video1_mp4-0114_jpg.rf.f36379734d6ad135ca8cdc2a71b63f2b.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 11
+  },
+  "video1_mp4-0037_jpg.rf.369eafd9887845a9a6f188aac744e7b2.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 12
+  },
+  "video1_mp4-0131_jpg.rf.a4ed36d5f49eef1cee8f495cbc8b389c.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 13
+  },
+  "video1_mp4-0067_jpg.rf.400b4844b6fa0a075e03a7a1e58eef0a.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 14
+  },
+  "video1_mp4-0069_jpg.rf.02de3b9611ca8fd8220515037e64c8bf.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 15
+  },
+  "video1_mp4-0085_jpg.rf.e43b276cce196513a3531d53ec8d67a5.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 16
+  },
+  "video1_mp4-0083_jpg.rf.c29cc36a7f209b66e5c6b3e13fa26d28.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 17
+  },
+  "video1_mp4-0063_jpg.rf.8a758800e2d7d909a6d1924da64ee89a.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 18
+  },
+  "video1_mp4-0057_jpg.rf.c5722e01d9051fcff3a06fd8dfed1f4a.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 19
+  },
+  "video1_mp4-0004_jpg.rf.72614794c4fcf237d55f5463b7013e67.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 20
+  },
+  "video1_mp4-0054_jpg.rf.d469a8a6ade5ce6cb34d0d727196bd02.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 21
+  },
+  "video1_mp4-0137_jpg.rf.67086082516dbb0e63bd49cef50e2dcf.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 22
+  },
+  "video1_mp4-0115_jpg.rf.07fbbd2ba435c1fa8a2cc71c75b524c6.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 23
+  },
+  "video1_mp4-0059_jpg.rf.fc408fb6683039dca29b646303238dcf.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 24
+  },
+  "video1_mp4-0116_jpg.rf.3fb39e96f5d2fc7893d1dc2572bf2087.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 25
+  },
+  "video1_mp4-0118_jpg.rf.7890fb7c74f5a73d6584b97130826196.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 26
+  },
+  "video1_mp4-0143_jpg.rf.df1b3a9aa071c40246e95adc22e375ca.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 27
+  },
+  "video1_mp4-0005_jpg.rf.e3cdffa43c3d12780497aa2ed456fdda.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 28
+  },
+  "video1_mp4-0052_jpg.rf.0c1aac392fb847c95c4350a3f1f15935.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 29
+  },
+  "video1_mp4-0132_jpg.rf.7bfdbf971776fe64a5750ca47d5d941b.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 30
+  },
+  "video1_mp4-0027_jpg.rf.41fd09081cd7db3af0e8411e44a82130.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 31
+  },
+  "video1_mp4-0024_jpg.rf.33828fed6faa8dcb5c5a4c57693f2cbd.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 32
+  },
+  "video1_mp4-0140_jpg.rf.299e96968be35ded104a51f7ba74c672.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 33
+  },
+  "video1_mp4-0053_jpg.rf.f87a753e7f9ec091815f96dd676607e1.jpg": {
+    "tags": [
+      "left_arm_open",
+      "right_arm_close",
+      "place"
+    ],
+    "split": "train",
+    "image_id": 34
+  },
+  "video1_mp4-0124_jpg.rf.70663694aad954d97a36b4640a32b279.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 35
+  },
+  "video1_mp4-0042_jpg.rf.7a31c38d5282068a44bb236398c1191e.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 36
+  },
+  "video1_mp4-0068_jpg.rf.05b2bfdc036d670c575e521997eef7db.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_partial",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 37
+  },
+  "video1_mp4-0060_jpg.rf.080e44840bc468950c72af8dc51ca251.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 38
+  },
+  "video1_mp4-0000_jpg.rf.f4e49df6b4992328781d44c842078fc2.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 39
+  },
+  "video1_mp4-0079_jpg.rf.d2196992135cb5531ad55a46fbfbb9eb.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 40
+  },
+  "video1_mp4-0038_jpg.rf.f69678e47ab51e8715f5dd24cc24f8eb.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 41
+  },
+  "video1_mp4-0078_jpg.rf.2ab29b07155d11fcc9dbfc408580db00.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 42
+  },
+  "video1_mp4-0018_jpg.rf.0ef10b7e529e4dfbaa6ad4305011f90c.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 43
+  },
+  "video1_mp4-0010_jpg.rf.06079640b1b1cddeccdb8997aae4f39d.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 44
+  },
+  "video1_mp4-0141_jpg.rf.84076f8c21b5036a33df0fe068f06fc6.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 45
+  },
+  "video1_mp4-0029_jpg.rf.fbd195c0af52dc19c5998416e5d92379.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 46
+  },
+  "video1_mp4-0034_jpg.rf.1653858bcf2a465b1053bf16f8e4a958.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 47
+  },
+  "video1_mp4-0020_jpg.rf.fae4bc79db98d25f11a42006919f0d29.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 48
+  },
+  "video1_mp4-0081_jpg.rf.ff5951d2928602c5394a6e6b06cc4b5f.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 49
+  },
+  "video1_mp4-0121_jpg.rf.c3b4784b1382a3d72177a07355ee167b.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 50
+  },
+  "video1_mp4-0072_jpg.rf.407127fc50419e2596a7694abe9cee1c.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 51
+  },
+  "video1_mp4-0062_jpg.rf.8bfb9b0f2d06ab3c2022bf031e21244d.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 52
+  },
+  "video1_mp4-0046_jpg.rf.c27bac92ae3b524907daa48748399bd8.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_partial",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 53
+  },
+  "video1_mp4-0147_jpg.rf.1c1681dfd3eb56c0b32a2a944072aae6.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 54
+  },
+  "video1_mp4-0076_jpg.rf.a431385bccd1223d6c9e15c193f6b6a4.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 55
+  },
+  "video1_mp4-0139_jpg.rf.4eac04aa0baf312eaaf4143d87c4afde.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 56
+  },
+  "video1_mp4-0080_jpg.rf.54f0aafe31e00ff4430c112458d9175d.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 57
+  },
+  "video1_mp4-0017_jpg.rf.dedfeb00982a9f31c3776c3e9e1e29f8.jpg": {
+    "tags": [
+      "left_arm_open",
+      "right_arm_close",
+      "place"
+    ],
+    "split": "train",
+    "image_id": 58
+  },
+  "video1_mp4-0064_jpg.rf.514655da67793cb54b71f1081b802b70.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 59
+  },
+  "video1_mp4-0075_jpg.rf.d8cc92be8993e6fbb0de6b25185a0942.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 60
+  },
+  "video1_mp4-0145_jpg.rf.f9f1a4a4da86152171a2158a738c4c4d.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 61
+  },
+  "video1_mp4-0117_jpg.rf.15d0383b1b2fae4e444e1c7a2be6ea0b.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 62
+  },
+  "video1_mp4-0006_jpg.rf.5a9c8610e31705c4f494f23680aa3e91.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 63
+  },
+  "video1_mp4-0125_jpg.rf.4752daa6d682ff20df66ab5bcfe8d5ce.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 64
+  },
+  "video1_mp4-0066_jpg.rf.0cb5846f086df6d1c462bbb7e95f0d97.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 65
+  },
+  "video1_mp4-0120_jpg.rf.5792439aac15f72fe0cd5fefa002a675.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 66
+  },
+  "video1_mp4-0061_jpg.rf.169581cc845829d32aee1df6ad905cd4.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 67
+  },
+  "video1_mp4-0030_jpg.rf.232409ac032a6f0e231f2c87a37ebf79.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 68
+  },
+  "video1_mp4-0032_jpg.rf.e0485ccc32b0998cf03824b989a1348d.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 69
+  },
+  "video1_mp4-0016_jpg.rf.ed7fe33e97c00d6c2c32485521bf15d3.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 70
+  },
+  "video1_mp4-0045_jpg.rf.5ad8b31c168cfcef1181795a08a67173.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 71
+  },
+  "video1_mp4-0011_jpg.rf.0d71f89ec98ca637e9556c20755c5046.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_partial"
+    ],
+    "split": "train",
+    "image_id": 72
+  },
+  "video1_mp4-0146_jpg.rf.a964d50930ba10e73c5a9048dfb24df9.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 73
+  },
+  "video1_mp4-0128_jpg.rf.e1f3472241c460cdc49ba4568828fcfc.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 74
+  },
+  "video1_mp4-0119_jpg.rf.9f3f95afb93b9891a211bd840c6e308c.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 75
+  },
+  "video1_mp4-0129_jpg.rf.9ef493968c66f4ffb14558276a23daf4.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "train",
+    "image_id": 76
+  },
+  "video1_mp4-0003_jpg.rf.a8a430c451c5aa42f64b9d42d3d3f311.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "train",
+    "image_id": 77
+  },
+  "video1_mp4-0055_jpg.rf.95fb826bac08559c9a96f7c39855cef2.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 78
+  },
+  "video1_mp4-0123_jpg.rf.87569ee7a10dce361244905e581b6d09.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 79
+  },
+  "video1_mp4-0019_jpg.rf.06beffa997cef1c05cfa14b0519bab80.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "train",
+    "image_id": 80
+  },
+  "video1_mp4-0036_jpg.rf.fb2ed0fcc9611867040e6671f7c2ecd9.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 0
+  },
+  "video1_mp4-0043_jpg.rf.09984f0b0953687c3a2fc72cf21434e4.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 1
+  },
+  "video1_mp4-0001_jpg.rf.6a4314ae2e29d8e2b42df443dc9b2fd0.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 2
+  },
+  "video1_mp4-0002_jpg.rf.6e969b419849060c5b4afaed07cd2a79.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 3
+  },
+  "video1_mp4-0077_jpg.rf.e13fc29806ece79f8611d4e4de5a0d59.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 4
+  },
+  "video1_mp4-0039_jpg.rf.44e77c03a3b8e4a3f52ee66086f0e327.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 5
+  },
+  "video1_mp4-0040_jpg.rf.e9a0adb05a99d5168c9e6729dbce6524.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 6
+  },
+  "video1_mp4-0048_jpg.rf.b0741645abeeb780275741687e06f9e2.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_partial",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 7
+  },
+  "video1_mp4-0086_jpg.rf.8bf86db53b709933d40a1c31d549ef1d.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 8
+  },
+  "video1_mp4-0138_jpg.rf.60ef5b909a9055982a2bc6abd5471ff1.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 9
+  },
+  "video1_mp4-0031_jpg.rf.8c4c900d5ac12b0748af1e1e08e62f0e.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 10
+  },
+  "video1_mp4-0126_jpg.rf.3428f6804ed7027d72c0fdd0eaf462f3.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 11
+  },
+  "video1_mp4-0122_jpg.rf.0fcbe2a30e8c4ae8ed44440dc631744a.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 12
+  },
+  "video1_mp4-0044_jpg.rf.0fa369e0acea1ed20011ce610e12c508.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 13
+  },
+  "video1_mp4-0144_jpg.rf.6f9f0c4c0bf133a49f430397fb28c5c7.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 14
+  },
+  "video1_mp4-0058_jpg.rf.64de270a7f1a1dc6dbef62c24db94744.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "valid",
+    "image_id": 15
+  },
+  "video1_mp4-0022_jpg.rf.a9e203c82ca2ec93a9c0310adc69df26.jpg": {
+    "tags": [
+      "place",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 16
+  },
+  "video1_mp4-0071_jpg.rf.0f938d085c03c08fc76c55203872f74b.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 17
+  },
+  "video1_mp4-0047_jpg.rf.acdce441651dfedd36d2ac885589c4b7.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_partial"
+    ],
+    "split": "valid",
+    "image_id": 18
+  },
+  "video1_mp4-0142_jpg.rf.37051c1cafdeff7b0e0c1dba2034a9ef.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 19
+  },
+  "video1_mp4-0033_jpg.rf.983a7198ed2c50ccbd810f2bdd966de3.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "valid",
+    "image_id": 20
+  },
+  "video1_mp4-0084_jpg.rf.28af19acd70f31bec90c2b20768cddf3.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 21
+  },
+  "video1_mp4-0015_jpg.rf.51ba519ec9bdde3b56b9a95dc3483a6f.jpg": {
+    "tags": [
+      "left_arm_open",
+      "right_arm_close",
+      "place"
+    ],
+    "split": "valid",
+    "image_id": 22
+  },
+  "video1_mp4-0082_jpg.rf.36611b29ff60600bb7c966122a3c4492.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 23
+  },
+  "video1_mp4-0023_jpg.rf.0d0abcae2a94f9edb95fbea988860ece.jpg": {
+    "tags": [
+      "place",
+      "left_arm_open",
+      "right_arm_close"
+    ],
+    "split": "valid",
+    "image_id": 24
+  },
+  "video1_mp4-0073_jpg.rf.5231399aee502e7a79aee95098229498.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 25
+  },
+  "video1_mp4-0136_jpg.rf.698f83ec1d7e50d44bf50d8e5e0c71d2.jpg": {
+    "tags": [
+      "pick",
+      "left_arm_open",
+      "right_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 26
+  },
+  "video1_mp4-0013_jpg.rf.fb85df25edf75a3d74c700793aac394e.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_close",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 27
+  },
+  "video1_mp4-0130_jpg.rf.baf726acbfed1655ae1175802ddaf821.jpg": {
+    "tags": [
+      "pick",
+      "right_arm_open",
+      "left_arm_open"
+    ],
+    "split": "valid",
+    "image_id": 28
+  }
+}
